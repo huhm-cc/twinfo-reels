@@ -1,9 +1,0 @@
-[
-{"id":1,"say":"玉山？","en":"Yushan?","img":"a.jpg","tag":"台灣冷知識","title":"玉山冷知識","sub":"3 個事實","kw":["玉山"],"hook":"新高"},
-{"id":2,"say":"玉山三千九百五十二公尺，比富士山還高。","en":"Yushan is 3,952 m, taller than Mt. Fuji.","img":"a.jpg","tag":"1／3","title":"1／3 比富士山高","sub":"富士山三千七百七十六","kw":["富士山"]},
-{"id":3,"say":"日治時期，明治天皇把它命名為新高山。","en":"Under Japanese rule, Emperor Meiji named it Niitaka.","img":"b.jpg","tag":"2／3","title":"2／3 新高山","sub":"一八九七年命名","kw":["新高山"]},
-{"id":4,"say":"戰後一九四七年，才改回玉山。","en":"It was renamed Yushan in 1947.","img":"c.jpg","tag":"3／3","title":"3／3 改回玉山","sub":"一九四七年","kw":["一九四七"]},
-{"id":5,"say":"現在它就印在一千元鈔票背面。","en":"Today it is on the back of the NT$1,000 bill.","img":"c.jpg","tag":"重點","title":"千元鈔背面","sub":"台灣最高峰","kw":["一千元"]},
-{"id":6,"say":"新高山或玉山？A或B！","en":"Niitaka or Yushan? A or B!","img":null,"tag":"二選一","title":"你選哪個？","sub":"留言選 A 或 B","poll":["新高山","玉山"]},
-{"id":7,"say":"追蹤 Taiwan INFO，每天帶你看懂台灣。","en":"Follow Taiwan INFO to understand Taiwan every day.","img":null,"tag":"","title":"","sub":""}
-]

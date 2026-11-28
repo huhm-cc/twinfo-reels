@@ -5,6 +5,16 @@ files = set()
 for c in ev.get("commits", []):
     for k in ("added", "modified"):
         files.update(c.get(k, []))
+# push 事件的 commits[].added/modified 不一定有；用 git diff before..sha 補
+before, after = ev.get("before", ""), ev.get("after") or os.environ.get("GITHUB_SHA", "")
+if before and not set(before) <= {"0"}:
+    import subprocess
+    subprocess.run(["git", "fetch", "-q", "--depth=1", "origin", before], check=False)
+    r = subprocess.run(["git", "diff", "--name-only", before, after], capture_output=True, text=True)
+    files.update(l.strip() for l in r.stdout.splitlines() if l.strip())
+    if r.returncode:
+        print("::warning::git diff 失敗：" + r.stderr[-300:], file=sys.stderr)
+print("changed files: %d" % len(files), file=sys.stderr)
 jobs = sorted({m.group(1) for f in files if (m := re.match(r"(jobs/[^/]+)/", f)) and not f.endswith("/result.json")})
 for j in jobs:
     if not os.path.exists(os.path.join(j, "script.json")) or not os.path.exists(os.path.join(j, "meta.json")):
