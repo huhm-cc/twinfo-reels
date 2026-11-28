@@ -1,0 +1,9 @@
+jobs/*/audio/
+jobs/*/*.mp4
+jobs/*/*.wav
+jobs/*/preview_*.png
+jobs/*/thumb_frame.jpg
+jobs/*/cover.jpg
+jobs/*/render_info.json
+__pycache__/
+jobs.txt

@@ -1,0 +1,44 @@
+name: resync
+# 發文後補同步：向 Zernio 取 IG／YouTube 連結寫回 result.json，再送網站。
+# 排程（UTC）＝台北 08:30、12:50、20:30、22:30、隔日 00:10。GitHub 排程可能延遲或不觸發，Hark 也可用 workflow_dispatch 觸發。
+on:
+  schedule:
+    - cron: '30 0,12,14 * * *'
+    - cron: '50 4 * * *'
+    - cron: '10 16 * * *'
+  workflow_dispatch:
+    inputs:
+      jobs:
+        description: '要補的 job（空白分隔；空白＝全部未定案）'
+        required: false
+        default: ''
+      all:
+        description: '連已定案的也重送網站'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  id-token: write
+concurrency:
+  group: resync
+  cancel-in-progress: false
+jobs:
+  resync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: 查 Zernio 連結並同步網站
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+        run: |
+          if [ -z "$ZERNIO_API_KEY" ]; then echo "::error::ZERNIO_API_KEY 沒有設定，無法查詢貼文連結"; exit 1; fi
+          ARGS="${{ inputs.jobs }}"
+          [ "${{ inputs.all }}" = "true" ] && ARGS="$ARGS --all"
+          python pipeline/resync.py $ARGS
+      - name: commit result.json
+        if: always()
+        run: bash .github/scripts/commit_results.sh "resync"

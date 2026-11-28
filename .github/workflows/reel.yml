@@ -1,0 +1,101 @@
+name: reel
+# Hark 推 jobs/YYYYMMDD_HHMM/（script.json、meta.json、caption.txt、article.json、img/）就會自動跑；
+# 也可手動 workflow_dispatch。流程：配音 → 渲染＋封面 → Zernio 排程發 IG＋YouTube → 同步網站 → jobs/.../result.json
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'jobs/**'
+      - '!jobs/**/result.json'
+  workflow_dispatch:
+    inputs:
+      job:
+        description: 'job 資料夾，例如 jobs/20261129_0800'
+        required: true
+      publish_at:
+        description: '預定發文時間 Asia/Taipei，例如 2026-11-29 08:00（空白＝meta.json publish_at 或資料夾名）'
+        required: false
+        default: ''
+      dry_run:
+        description: '只配音＋渲染，不發布不同步'
+        type: boolean
+        default: false
+      force:
+        description: '已發過仍重發（小心重複發文）'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  id-token: write   # 向 twinfo.huhm.cc 證明身分（GitHub OIDC，不用存 REELS_INGEST_TOKEN）
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - name: 安裝 ffmpeg 與套件
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+          pip install -q -r requirements.txt
+          ffmpeg -version | head -1
+      - name: 找要處理的 job
+        id: jobs
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "${{ inputs.job }}" | sed 's#/*$##' > jobs.txt
+          else
+            python .github/scripts/changed_jobs.py > jobs.txt
+          fi
+          cat jobs.txt
+          echo "count=$(grep -c . jobs.txt || true)" >> "$GITHUB_OUTPUT"
+      - name: 檢查 ZERNIO_API_KEY
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+        run: |
+          if [ -z "$ZERNIO_API_KEY" ]; then
+            echo "ZERNIO_API_KEY：未設定（發布會失敗；dry_run 不受影響）" | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            echo "ZERNIO_API_KEY：已設定" | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: 配音、渲染、發布、同步網站
+        if: steps.jobs.outputs.count != '0'
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          PUBLISH_AT: ${{ inputs.publish_at }}
+          DRY: ${{ inputs.dry_run }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          rc=0
+          while read -r J; do
+            [ -z "$J" ] && continue
+            ARGS=()
+            [ -n "${PUBLISH_AT:-}" ] && ARGS+=(--publish-at "$PUBLISH_AT")
+            if [ "${DRY:-false}" = "true" ] || python -c "import json,sys;sys.exit(0 if json.load(open('$J/meta.json')).get('dry_run') else 1)"; then ARGS+=(--dry-run); fi
+            [ "${FORCE:-false}" = "true" ] && ARGS+=(--force)
+            echo "::group::$J ${ARGS[*]}"
+            python pipeline/run_job.py "$J" "${ARGS[@]}" || rc=1
+            echo "::endgroup::"
+          done < jobs.txt
+          exit $rc
+      - name: 上傳影片 artifact
+        if: always() && steps.jobs.outputs.count != '0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: reel-${{ github.run_id }}
+          retention-days: 7
+          if-no-files-found: ignore
+          path: |
+            jobs/*/reel*.mp4
+            jobs/*/cover.jpg
+            jobs/*/thumb_frame.jpg
+            jobs/*/preview_*.png
+            jobs/*/render_info.json
+            jobs/*/result.json
+      - name: commit result.json
+        if: always() && steps.jobs.outputs.count != '0'
+        run: bash .github/scripts/commit_results.sh "result: $(paste -sd' ' jobs.txt)"

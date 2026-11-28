@@ -1,0 +1,5 @@
+字型授權
+- LXGWWenKaiTC-Medium.ttf / LXGWWenKaiTC-Regular.ttf — 霞鶩文楷 TC v1.530（楷體）
+  https://github.com/lxgw/LxgwWenkaiTC （SIL Open Font License 1.1），2026-10-31 下載
+- NotoSerifTC.ttf — Noto Serif TC（思源宋體同源，明體），SIL Open Font License 1.1（沿用既有檔）
+- NotoSansTC.ttf — Noto Sans TC（思源黑體同源，黑體），SIL Open Font License 1.1（沿用既有檔）
