@@ -60,7 +60,9 @@ jobs:
           if [ -z "$ZERNIO_API_KEY" ]; then
             echo "ZERNIO_API_KEY：未設定（發布會失敗；dry_run 不受影響）" | tee -a "$GITHUB_STEP_SUMMARY"
           else
-            echo "ZERNIO_API_KEY：已設定" | tee -a "$GITHUB_STEP_SUMMARY"
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 -H "Authorization: Bearer $ZERNIO_API_KEY" https://zernio.com/api/v1/accounts || true)
+            echo "ZERNIO_API_KEY：已設定（GET /accounts HTTP $code）" | tee -a "$GITHUB_STEP_SUMMARY"
+            [ "$code" = "200" ] || echo "::warning::ZERNIO_API_KEY 驗證失敗（HTTP $code），發布可能會失敗"
           fi
       - name: 配音、渲染、發布、同步網站
         if: steps.jobs.outputs.count != '0'
