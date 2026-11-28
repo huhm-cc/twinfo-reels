@@ -4,9 +4,9 @@
  "status": "dry_run_ok",
  "error": null,
  "timing": {
-  "tts_s": 4.0,
-  "render_s": 45.5,
-  "total_s": 50.3
+  "tts_s": 3.0,
+  "render_s": 53.3,
+  "total_s": 56.8
  },
  "zernio_key_set": true,
  "video": {
@@ -26,6 +26,6 @@
    "upserted": 0
   }
  },
- "updated_at": "2026-11-29T00:12:41+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/46163789287"
+ "updated_at": "2026-11-29T00:19:05+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/46164370341"
 }
