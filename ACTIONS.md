@@ -27,7 +27,7 @@ Hark 只負責「想」：選題、查證、寫 script.json／meta.json／captio
   ```
   （shell 帶 credentials provider github；clone／push 加 `-c http.sslCAInfo="$SSL_CERT_FILE"`。）同一 commit 只放完整資料夾，分批推會觸發多次——之後的推送會因 result.json 已有 post_id 而略過，但渲染前的半成品會報錯。
 - **手動**：`apicall github workflow_dispatch owner=huhm-cc repo=twinfo-reels workflow_id=reel.yml ref=main inputs='{"job":"jobs/20261129_0800","publish_at":"2026-11-29 08:00","dry_run":"false"}'`（inputs 值都用字串）。
-- 時間規則：實際發文＝預定 ±4 分鐘隨機；已在 2 分鐘內就立即發；**超過預定 8 分鐘拒發**（標紅）。Actions 排隊＋配音＋渲染約 3–5 分鐘，**至少在時段前 15 分鐘 push**（排程任務 35 分鐘前啟動，時間足夠）。
+- 時間規則：實際發文＝預定 ±4 分鐘隨機；已在 2 分鐘內就立即發；**超過預定 8 分鐘拒發**（標紅）。Actions 排隊＋配音＋渲染約 2–3 分鐘（實測 90 秒），**至少在時段前 15 分鐘 push**（排程任務 35 分鐘前啟動，時間足夠）。
 - 已有 post_id 的 job 不會重發（要重發 dispatch 加 `"force":"true"`，小心重複）。
 
 ## 3. 讀結果
@@ -46,5 +46,12 @@ Hark 只負責「想」：選題、查證、寫 script.json／meta.json／captio
 - 網站 `/api/reels` 接受 Bearer REELS_INGEST_TOKEN（舊）或 GitHub OIDC（aud twinfo.huhm.cc、repository huhm-cc/twinfo-reels、repository_id 1475749483、ref refs/heads/main、event push|workflow_dispatch|schedule）。程式：history_museum/site/src/pages/api/reels.ts、lib/news.ts verifyGithubOidc。
 - `ZERNIO_API_KEY` 由使用者在 repo Secrets 設定（連接器不能設 secrets）。每次 run 的 Summary 第一行會寫「ZERNIO_API_KEY：已設定／未設定」。
 
-## 6. 切換排程前剩下的步驟
-見 history_museum 外的回報；概要：確認 ZERNIO_API_KEY 已設 → 用一支真的時段 job 實發一次（使用者同意後）→ 確認 IG／YT／網站與 resync → 改 4 個排程任務的提示：寫完檔案後 push 到 twinfo-reels、等 result.json、寫 posted.json、回報；不再跑本機 tts／render／zernio_post。
+## 6. 測試紀錄
+- 2026-11-29 00:11 dry-run（jobs/dryrun_20261128_2200＝已發的 11/28 22:00 玉山冷知識，series 台灣冷知識 #10）：run 46163789287 綠燈，整個 job 90 秒（ffmpeg 安裝 26 秒、配音 4 秒、渲染 46 秒）；1080x1920、16.6 秒、與本機原片一致（第 0 幀鉤子大字「新高」、logo、系列標、雙語字幕正常）；網站 OIDC 驗證 ok（POST 空陣列 upserted 0）。push 觸發版（jobs/dryrunpush_…）也綠燈。ZERNIO_API_KEY 已設定且 GET /accounts 200。
+- 沒有做過真正發布（未呼叫 POST /posts）。
+
+## 7. 切換排程前剩下的步驟
+1. 使用者同意後，用一支真的時段 job 實發一次，確認 IG＋YT 排程、result.json、網站、resync 補連結都正常。
+2. 確認 resync 的 GitHub cron 真的會觸發（newsbot 曾 0 次）；不會的話在排程任務裡於發文後 30 分鐘 dispatch resync.yml，或保留現有「網站同步 Reels」任務。
+3. 改 4 個排程任務提示：照 RUNBOOK 選題寫檔（meta.json 加 series／topic），push 到 twinfo-reels，輪詢 result.json（約 2–3 分鐘），把 post_id 寫進 posted.json，回報；不再跑本機 tts／render／zernio_post／sync_reels。
+4. 留意私有 repo Actions 分鐘數（免費 2,000 分鐘／月；每支約 1.5–2 分鐘計費，每天 4 支＋5 次 resync 約 400 分鐘／月）。

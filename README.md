@@ -52,6 +52,6 @@ resync.yml（台北 08:30、12:50、20:30、22:30、00:10，也可手動）
 
 ## 注意
 
-- 私有 repo 的 Actions 分鐘數有限（免費方案每月 2,000 分鐘）；一支約 3–5 分鐘，每天 4 支＋5 次 resync 約每月 600–750 分鐘。
+- 私有 repo 的 Actions 分鐘數有限（免費方案每月 2,000 分鐘）；一支約 1.5–2 分鐘（dry-run 實測 90 秒），每天 4 支＋5 次 resync 約每月 400 分鐘。
 - GitHub 排程（cron）可能延遲或不觸發，resync 也可由 Hark 以 workflow_dispatch 觸發。
 - IG 授權 2026-12-28 到期，Zernio 回 needsReconnection 時要到 Zernio 重新連接。
