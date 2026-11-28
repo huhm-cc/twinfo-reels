@@ -1,0 +1,31 @@
+{
+ "job": "jobs/dryrun_20261128_2200",
+ "dry_run": true,
+ "status": "dry_run_ok",
+ "error": null,
+ "timing": {
+  "tts_s": 4.0,
+  "render_s": 45.5,
+  "total_s": 50.3
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 16.6,
+  "warnings": [
+   "WARNING: 二選一旁白 2.00s 太長，請把 say 縮到 12 字內（英文約 6 個字）"
+  ]
+ },
+ "site_auth_check": {
+  "ok": true,
+  "auth": "oidc",
+  "response": {
+   "ok": true,
+   "upserted": 0
+  }
+ },
+ "updated_at": "2026-11-29T00:12:41+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/46163789287"
+}
