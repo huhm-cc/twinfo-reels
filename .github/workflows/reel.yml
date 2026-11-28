@@ -98,4 +98,5 @@ jobs:
             jobs/*/result.json
       - name: commit result.json
         if: always() && steps.jobs.outputs.count != '0'
-        run: bash .github/scripts/commit_results.sh "result: $(paste -sd' ' jobs.txt)"
+        run: |
+          bash .github/scripts/commit_results.sh "result $(paste -sd' ' jobs.txt)"
