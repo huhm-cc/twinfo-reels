@@ -44,8 +44,10 @@ def validate(job, meta, script, publish):
     ser = str(meta.get("series") or "")
     if not ser:
         errs.append("meta.json 缺 series（例如「台灣冷知識 #11」，集數由 Hark 依 posted.json 算好寫入）")
-    elif PLACEHOLDER.search(ser) or not re.search(r"#\d+", ser):
-        errs.append(f"meta.json series「{ser}」要有實際集數（不可是 #NN）")
+    elif PLACEHOLDER.search(ser):
+        errs.append(f"meta.json series「{ser}」不可有集數佔位符 #NN")
+    elif not re.search(r"#\d+", ser) and not meta.get("one_off"):
+        errs.append(f"meta.json series「{ser}」要有實際集數（單支非系列影片請加 \"one_off\": true，例如「粉絲活動」）")
     if not isinstance(script, list) or not script:
         errs.append("script.json 必須是非空陣列")
     for x in script if isinstance(script, list) else []:
