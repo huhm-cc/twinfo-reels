@@ -48,6 +48,9 @@ Hark 只負責「想」：選題、查證、寫 script.json／meta.json／captio
 
 ## 6. 測試紀錄
 - 2026-11-29 00:11 dry-run（jobs/dryrun_20261128_2200＝已發的 11/28 22:00 玉山冷知識，series 台灣冷知識 #10）：run 46163789287 綠燈，整個 job 90 秒（ffmpeg 安裝 26 秒、配音 4 秒、渲染 46 秒）；1080x1920、16.6 秒、與本機原片一致（第 0 幀鉤子大字「新高」、logo、系列標、雙語字幕正常）；網站 OIDC 驗證 ok（POST 空陣列 upserted 0）。push 觸發版（jobs/dryrunpush_…）也綠燈。ZERNIO_API_KEY 已設定且 GET /accounts 200。
+- 2026-11-29 09:08 dry-run（jobs/promo_20261129_50followers＝衝 50 抽獎宣傳片，非排程、series「粉絲活動」＋`"one_off": true`）：run 46209781829 綠燈，配音 8.8 秒、渲染 42 秒；1080x1920、29.77 秒、無 WARNING。照片區用自製圖卡（重點放中央安全區 x 250–830、y 140–660，因 v7 會推近 1.5 倍＋平移）。
+- run_job.py：series 沒有 #集數 時，meta.json 加 `"one_off": true` 即可通過（單支非系列影片）；#NN 一律拒絕。
+- 字幕分段注意：中文 say 每個逗號段 ≤14 字（英文字母各算 1 字），否則 render 會在第 12 字硬切，可能把「7-ELEVEN」「Taiwan INFO」切斷。
 - 沒有做過真正發布（未呼叫 POST /posts）。
 
 ## 7. 切換排程前剩下的步驟
