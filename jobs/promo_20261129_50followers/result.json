@@ -1,0 +1,29 @@
+{
+ "job": "jobs/promo_20261129_50followers",
+ "dry_run": true,
+ "status": "dry_run_ok",
+ "error": null,
+ "timing": {
+  "tts_s": 8.8,
+  "render_s": 42.3,
+  "total_s": 51.7
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 29.77,
+  "warnings": []
+ },
+ "site_auth_check": {
+  "ok": true,
+  "auth": "oidc",
+  "response": {
+   "ok": true,
+   "upserted": 0
+  }
+ },
+ "updated_at": "2026-11-29T09:10:06+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/46209781829"
+}
