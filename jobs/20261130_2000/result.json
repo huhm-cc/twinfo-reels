@@ -1,0 +1,12 @@
+{
+ "job": "jobs/20261130_2000",
+ "dry_run": false,
+ "status": "failed",
+ "error": "配音 失敗：edge-tts 失敗（不要換聲音，重跑即可）：[(4, 'fail:   async for message in self.__stream():\\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/edge_tts/communicate.py\", line 562, in __stream\\n    raise NoAudioReceived(\\nedge_tts.exceptions.NoAudioReceived: No audio was received. Please verify that your parameters are correct.\\n', 30)]\n",
+ "timing": {
+  "total_s": 706.1
+ },
+ "zernio_key_set": true,
+ "updated_at": "2026-11-30T19:40:39+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/46409622154"
+}
