@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "say": "十天！日軍從登陸到攻進台北城。",
+  "en": "Ten days. That's all it took Japan to go from landing to Taipei.",
+  "img": "a.jpg",
+  "tag": "1895",
+  "title": "十天攻陷台北",
+  "sub": "乙未戰爭",
+  "hook": "十天",
+  "kw": [
+   "十天"
+  ]
+ },
+ {
+  "id": 2,
+  "say": "一八九五年五月二十九日，日軍在澳底登陸，六月七日進入台北城。",
+  "en": "On May 29, 1895, Japanese troops landed at Aodi, and entered Taipei on June 7.",
+  "img": "b.jpg",
+  "tag": "5月29日",
+  "title": "澳底登陸",
+  "sub": "近衛師團",
+  "kw": [
+   "澳底",
+   "六月七日"
+  ]
+ },
+ {
+  "id": 3,
+  "say": "但真正的硬仗在後面，台灣各地民眾和義軍一路抵抗。",
+  "en": "But the hard fighting came later, as locals and volunteer fighters resisted across Taiwan.",
+  "img": "c.jpg",
+  "tag": "抵抗",
+  "title": "各地抵抗",
+  "sub": "義軍與民眾",
+  "kw": [
+   "抵抗"
+  ]
+ },
+ {
+  "id": 4,
+  "say": "十月二十一日日軍進入台南，戰事前後約五個月。",
+  "en": "Japanese forces entered Tainan on October 21. The war lasted about five months.",
+  "img": "a.jpg",
+  "tag": "10月21日",
+  "title": "五個月",
+  "sub": "進入台南",
+  "kw": [
+   "五個月"
+  ]
+ },
+ {
+  "id": 5,
+  "say": "你覺得是抵抗到底，還是談判？留言A或B！",
+  "en": "Fight on, or negotiate? Comment A or B!",
+  "img": null,
+  "tag": "你覺得",
+  "title": "抵抗還是談判",
+  "sub": "二選一",
+  "poll": [
+   "抵抗",
+   "談判"
+  ]
+ },
+ {
+  "id": 6,
+  "say": "追蹤 Taiwan INFO，每天帶你看懂台灣。",
+  "en": "Follow Taiwan INFO to understand Taiwan every day.",
+  "img": null,
+  "tag": "",
+  "title": "",
+  "sub": ""
+ }
+]
