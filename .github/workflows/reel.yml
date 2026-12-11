@@ -80,7 +80,15 @@ jobs:
             if [ "${DRY:-false}" = "true" ] || python -c "import json,sys;sys.exit(0 if json.load(open('$J/meta.json')).get('dry_run') else 1)"; then ARGS+=(--dry-run); fi
             [ "${FORCE:-false}" = "true" ] && ARGS+=(--force)
             echo "::group::$J ${ARGS[*]}"
-            python pipeline/run_job.py "$J" "${ARGS[@]}" || rc=1
+            if ! python pipeline/run_job.py "$J" "${ARGS[@]}"; then
+              # 沒拿到 post_id（例如 edge-tts 暫時失敗）就等 30 秒自動重跑一次；已有 post_id 時 run_job 會拒絕重發，不會重複
+              if python -c "import json,sys;sys.exit(1 if json.load(open('$J/result.json')).get('post_id') else 0)"; then
+                echo "::warning::$J 第一次失敗，30 秒後重試"; sleep 30
+                python pipeline/run_job.py "$J" "${ARGS[@]}" || rc=1
+              else
+                rc=1
+              fi
+            fi
             echo "::endgroup::"
           done < jobs.txt
           exit $rc

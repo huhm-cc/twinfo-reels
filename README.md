@@ -1,7 +1,7 @@
 # twinfo-reels
 
 Taiwan INFO（IG @taiwan.info、YouTube「TaiwanINFO 台灣資訊」）每日 Reels／Shorts 的自動產製管線。
-Hark 只負責「想」：選題、寫腳本與文案、找圖；**配音、渲染、發布、網站同步全部在 GitHub Actions 執行。**
+**2026-12-12 起全自動**：雲端排程任務每天 2 次依 [PRODUCER.md](PRODUCER.md) 選題、寫腳本與文案、指定圖片網址並 push（時段 08:00、12:20、20:00、22:00）；**配音、下載圖片、渲染、發布、網站同步全部在 GitHub Actions 執行。**
 
 ```
 Hark push jobs/YYYYMMDD_HHMM/ ──► reel.yml

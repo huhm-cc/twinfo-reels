@@ -118,6 +118,9 @@ def main():
         meta = json.load(open(os.path.join(job, "meta.json"), encoding="utf-8"))
         script = json.load(open(os.path.join(job, "script.json"), encoding="utf-8"))
         publish = not a.dry_run
+        import fetch_images
+        for n in fetch_images.ensure(job, meta, script):
+            print("圖片：" + n)
         validate(job, meta, script, publish)
         res["zernio_key_set"] = bool(zernio_key())
         if publish and not zernio_key():
