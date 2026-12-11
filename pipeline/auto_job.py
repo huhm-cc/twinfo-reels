@@ -173,6 +173,17 @@ def pick(items, used, now):
     return items[0] if items else None
 
 
+def img_query(title, tags):
+    """找圖關鍵字：標籤優先，再加標題裡的名詞（地名、機構、人名）。"""
+    q = [t for t in tags if len(t) >= 2]
+    try:
+        import jieba.posseg as pg
+        q += [w.word for w in pg.cut(clean(title)) if w.flag in ("ns", "nt", "nr", "nz", "n") and len(w.word) >= 2]
+    except ImportError:
+        pass
+    return list(dict.fromkeys(q))[:6] + ["Taiwan"]
+
+
 def build(item, slot, max_chars, series_next):
     cat_key = "tech" if str(item.get("category", "")).lower().startswith("tech") else "news"
     category, sname, emoji = SERIES[cat_key]
@@ -221,6 +232,7 @@ def build(item, slot, max_chars, series_next):
     meta = {"date": slot.strftime("%Y.%m.%d"), "category": category, "series": series, "topic": topic[:200],
             "cover_title": short(title, 12), "cover_sub": short(en(item.get("title")), 40) or None,
             "publish_at": slot.strftime("%Y-%m-%d %H:%M"), "out": "reel.mp4", "credits": {},
+            "img_query": img_query(title, tags),
             "news_id": str(item.get("id")), "news_url": item.get("url"), "auto": True, "max_chars": max_chars}
     if item.get("url") and str(item["url"]).startswith("https://twinfo.huhm.cc"):
         meta["site_link"] = urllib.parse.urlparse(item["url"]).path

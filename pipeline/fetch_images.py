@@ -65,8 +65,27 @@ def card(path, title, sub, k):
 
 def ensure(job, meta, script):
     os.makedirs(os.path.join(job, "img"), exist_ok=True)
-    src = meta.get("img_src") or {}
+    src = dict(meta.get("img_src") or {})
     notes = []
+    names = list(dict.fromkeys(x["img"] for x in script if x.get("img")))
+    need = [n for n in names if n not in src and not os.path.exists(os.path.join(job, "img", n))]
+    if need and meta.get("img_query"):
+        import find_images
+        found = find_images.find(meta["img_query"], len(need))
+        for n, (url, cr) in zip(need, found):
+            src[n] = url
+            meta.setdefault("credits", {})[n] = cr
+            notes.append(f"{n} 找到圖片 {url}")
+        if found:
+            import json
+            json.dump(meta, open(os.path.join(job, "meta.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            cp = os.path.join(job, "caption.txt")
+            if os.path.exists(cp):
+                cap = open(cp, encoding="utf-8").read()
+                line = "圖片來源：" + "；".join(dict.fromkeys(c.replace("圖片：", "") for _, c in found))
+                if "圖片來源" not in cap:
+                    cap = cap.replace("🌐 twinfo.huhm.cc", line + "\n🌐 twinfo.huhm.cc", 1)
+                    open(cp, "w", encoding="utf-8").write(cap)
     for name, url in src.items():
         p = os.path.join(job, "img", name)
         if os.path.exists(p):
@@ -84,7 +103,7 @@ def ensure(job, meta, script):
         n = x.get("img")
         if n and not os.path.exists(os.path.join(job, "img", n)):
             card(os.path.join(job, "img", n), x.get("title") or x.get("tag"), x.get("sub"), k)
-            meta.setdefault("credits", {})[n] = ""
+            meta.setdefault("credits", {}).pop(n, None)
             notes.append(f"{n} 不存在，已產生文字圖卡")
     return notes
 
