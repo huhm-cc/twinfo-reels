@@ -14,6 +14,9 @@ LANG = meta.get("lang", "zh")
 VOICE, RATE = ("en-US-AndrewNeural", "+5%") if LANG == "en" else ("zh-TW-YunJheNeural", "+15%")
 ENV = {k: v for k, v in os.environ.items() if "proxy" not in k.lower()}
 TRIES = int(os.environ.get("TTS_TRIES", "30"))
+WORKERS = int(os.environ.get("TTS_WORKERS", "2"))   # 4 條平行時雲哲常整批 NoAudioReceived
+BUDGET = float(os.environ.get("TTS_BUDGET_S", "240"))  # 總時限：超過就早點失敗，避免錯過 8 分鐘發文窗口
+T0 = time.time()
 
 
 def one(x):
@@ -24,18 +27,21 @@ def one(x):
     texts = [x["say"], re.sub(r"[！!？?～~「」『』]", "，", x["say"]).strip("，")]
     err = ""
     for attempt in range(TRIES):
+        if time.time() - T0 > BUDGET:
+            err = f"超過配音總時限 {BUDGET:.0f}s；" + err
+            break
         r = subprocess.run([sys.executable, "-m", "edge_tts", "--voice", VOICE, "--rate=" + RATE,
                             "--text", texts[attempt % 2], "--write-media", raw], env=ENV, capture_output=True, text=True)
         if r.returncode == 0 and os.path.exists(raw) and os.path.getsize(raw) > 1000:
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-ar", "44100", "-ac", "1", wav], check=True)
             return x["id"], "ok", attempt + 1
         err = (r.stderr or "")[-300:]
-        time.sleep(min(1 + attempt, 8))
-    return x["id"], "fail: " + err, TRIES
+        time.sleep(min(2 + attempt, 6))
+    return x["id"], "fail: " + err, attempt + 1
 
 
 t0 = time.time()
-with ThreadPoolExecutor(4) as ex:
+with ThreadPoolExecutor(WORKERS) as ex:
     res = list(ex.map(one, script))
 print("tts", VOICE, RATE, res, f"{time.time() - t0:.1f}s")
 bad = [r for r in res if str(r[1]).startswith("fail")]
