@@ -4,17 +4,19 @@
  "status": "dry_run_ok",
  "error": null,
  "timing": {
-  "tts_s": 211.6,
-  "render_s": 44.7,
-  "total_s": 257.3
+  "tts_s": 414.6,
+  "render_s": 49.4,
+  "total_s": 465.2
  },
  "zernio_key_set": true,
  "video": {
   "file": "reel.mp4",
   "width": 1080,
   "height": 1920,
-  "duration": 15.0,
-  "warnings": []
+  "duration": 18.87,
+  "warnings": [
+   "WARNING: 二選一旁白 1.93s 太長，請把 say 縮到 12 字內（英文約 6 個字）"
+  ]
  },
  "site_auth_check": {
   "ok": true,
@@ -24,6 +26,6 @@
    "upserted": 0
   }
  },
- "updated_at": "2026-12-12T01:51:01+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/48839901075"
+ "updated_at": "2026-12-12T02:01:41+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/48841230825"
 }
