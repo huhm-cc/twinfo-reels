@@ -1,0 +1,36 @@
+[
+ {
+  "id": 1,
+  "say": "星宇航空預期 2027 年營，運樂觀 首季訂位年增四成！",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "今日焦點",
+  "title": "星宇航空預期 ",
+  "sub": "自由時報、中央社",
+  "hook": "星宇航空",
+  "kw": [
+   "星宇航空"
+  ]
+ },
+ {
+  "id": 2,
+  "say": "星宇航空執行長翟健華，在法說會指出，2027 年首季，訂位預計年增四成，受 AI 需求及半導，體產業鏈接軌影響。",
+  "en": null,
+  "img": "b.jpg",
+  "tag": "重點1",
+  "title": "星宇航空",
+  "sub": "自由時報、中央社",
+  "kw": [
+   "星宇航空"
+  ]
+ },
+ {
+  "id": 3,
+  "say": "追蹤 Taiwan INFO，每天帶你看懂台灣。",
+  "en": "Follow Taiwan INFO to understand Taiwan every day.",
+  "img": null,
+  "tag": "",
+  "title": "",
+  "sub": ""
+ }
+]

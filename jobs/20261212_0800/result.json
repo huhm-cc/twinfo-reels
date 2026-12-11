@@ -1,0 +1,29 @@
+{
+ "job": "jobs/20261212_0800",
+ "dry_run": true,
+ "status": "dry_run_ok",
+ "error": null,
+ "timing": {
+  "tts_s": 211.6,
+  "render_s": 44.7,
+  "total_s": 257.3
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 15.0,
+  "warnings": []
+ },
+ "site_auth_check": {
+  "ok": true,
+  "auth": "oidc",
+  "response": {
+   "ok": true,
+   "upserted": 0
+  }
+ },
+ "updated_at": "2026-12-12T01:51:01+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/48839901075"
+}

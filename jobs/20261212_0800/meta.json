@@ -1,0 +1,28 @@
+{
+ "date": "2026.12.12",
+ "category": "新聞",
+ "series": "今日焦點 #1",
+ "topic": "星宇航空預期 2027 年營運樂觀 首季訂位年增四成（自由時報、中央社）",
+ "cover_title": "星宇航空預期 2027 ",
+ "cover_sub": null,
+ "publish_at": "2026-12-12 08:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：4300streetcar／Wikimedia Commons（CC BY 4.0）",
+  "b.jpg": "圖片：Flickr user Axwel／Wikimedia Commons（CC BY 2.0）"
+ },
+ "img_query": [
+  "星宇航空",
+  "航空業",
+  "營運展望",
+  "長程航線",
+  "半導體產業",
+  "星宇",
+  "Taiwan"
+ ],
+ "news_id": "20261211-4093a582",
+ "news_url": "https://twinfo.huhm.cc/articles/20261211-4093a582",
+ "auto": true,
+ "max_chars": 95,
+ "site_link": "/articles/20261211-4093a582"
+}
