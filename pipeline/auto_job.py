@@ -53,14 +53,32 @@ def clean(t):
     t = re.sub(r"[「」『』【】《》〈〉\"“”]", "", t)
     t = re.sub(r"[（(][^）)]{0,40}[）)]", "", t)          # 括號補充不唸
     t = re.sub(r"\s+", " ", t).strip()
+    t = re.sub(r"(?<=[\u4e00-\u9fff]) (?=[\u4e00-\u9fff])", "，", t)
     return t
 
 
+_CC = None
+
+
 def words(t):
+    """斷詞：先轉簡體給 jieba 切（jieba 只認簡體），再用同樣長度切回原本的繁體字。"""
+    global _CC
     try:
         import jieba
         jieba.setLogLevel(60)
-        return [w for w in jieba.cut(t) if w]
+        if _CC is None:
+            try:
+                from opencc import OpenCC
+                _CC = OpenCC("t2s")
+            except ImportError:
+                _CC = False
+        st = _CC.convert(t) if _CC else t
+        if len(st) != len(t):
+            st = t
+        out, i = [], 0
+        for w in jieba.cut(st):
+            out.append(t[i:i + len(w)]); i += len(w)
+        return [w for w in out if w]
     except ImportError:
         return re.findall(r"[A-Za-z0-9.\-+%/&'’]+|.", t)
 
@@ -78,7 +96,8 @@ def wrap(piece, n=SEG):
             if cur:
                 out.append(cur); cur = ""
             out.append(w[:n]); w = w[n:]
-        if cur and (len(cur) + len(w) > n or (len(cur) >= target and len(out) < k - 1)):
+        glue = bool(re.search(r"[0-9A-Za-z]\s*$", cur))     # 數字後面接單位（2027 年）不要斷開
+        if cur and (len(cur) + len(w) > n or (len(cur) >= target and len(out) < k - 1 and not glue)):
             out.append(cur); cur = ""
         cur += w
     if cur:
@@ -197,7 +216,7 @@ def build(item, slot, max_chars, series_next):
     # 旁白：標題 → 摘要句子（不夠再從內文補）→ CTA
     hook_say = to_say(title + "！")
     body = []
-    budget = max_chars - nchar(hook_say) - nchar(CTA)
+    budget = max_chars - nchar(hook_say) - nchar(CTA) - 8
     for s in sentences(summary) + sentences(article):
         if any(s[:10] in b for b in body):
             continue
@@ -215,16 +234,30 @@ def build(item, slot, max_chars, series_next):
         body.append(sv); budget -= nchar(sv)
         if len(body) >= 3:
             break
+    # 一張圖一段：太長的句子拆成多段（每段 ≤30 字），畫面節奏跟以前的 Reels 一樣
+    split = []
+    for sv in body:
+        end = sv[-1] if sv[-1] in "。！？" else "。"
+        acc = []
+        for g in sv.rstrip("。！？").split("，"):
+            if acc and nchar("，".join(acc + [g])) > 30:
+                split.append("，".join(acc) + "。"); acc = []
+            acc.append(g)
+        if acc:
+            split.append("，".join(acc) + end)
+    body = split[:4]
     hook_word = next((t for t in tags if 2 <= len(t) <= 5 and t in hook_say), None) or short(title, 4)
     imgs = ["a.jpg", "b.jpg", "c.jpg"]
     script = [{"id": 1, "say": hook_say, "en": en(item.get("title")) or None, "img": "a.jpg",
-               "tag": sname, "title": short(title, 8), "sub": short(src_names, 8), "hook": hook_word,
+               "tag": sname, "title": short(title, 8).strip(), "sub": short(src_names, 8), "hook": hook_word,
                "kw": [hook_word] if hook_word in hook_say else []}]
     for i, sv in enumerate(body):
         kw = [t for t in tags if t in sv][:2]
         head = kw[0] if kw else short(sv, 8)
         script.append({"id": i + 2, "say": sv, "en": None, "img": imgs[(i + 1) % 3], "tag": f"重點{i + 1}",
                        "title": short(head, 8), "sub": short(src_names, 8), "kw": kw})
+    script.append({"id": len(script) + 1, "say": "你怎麼看？留言A或B！", "en": "What do you think? Comment A or B!",
+                   "img": None, "tag": "你覺得", "title": short(title, 8).strip(), "sub": "二選一", "poll": ["看好", "不看好"]})
     script.append({"id": len(script) + 1, "say": CTA, "en": "Follow Taiwan INFO to understand Taiwan every day.",
                    "img": None, "tag": "", "title": "", "sub": ""})
 
@@ -240,7 +273,7 @@ def build(item, slot, max_chars, series_next):
     pts = [s.rstrip("。") for s in sentences(summary)][:3] or [s.rstrip("。") for s in sentences(article)][:3]
     hashtags = " ".join("#" + re.sub(r"\s+", "", t) for t in [sname] + tags) + " #taiwan #TaiwanINFO #台灣新聞"
     caption = (f"{emoji} {series}｜{title}\n\n" + "\n".join("📌 " + p for p in pts) +
-               f"\n\n你怎麼看？留言告訴我們 👇\n\n資料來源：{src_names}\n🌐 twinfo.huhm.cc\n\n{hashtags}\n")
+               f"\n\n看好還是不看好？留言 A 或 B！👇\n\n資料來源：{src_names}\n🌐 twinfo.huhm.cc\n\n{hashtags}\n")
 
     art = clean(article)
     if nchar(art) < 200:
@@ -256,7 +289,7 @@ def build(item, slot, max_chars, series_next):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--slot", nargs=2, metavar=("DATE", "HH:MM"))
-    ap.add_argument("--max-chars", type=int, default=95)
+    ap.add_argument("--max-chars", type=int, default=120)
     ap.add_argument("--dry-news")
     ap.add_argument("--reuse", help="已存在的 job 資料夾：沿用同一則新聞重做（縮字數用）")
     a = ap.parse_args()

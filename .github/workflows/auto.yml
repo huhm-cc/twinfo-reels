@@ -53,6 +53,7 @@ jobs:
         env:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           TWINFO_API_KEY: ${{ secrets.TWINFO_API_KEY }}
+          TTS_BUDGET_S: '480'     # 預約發文提早 1.5 小時做，配音可以等久一點
           J: ${{ steps.gen.outputs.job }}
           DRY: ${{ inputs.dry_run }}
         run: |
