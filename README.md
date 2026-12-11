@@ -1,7 +1,15 @@
 # twinfo-reels
 
 Taiwan INFO（IG @taiwan.info、YouTube「TaiwanINFO 台灣資訊」）每日 Reels／Shorts 的自動產製管線。
-**2026-12-12 起全自動**：雲端排程任務每天 2 次依 [PRODUCER.md](PRODUCER.md) 選題、寫腳本與文案、指定圖片網址並 push（時段 08:00、12:20、20:00、22:00）；**配音、下載圖片、渲染、發布、網站同步全部在 GitHub Actions 執行。**
+**2026-12-12 起全自動（不經過 Claude／Hark）**：`auto.yml` 在每個時段（台北 08:00、12:20、20:00、22:00）前約 1.5 小時由 GitHub 排程啟動，
+從 `https://twinfo.huhm.cc/api/v1/news` 抓**最新一則還沒做過的新聞**，用 `pipeline/auto_job.py` 依規則產生旁白、字幕、文案、文章（圖片為自動文字圖卡），
+再配音、渲染、用 Zernio **預約**在準點發 IG＋YouTube，最後把 job 與 result.json commit 回來。
+新聞類別 news → 今日焦點 #N、tech → 台灣科技 #N。影片超過 30 秒會自動縮短旁白重做；配音失敗會自動重試；
+一次排程沒成功，30 分鐘後的下一次檢查會用同一則新聞再做。手動：Actions → auto → Run workflow（可填時段）。
+
+**必要 Secrets**：`TWINFO_API_KEY`（twinfo.huhm.cc 個人檔案 → API 金鑰，`twk_` 開頭）、`ZERNIO_API_KEY`。
+
+手動 push `jobs/…` 資料夾的舊流程（reel.yml）仍可用。
 
 ```
 Hark push jobs/YYYYMMDD_HHMM/ ──► reel.yml
