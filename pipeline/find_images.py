@@ -4,7 +4,7 @@ import html, json, re, urllib.parse, urllib.request
 
 UA = "TaiwanINFO-reels/1.0 (https://twinfo.huhm.cc; GitHub Actions)"
 OK_LIC = re.compile(r"public domain|^pd|cc0|cc[- ]by(-sa)?( \d|$)", re.I)
-BAD = re.compile(r"logo|flag|map|icon|seal|emblem|coat.of.arms|signature|diagram|chart|徽|旗|地圖|標誌", re.I)
+BAD = re.compile(r"logo|flag|map|icon|seal|emblem|coat.of.arms|signature|diagram|chart|graph|infographic|valuation|statistic|comparison|ranking|largest|徽|旗|地圖|標誌", re.I)
 
 
 def get(url, **q):
