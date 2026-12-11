@@ -256,7 +256,7 @@ def build(item, slot, max_chars, series_next):
         head = kw[0] if kw else short(sv, 8)
         script.append({"id": i + 2, "say": sv, "en": None, "img": imgs[(i + 1) % 3], "tag": f"重點{i + 1}",
                        "title": short(head, 8), "sub": short(src_names, 8), "kw": kw})
-    script.append({"id": len(script) + 1, "say": "你怎麼看？留言A或B！", "en": "What do you think? Comment A or B!",
+    script.append({"id": len(script) + 1, "say": "你選A還是B？", "en": "A or B?",
                    "img": None, "tag": "你覺得", "title": short(title, 8).strip(), "sub": "二選一", "poll": ["看好", "不看好"]})
     script.append({"id": len(script) + 1, "say": CTA, "en": "Follow Taiwan INFO to understand Taiwan every day.",
                    "img": None, "tag": "", "title": "", "sub": ""})
@@ -327,6 +327,13 @@ def main():
         if m:
             nxt[m.group(1).strip()] = int(m.group(2))
     script, meta, caption, art = build(item, slot, a.max_chars, nxt)
+    prev = os.path.join(job, "news.json")
+    if os.path.exists(prev) and str(json.load(open(prev, encoding="utf-8")).get("id")) != str(item.get("id")):
+        import shutil   # 換了新聞：舊圖片與舊結果不能沿用
+        shutil.rmtree(os.path.join(job, "img"), ignore_errors=True)
+        for f in ("result.json",):
+            if os.path.exists(os.path.join(job, f)):
+                os.remove(os.path.join(job, f))
     os.makedirs(os.path.join(job, "img"), exist_ok=True)
     for f, v in (("script.json", script), ("meta.json", meta), ("article.json", art), ("news.json", item)):
         json.dump(v, open(os.path.join(job, f), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
