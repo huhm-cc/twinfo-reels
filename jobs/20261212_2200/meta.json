@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.12",
+ "category": "新聞",
+ "series": "今日焦點 #3",
+ "topic": "秦慧珠分析盧秀燕挑戰2028總統大選的優劣勢（自由時報）",
+ "cover_title": "秦慧珠分析盧秀燕挑戰",
+ "cover_sub": null,
+ "publish_at": "2026-12-12 22:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Sunstarlee／Wikimedia Commons（CC BY-SA 3.0）",
+  "b.jpg": "圖片：Taichung photo／Wikimedia Commons（CC BY-SA 4.0）",
+  "c.jpg": "圖片：美國之音 張永泰／Wikimedia Commons（Public domain）"
+ },
+ "img_query": [
+  "盧秀燕",
+  "國民黨",
+  "2028大選",
+  "秦慧珠",
+  "台中市",
+  "總統",
+  "Taiwan"
+ ],
+ "news_id": "20261212-9734c546",
+ "news_url": "https://twinfo.huhm.cc/articles/20261212-9734c546",
+ "auto": true,
+ "max_chars": 120,
+ "site_link": "/articles/20261212-9734c546"
+}

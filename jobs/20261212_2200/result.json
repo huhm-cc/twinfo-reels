@@ -1,0 +1,41 @@
+{
+ "job": "jobs/20261212_2200",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": null,
+ "timing": {
+  "tts_s": 11.5,
+  "render_s": 50.7,
+  "publish_s": 2.6,
+  "total_s": 70.3
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 19.57,
+  "warnings": []
+ },
+ "post_id": "6b1d3a36ded26a881086d033",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-12T22:04:00+08:00",
+ "date": "2026-12-12",
+ "slot": "22:00",
+ "category": "新聞",
+ "lang": "zh",
+ "topic": "秦慧珠分析盧秀燕挑戰2028總統大選的優劣勢（自由時報）",
+ "series": "今日焦點 #3",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/articles/20261212-9734c546?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-12T20:12:40+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/48972609572",
+ "site": {
+  "ok": true,
+  "auth": "oidc",
+  "at": "2026-12-12T20:12:40+08:00"
+ }
+}
