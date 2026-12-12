@@ -1,0 +1,37 @@
+name: cloudflare
+# 部署 Cloudflare Worker 定時觸發器（cloudflare/），由它每 10 分鐘叫 auto.yml，取代不可靠的 GitHub 內建排程。
+# 需要 Secrets：CLOUDFLARE_API_TOKEN（Workers 編輯權限）、GH_DISPATCH_TOKEN（GitHub fine-grained token，本 repo 的 Actions: Read and write）。
+on:
+  push:
+    branches: [main]
+    paths: ['cloudflare/**', '.github/workflows/cloudflare.yml']
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: 檢查 Secrets
+        env:
+          CF: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          GH: ${{ secrets.GH_DISPATCH_TOKEN }}
+        run: |
+          [ -n "$CF" ] || { echo "::error::缺 CLOUDFLARE_API_TOKEN"; exit 1; }
+          [ -n "$GH" ] || { echo "::error::缺 GH_DISPATCH_TOKEN"; exit 1; }
+      - name: 部署 Worker 與 GH_TOKEN
+        working-directory: cloudflare
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          GH: ${{ secrets.GH_DISPATCH_TOKEN }}
+        run: |
+          npx -y wrangler@4 deploy
+          printf '%s' "$GH" | npx -y wrangler@4 secret put GH_TOKEN
+      - name: 測試 GitHub token 能觸發 auto
+        env:
+          GH: ${{ secrets.GH_DISPATCH_TOKEN }}
+        run: |
+          code=$(curl -s -o /tmp/r -w '%{http_code}' -H "Authorization: Bearer $GH" -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/${{ github.repository }}/actions/workflows/auto.yml)
+          [ "$code" = 200 ] || { cat /tmp/r; echo "::error::GH_DISPATCH_TOKEN 讀不到 auto.yml（$code）"; exit 1; }
+          echo "OK：Worker 已部署，每 10 分鐘觸發 auto" >> "$GITHUB_STEP_SUMMARY"
