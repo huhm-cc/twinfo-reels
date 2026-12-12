@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261212_2200",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": null,
  "timing": {
   "tts_s": 11.5,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b1d3a36ded26a881086d033",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-12T22:04:00+08:00",
  "date": "2026-12-12",
@@ -27,15 +27,18 @@
  "lang": "zh",
  "topic": "秦慧珠分析盧秀燕挑戰2028總統大選的優劣勢（自由時報）",
  "series": "今日焦點 #3",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/Dg2efXZAvVq/",
+ "yt_url": "https://www.youtube.com/watch?v=AaGhz4aV5PM",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/articles/20261212-9734c546?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-12T20:12:40+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/48972609572",
+ "updated_at": "2026-12-13T04:13:29+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49020896861",
  "site": {
   "ok": true,
   "auth": "oidc",
-  "at": "2026-12-12T20:12:40+08:00"
- }
+  "at": "2026-12-13T04:13:29+08:00"
+ },
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-12T22:06:48+08:00"
 }
