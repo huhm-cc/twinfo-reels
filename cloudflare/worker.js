@@ -23,6 +23,10 @@ export default {
     if (res.status !== 204) throw new Error(`GitHub dispatch 失敗 ${res.status} ${res.body}`);
   },
   async fetch(req, env) {
+    if (new URL(req.url).pathname === "/run") {   // 手動測試：立刻觸發一次（auto 沒有要做的時段會自己結束）
+      const res = await dispatch(env);
+      return new Response(`GitHub dispatch ${res.status} ${res.body}\n`, { status: res.status === 204 ? 200 : 502 });
+    }
     return new Response("twinfo-reels-cron OK：每 10 分鐘觸發 GitHub auto.yml\n", { headers: { "content-type": "text/plain; charset=utf-8" } });
   },
 };

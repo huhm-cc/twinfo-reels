@@ -34,4 +34,7 @@ jobs:
           code=$(curl -s -o /tmp/r -w '%{http_code}' -H "Authorization: Bearer $GH" -H "Accept: application/vnd.github+json" \
             https://api.github.com/repos/${{ github.repository }}/actions/workflows/auto.yml)
           [ "$code" = 200 ] || { cat /tmp/r; echo "::error::GH_DISPATCH_TOKEN 讀不到 auto.yml（$code）"; exit 1; }
+          sleep 5
+          out=$(curl -s https://twinfo-reels-cron.aicoding2025tw.workers.dev/run); echo "$out" | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "$out" | grep -q "dispatch 204" || { echo "::error::Worker 觸發 GitHub 失敗：GH_DISPATCH_TOKEN 需要本 repo 的 Actions: Read and write 權限"; exit 1; }
           echo "OK：Worker 已部署，每 10 分鐘觸發 auto" >> "$GITHUB_STEP_SUMMARY"
