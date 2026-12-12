@@ -1,0 +1,41 @@
+{
+ "job": "jobs/20261212_2000",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": null,
+ "timing": {
+  "tts_s": 68.2,
+  "render_s": 50.3,
+  "publish_s": 3.0,
+  "total_s": 125.4
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 19.83,
+  "warnings": []
+ },
+ "post_id": "6b1d1e46b2554eb6a261013e",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-12T20:02:25+08:00",
+ "date": "2026-12-12",
+ "slot": "20:00",
+ "category": "新聞",
+ "lang": "zh",
+ "topic": "美光勞資爭議持續延燒，桃園工會發動絕食要求核發工會證書（自由時報）",
+ "series": "今日焦點 #2",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/articles/20261212-b8d4b4e9?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-12T18:13:29+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/48961704196",
+ "site": {
+  "ok": true,
+  "auth": "oidc",
+  "at": "2026-12-12T18:13:29+08:00"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.12",
+ "category": "新聞",
+ "series": "今日焦點 #2",
+ "topic": "美光勞資爭議持續延燒，桃園工會發動絕食要求核發工會證書（自由時報）",
+ "cover_title": "美光勞資爭議持續延燒",
+ "cover_sub": null,
+ "publish_at": "2026-12-12 20:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：中岑 范姜 from 台北, 台灣／Wikimedia Commons（CC BY-SA 2.0）",
+  "b.jpg": "圖片：VOA／Wikimedia Commons（Public domain）",
+  "c.jpg": "圖片：Stefano Bolognini／Wikimedia Commons（CC BY 3.0）"
+ },
+ "img_query": [
+  "美光",
+  "勞資爭議",
+  "桃園工會",
+  "工會成立",
+  "絕食抗爭",
+  "爭議",
+  "Taiwan"
+ ],
+ "news_id": "20261212-b8d4b4e9",
+ "news_url": "https://twinfo.huhm.cc/articles/20261212-b8d4b4e9",
+ "auto": true,
+ "max_chars": 120,
+ "site_link": "/articles/20261212-b8d4b4e9"
+}
