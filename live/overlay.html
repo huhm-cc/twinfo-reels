@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><title>TaiwanINFO LIVE</title>
+<style>
+@font-face{font-family:N;src:url(../assets/fonts/NotoSansTC.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1280px;height:720px;overflow:hidden;font-family:N,sans-serif;color:#fff;background:#0b1d33}
+#bg{position:absolute;inset:0;background:radial-gradient(circle at 20% 20%,#1f5c8f 0,transparent 45%),radial-gradient(circle at 80% 70%,#7a2d5c 0,transparent 45%),#0b1d33;animation:drift 30s ease-in-out infinite alternate}
+@keyframes drift{to{filter:hue-rotate(40deg)}}
+.dot{position:absolute;border-radius:50%;background:#fff;opacity:.08;animation:float linear infinite}
+@keyframes float{from{transform:translateY(760px)}to{transform:translateY(-80px)}}
+header{position:absolute;top:28px;left:40px;right:40px;display:flex;align-items:center;gap:18px}
+header img{height:64px;border-radius:12px}
+header h1{font-size:30px;font-weight:900;letter-spacing:1px}
+.live{margin-left:auto;background:#e11d48;padding:6px 16px;border-radius:8px;font-weight:900;font-size:20px;display:flex;align-items:center;gap:8px}
+.live i{width:10px;height:10px;border-radius:50%;background:#fff;animation:blink 1s infinite}
+@keyframes blink{50%{opacity:.2}}
+#clock{font-size:22px;opacity:.85;font-variant-numeric:tabular-nums}
+main{position:absolute;top:150px;left:0;right:0;text-align:center}
+.label{font-size:30px;opacity:.85;font-weight:700}
+#subs{font-size:180px;font-weight:900;line-height:1.1;font-variant-numeric:tabular-nums;text-shadow:0 8px 40px rgba(0,0,0,.4);transition:transform .4s}
+#subs.bump{transform:scale(1.08)}
+.goal{width:640px;height:22px;margin:18px auto 6px;border-radius:11px;background:rgba(255,255,255,.15);overflow:hidden}
+.goal div{height:100%;width:0;background:linear-gradient(90deg,#38bdf8,#f472b6);transition:width 1s}
+#goaltxt{font-size:20px;opacity:.8}
+.cta{margin-top:22px;font-size:26px;font-weight:700}
+.cta b{color:#fbbf24}
+#ticker{position:absolute;bottom:0;left:0;right:0;height:58px;background:rgba(0,0,0,.45);display:flex;align-items:center;overflow:hidden}
+#ticker .tag{white-space:nowrap;flex-shrink:0;background:#fbbf24;color:#111;font-weight:900;padding:0 18px;height:100%;display:flex;align-items:center;font-size:22px;z-index:2}
+#run{white-space:nowrap;font-size:24px;padding-left:100%;animation:scroll 90s linear infinite}
+@keyframes scroll{to{transform:translateX(-100%)}}
+#upd{position:absolute;bottom:68px;right:24px;font-size:14px;opacity:.5}
+</style></head><body>
+<div id="bg"></div>
+<header><img src="../assets/taiwaninfo_logo_official.png"><h1>TaiwanINFO 台灣資訊</h1><div id="clock"></div><div class="live"><i></i>LIVE</div></header>
+<main>
+ <div class="label">即時訂閱人數 Live Subscribers</div>
+ <div id="subs">—</div>
+ <div class="goal"><div id="bar"></div></div>
+ <div id="goaltxt"></div>
+ <div class="cta">還沒訂閱？按下 <b>訂閱</b> 看數字跳動！ 每天 4 支台灣新聞 Shorts</div>
+</main>
+<div id="upd"></div>
+<div id="ticker"><div class="tag">最新新聞</div><div id="run">Taiwan INFO｜每天帶你看懂台灣　twinfo.huhm.cc</div></div>
+<script>
+for(let i=0;i<24;i++){const d=document.createElement('div');d.className='dot';const s=6+Math.random()*30;
+d.style.cssText=`width:${s}px;height:${s}px;left:${Math.random()*1280}px;animation-duration:${14+Math.random()*20}s;animation-delay:-${Math.random()*30}s`;document.body.appendChild(d)}
+function tick(){const t=new Date().toLocaleString('zh-TW',{timeZone:'Asia/Taipei',hour12:false,month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit'});document.getElementById('clock').textContent=t}
+setInterval(tick,1000);tick();
+let last=null;
+async function load(){try{const d=await (await fetch('data.json?'+Date.now())).json();
+ if(d.subs!=null){const el=document.getElementById('subs');el.textContent=d.subs_text||d.subs.toLocaleString();
+  if(last!==null&&d.subs!==last){el.classList.add('bump');setTimeout(()=>el.classList.remove('bump'),500)}last=d.subs;
+  let g=100;const st=[1,2,5];for(let e=2;e<9;e++){let f=false;for(const k of st){if(k*10**e>d.subs){g=k*10**e;f=true;break}}if(f)break}
+  document.getElementById('bar').style.width=Math.min(100,d.subs/g*100)+'%';
+  document.getElementById('goaltxt').textContent=`目標 ${g.toLocaleString()} 訂閱，還差 ${(g-d.subs).toLocaleString()}`}
+ if(d.news&&d.news.length){const r=document.getElementById('run');const txt=d.news.join('　｜　')+'　｜　twinfo.huhm.cc';if(r.textContent!==txt)r.textContent=txt}
+ document.getElementById('upd').textContent='更新 '+(d.updated||'')}catch(e){}}
+setInterval(load,10000);load();
+</script></body></html>

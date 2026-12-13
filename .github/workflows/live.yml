@@ -1,0 +1,63 @@
+name: live
+# 雲端 24 小時直播：即時訂閱人數＋最新新聞跑馬燈＋背景音樂，推到 YouTube。
+# 需要 Secrets：YOUTUBE_STREAM_KEY（YouTube Studio → 直播 → 串流金鑰），可選 TWINFO_API_KEY（新聞跑馬燈）、GH_DISPATCH_TOKEN（接力重開）。
+# 每次最長約 5 小時 50 分，結束前自動觸發下一輪接力（中間會斷線幾分鐘，YouTube 同一把金鑰會接回同一個直播）。
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: '這一輪直播幾分鐘（最多 345）'
+        default: '345'
+      relay:
+        description: '結束後自動接力下一輪'
+        type: boolean
+        default: true
+concurrency:
+  group: live
+  cancel-in-progress: false
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v5
+      - name: 檢查金鑰
+        env:
+          KEY: ${{ secrets.YOUTUBE_STREAM_KEY }}
+        run: '[ -n "$KEY" ] || { echo "::error::缺 YOUTUBE_STREAM_KEY（repo Settings → Secrets → Actions 新增）"; exit 1; }'
+      - name: 安裝
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq xvfb ffmpeg fonts-noto-cjk >/dev/null
+          pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null
+      - name: 直播
+        env:
+          KEY: ${{ secrets.YOUTUBE_STREAM_KEY }}
+          TWINFO_API_KEY: ${{ secrets.TWINFO_API_KEY }}
+          MIN: ${{ inputs.minutes || '345' }}
+        run: |
+          python -m http.server 8000 >/dev/null 2>&1 &
+          python live/feed.py > feed.log 2>&1 &
+          Xvfb :99 -screen 0 1280x720x24 -nocursor >/dev/null 2>&1 &
+          sleep 2; export DISPLAY=:99
+          python live/show.py http://localhost:8000/live/overlay.html > show.log 2>&1 &
+          sleep 15
+          ls assets/bgm/*.flac | shuf > bgm.txt; sed -i "s/^/file '/;s/$/'/" bgm.txt
+          for i in $(seq 1 6); do cat bgm.txt; done > playlist.txt
+          SEC=$(( MIN * 60 ))
+          ffmpeg -hide_banner -loglevel warning -stats_period 60 \
+            -f x11grab -video_size 1280x720 -framerate 30 -draw_mouse 0 -i :99 \
+            -f concat -safe 0 -stream_loop -1 -i playlist.txt \
+            -map 0:v -map 1:a -c:v libx264 -preset veryfast -tune zerolatency -pix_fmt yuv420p \
+            -b:v 2500k -maxrate 2500k -bufsize 5000k -g 60 -keyint_min 60 \
+            -c:a aac -b:a 128k -ar 44100 -af volume=0.35 -t $SEC \
+            -f flv "rtmp://a.rtmp.youtube.com/live2/$KEY" || echo "::warning::ffmpeg 結束代碼 $?"
+          tail -5 feed.log
+      - name: 接力下一輪
+        if: ${{ !cancelled() && inputs.relay }}
+        env:
+          GH: ${{ secrets.GH_DISPATCH_TOKEN }}
+        run: |
+          [ -n "$GH" ] || exit 0
+          curl -s -o /dev/null -w '%{http_code}\n' -X POST -H "Authorization: Bearer $GH" -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/${{ github.repository }}/actions/workflows/live.yml/dispatches \
+            -d '{"ref":"main","inputs":{"minutes":"345","relay":true}}'

@@ -7,3 +7,4 @@ jobs/*/cover.jpg
 jobs/*/render_info.json
 __pycache__/
 jobs.txt
+live/data.json
