@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.13",
+ "category": "新聞",
+ "series": "今日焦點 #5",
+ "topic": "行政院修法納入核安三原則，卓榮泰強調需社會共識（自由時報、中央社）",
+ "cover_title": "行政院修法納入核安三原則",
+ "cover_sub": null,
+ "publish_at": "2026-12-13 12:20",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：ShinRyu Forgers／Wikimedia Commons（CC BY-SA 4.0）",
+  "b.jpg": "圖片：Toach japan／Wikimedia Commons（CC BY-SA 3.0）",
+  "c.jpg": "圖片：Venation／Wikimedia Commons（CC BY-SA 3.0）"
+ },
+ "img_query": [
+  "核安三原則",
+  "核廢料",
+  "社會共識",
+  "行政院",
+  "卓榮泰",
+  "核安",
+  "Taiwan"
+ ],
+ "news_id": "20261211-2275a43a",
+ "news_url": "https://twinfo.huhm.cc/articles/20261211-2275a43a",
+ "auto": true,
+ "max_chars": 120,
+ "site_link": "/articles/20261211-2275a43a"
+}

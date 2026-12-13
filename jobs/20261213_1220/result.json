@@ -1,0 +1,41 @@
+{
+ "job": "jobs/20261213_1220",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": null,
+ "timing": {
+  "tts_s": 11.6,
+  "render_s": 39.8,
+  "publish_s": 2.2,
+  "total_s": 57.7
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 18.1,
+  "warnings": []
+ },
+ "post_id": "6b1e03c430f923a4aac041e9",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-13T12:21:12+08:00",
+ "date": "2026-12-13",
+ "slot": "12:20",
+ "category": "新聞",
+ "lang": "zh",
+ "topic": "行政院修法納入核安三原則，卓榮泰強調需社會共識（自由時報、中央社）",
+ "series": "今日焦點 #5",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/articles/20261211-2275a43a?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-13T10:32:38+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49056731063",
+ "site": {
+  "ok": true,
+  "auth": "oidc",
+  "at": "2026-12-13T10:32:38+08:00"
+ }
+}
