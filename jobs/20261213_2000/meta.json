@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.13",
+ "category": "新聞",
+ "series": "今日焦點 #6",
+ "topic": "美國通膨數據推升聯準會升息預期，歐洲股市全線收跌（自由時報、中央社）",
+ "cover_title": "美國通膨數據推升聯準會",
+ "cover_sub": null,
+ "publish_at": "2026-12-13 20:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Renerpho／Wikimedia Commons（CC BY-SA 4.0）",
+  "b.jpg": "圖片：佚名／Wikimedia Commons（Public domain）",
+  "c.jpg": "圖片：Dylanss93／Wikimedia Commons（CC BY-SA 3.0）"
+ },
+ "img_query": [
+  "美國通膨",
+  "聯準會",
+  "歐洲股市",
+  "FTSE 100",
+  "DAX",
+  "美國",
+  "Taiwan"
+ ],
+ "news_id": "20261211-f7de9ac8",
+ "news_url": "https://twinfo.huhm.cc/articles/20261211-f7de9ac8",
+ "auto": true,
+ "max_chars": 120,
+ "site_link": "/articles/20261211-f7de9ac8"
+}

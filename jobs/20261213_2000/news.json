@@ -1,0 +1,43 @@
+{
+ "id": "20261211-f7de9ac8",
+ "slug": "us-inflation-drives-european-stock-declines",
+ "category": "news",
+ "category_name": {
+  "zh": "新聞",
+  "en": "news"
+ },
+ "title": {
+  "zh": "美國通膨數據推升聯準會升息預期 歐洲股市全線收跌"
+ },
+ "summary": {
+  "zh": "美國最新的通膨數據強化了市場預期聯邦準備理事會（Fed）可能再次升息，此舉恐影響美國經濟成長，導致歐洲三大股市當日皆收黑。"
+ },
+ "article": {
+  "zh": "美國最新的通膨數據強化了市場預期聯邦準備理事會（Fed）可能再次升息，市場擔憂升息行動可能威脅全球最大經濟體美國的經濟成長，導致全球股市應聲重挫。\n\n在 2026 年 12 月 10 日的交易中，歐洲三大主要股市皆收黑。倫敦的 FTSE 100 指數下跌 100.85 點，跌幅為 0.92%，最終收報 10877.32 點。\n\n此外，法蘭克福的 DAX 指數下挫 370.21 點，跌幅達 1.43%，收於 25605.05 點。巴黎的 CAC 40 指數也挫跌 114.97 點，跌幅為 1.37%，最終收在 8260.81 點。"
+ },
+ "tags": [
+  "美國通膨",
+  "聯準會",
+  "歐洲股市",
+  "FTSE 100",
+  "DAX",
+  "CAC 40"
+ ],
+ "sources": [
+  {
+   "name": "自由時報",
+   "title": "美通膨數據強化聯準會再度升息預期 歐股收黑",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5669540",
+   "published_at": "2026-12-11T01:36:05+08:00"
+  },
+  {
+   "name": "中央社",
+   "title": "美通膨數據強化聯準會再度升息預期 歐股收黑",
+   "url": "https://www.cna.com.tw/news/afe/202612110005.aspx",
+   "published_at": "2026-12-11T01:28:55+08:00"
+  }
+ ],
+ "published_at": "2026-12-11T05:42:11+08:00",
+ "url": "https://twinfo.huhm.cc/articles/20261211-f7de9ac8",
+ "attribution": "Taiwan INFO 台灣資訊 (https://twinfo.huhm.cc). Rewritten summary of the original reports listed in sources."
+}
