@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261213_0800",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": null,
  "timing": {
   "tts_s": 76.3,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b1dc70aaace3b80dec55835",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-13T07:57:41+08:00",
  "date": "2026-12-13",
@@ -27,15 +27,18 @@
  "lang": "zh",
  "topic": "基輔使館區汽車爆炸致四人喪生，烏方定調俄羅斯恐怖攻擊（公視新聞）",
  "series": "今日焦點 #4",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/Dg3ieLaRkK7/",
+ "yt_url": "https://www.youtube.com/watch?v=oPQxeFQ6_hw",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/articles/20261212-4aefa404?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-13T06:13:33+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49032728553",
+ "updated_at": "2026-12-13T12:47:27+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49068350527",
  "site": {
   "ok": true,
   "auth": "oidc",
-  "at": "2026-12-13T06:13:33+08:00"
- }
+  "at": "2026-12-13T12:47:27+08:00"
+ },
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-13T07:59:17+08:00"
 }
