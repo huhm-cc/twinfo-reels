@@ -1,0 +1,41 @@
+{
+ "job": "jobs/20261214_2000",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": null,
+ "timing": {
+  "tts_s": 42.2,
+  "render_s": 50.2,
+  "publish_s": 2.8,
+  "total_s": 99.6
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 18.0,
+  "warnings": []
+ },
+ "post_id": "6b1fc12c81d7f8f404baebbb",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-14T19:59:55+08:00",
+ "date": "2026-12-14",
+ "slot": "20:00",
+ "category": "科技",
+ "lang": "zh",
+ "topic": "美國國安局強調與AI業者合作防範外國間諜活動（科技新報、中央社）",
+ "series": "台灣科技 #1",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/articles/20261209-162b96dc?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-14T18:13:03+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49262158651",
+ "site": {
+  "ok": true,
+  "auth": "oidc",
+  "at": "2026-12-14T18:13:03+08:00"
+ }
+}

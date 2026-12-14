@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.14",
+ "category": "科技",
+ "series": "台灣科技 #1",
+ "topic": "美國國安局強調與AI業者合作防範外國間諜活動（科技新報、中央社）",
+ "cover_title": "美國國安局強調與AI業者",
+ "cover_sub": null,
+ "publish_at": "2026-12-14 20:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：佚名／Wikimedia Commons（Public domain）",
+  "b.jpg": "圖片：張永泰／Wikimedia Commons（Public domain）",
+  "c.jpg": "圖片：張永泰／Wikimedia Commons（Public domain）"
+ },
+ "img_query": [
+  "美國國安局",
+  "人工智慧",
+  "外國間諜",
+  "密碼學研究",
+  "科技安全",
+  "業者",
+  "Taiwan"
+ ],
+ "news_id": "20261209-162b96dc",
+ "news_url": "https://twinfo.huhm.cc/articles/20261209-162b96dc",
+ "auto": true,
+ "max_chars": 120,
+ "site_link": "/articles/20261209-162b96dc"
+}
