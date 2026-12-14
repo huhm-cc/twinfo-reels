@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261214_2000",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": null,
  "timing": {
   "tts_s": 42.2,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b1fc12c81d7f8f404baebbb",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-14T19:59:55+08:00",
  "date": "2026-12-14",
@@ -27,15 +27,18 @@
  "lang": "zh",
  "topic": "美國國安局強調與AI業者合作防範外國間諜活動（科技新報、中央社）",
  "series": "台灣科技 #1",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/Dg7aO5LBfTG/",
+ "yt_url": "https://www.youtube.com/watch?v=ax7xVD2QqTQ",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/articles/20261209-162b96dc?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-14T18:13:03+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49262158651",
+ "updated_at": "2026-12-15T05:44:07+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49400363529",
  "site": {
   "ok": true,
   "auth": "oidc",
-  "at": "2026-12-14T18:13:03+08:00"
- }
+  "at": "2026-12-15T05:44:07+08:00"
+ },
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-14T20:04:28+08:00"
 }

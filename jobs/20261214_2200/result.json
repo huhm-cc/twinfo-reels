@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261214_2200",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": null,
  "timing": {
   "tts_s": 216.8,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b1fde12d4edc07c433ab0c0",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-14T22:01:51+08:00",
  "date": "2026-12-14",
@@ -27,15 +27,18 @@
  "lang": "zh",
  "topic": "台南運鈔車監守自盜案檢方起訴五嫌，追回部分贓款（公視新聞、中央社）",
  "series": "今日焦點 #10",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/Dg7oA3bBJ8b/",
+ "yt_url": "https://www.youtube.com/watch?v=NVUBAJvfJa4",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/articles/20261209-b7d2d751?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-14T20:16:21+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49283109820",
+ "updated_at": "2026-12-15T05:44:07+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49400363529",
  "site": {
   "ok": true,
   "auth": "oidc",
-  "at": "2026-12-14T20:16:21+08:00"
- }
+  "at": "2026-12-15T05:44:07+08:00"
+ },
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-14T22:05:12+08:00"
 }
