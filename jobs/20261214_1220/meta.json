@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.14",
+ "category": "新聞",
+ "series": "今日焦點 #9",
+ "topic": "花蓮縣長選舉驗票發現票數不符，疑有清點疏漏或人為操作（自由時報、中央社）",
+ "cover_title": "花蓮縣長選舉驗票發現票數",
+ "cover_sub": null,
+ "publish_at": "2026-12-14 12:20",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：JJ58888／Wikimedia Commons（CC0）",
+  "b.jpg": "圖片：Ralff Nestor Nacor／Wikimedia Commons（CC BY-SA 4.0）",
+  "c.jpg": "圖片：MickeyDisney／Wikimedia Commons（CC BY-SA 3.0）"
+ },
+ "img_query": [
+  "花蓮縣長選舉",
+  "驗票",
+  "選票短少",
+  "中原國小",
+  "張峻",
+  "花蓮縣",
+  "Taiwan"
+ ],
+ "news_id": "20261209-9a0f0757",
+ "news_url": "https://twinfo.huhm.cc/articles/20261209-9a0f0757",
+ "auto": true,
+ "max_chars": 120,
+ "site_link": "/articles/20261209-9a0f0757"
+}
