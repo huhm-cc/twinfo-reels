@@ -31,11 +31,14 @@
  "yt_url": null,
  "links_final": false,
  "site_link": "https://twinfo.huhm.cc/articles/20261209-9a0f0757?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-14T10:32:38+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49198934495",
+ "updated_at": "2026-12-14T11:55:11+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49208608718",
  "site": {
   "ok": true,
   "auth": "oidc",
-  "at": "2026-12-14T10:32:38+08:00"
- }
+  "at": "2026-12-14T11:55:11+08:00"
+ },
+ "ig_status": "pending",
+ "yt_status": "pending",
+ "published_at": "2026-12-14T12:22:14+08:00"
 }
