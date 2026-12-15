@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261215_1220",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": null,
  "timing": {
   "tts_s": 8.7,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b20a6c49d73dffecf3b9565",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-15T12:20:52+08:00",
  "date": "2026-12-15",
@@ -27,15 +27,18 @@
  "lang": "zh",
  "topic": "文策院霸凌風波升溫，文化部長承諾依調查結果處理（中央社、自由時報）",
  "series": "今日焦點 #12",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/Dg9KQu6q1Gp/",
+ "yt_url": "https://www.youtube.com/watch?v=Oqq_lvyIhL0",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/articles/20261208-bd1e2e43?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-15T10:32:38+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49447361963",
+ "updated_at": "2026-12-15T18:14:08+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49516244457",
  "site": {
   "ok": true,
   "auth": "oidc",
-  "at": "2026-12-15T10:32:38+08:00"
- }
+  "at": "2026-12-15T18:14:08+08:00"
+ },
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-15T12:23:19+08:00"
 }
