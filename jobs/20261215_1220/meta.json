@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.15",
+ "category": "新聞",
+ "series": "今日焦點 #12",
+ "topic": "文策院霸凌風波升溫，文化部長承諾依調查結果處理（中央社、自由時報）",
+ "cover_title": "文策院霸凌風波升溫",
+ "cover_sub": null,
+ "publish_at": "2026-12-15 12:20",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Solomon203／Wikimedia Commons（CC BY-SA 4.0）",
+  "b.jpg": "圖片：總統府／Wikimedia Commons（CC BY 2.0）",
+  "c.jpg": "圖片：Solomon203／Wikimedia Commons（CC BY-SA 3.0）"
+ },
+ "img_query": [
+  "文策院",
+  "霸凌事件",
+  "李遠",
+  "文化部",
+  "第三方調查",
+  "文策",
+  "Taiwan"
+ ],
+ "news_id": "20261208-bd1e2e43",
+ "news_url": "https://twinfo.huhm.cc/articles/20261208-bd1e2e43",
+ "auto": true,
+ "max_chars": 120,
+ "site_link": "/articles/20261208-bd1e2e43"
+}
