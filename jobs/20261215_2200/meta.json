@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.15",
+ "category": "新聞",
+ "series": "今日焦點 #14",
+ "topic": "美股導入23/5交易模式，實施近乎全天候市場運作（中央社）",
+ "cover_title": "美股導入23/5交易模式",
+ "cover_sub": null,
+ "publish_at": "2026-12-15 22:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Feeiduhjudy／Wikimedia Commons（CC BY-SA 4.0）",
+  "b.jpg": "圖片：Jeffrey Zeldman from Manhattan, USA／Wikimedia Commons（CC BY 2.0）",
+  "c.jpg": "圖片：giggel／Wikimedia Commons（CC BY 3.0）"
+ },
+ "img_query": [
+  "美股",
+  "全天候交易",
+  "那斯達克",
+  "紐約證交所",
+  "市場變動",
+  "交易",
+  "Taiwan"
+ ],
+ "news_id": "20261207-a3657807",
+ "news_url": "https://twinfo.huhm.cc/articles/20261207-a3657807",
+ "auto": true,
+ "max_chars": 120,
+ "site_link": "/articles/20261207-a3657807"
+}

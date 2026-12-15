@@ -1,0 +1,41 @@
+{
+ "job": "jobs/20261215_2200",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": null,
+ "timing": {
+  "tts_s": 125.4,
+  "render_s": 45.4,
+  "publish_s": 3.8,
+  "total_s": 178.9
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 18.8,
+  "warnings": []
+ },
+ "post_id": "6b212f2087a74dad9d2b7a0b",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-15T22:01:28+08:00",
+ "date": "2026-12-15",
+ "slot": "22:00",
+ "category": "新聞",
+ "lang": "zh",
+ "topic": "美股導入23/5交易模式，實施近乎全天候市場運作（中央社）",
+ "series": "今日焦點 #14",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/articles/20261207-a3657807?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-15T20:14:27+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49536893883",
+ "site": {
+  "ok": true,
+  "auth": "oidc",
+  "at": "2026-12-15T20:14:27+08:00"
+ }
+}

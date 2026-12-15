@@ -1,0 +1,67 @@
+[
+ {
+  "id": 1,
+  "say": "美股導入23/5交易模式，實施近乎全天候市場運作！",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "今日焦點",
+  "title": "美股導入23/5",
+  "sub": "中央社",
+  "hook": "美股",
+  "kw": [
+   "美股"
+  ]
+ },
+ {
+  "id": 2,
+  "say": "美國股市自 2026 年，12 月 6 日起啟動每週五，天。",
+  "en": null,
+  "img": "b.jpg",
+  "tag": "重點1",
+  "title": "美國股市自",
+  "sub": "中央社",
+  "kw": []
+ },
+ {
+  "id": 3,
+  "say": "每日 23 小時的交易模式，市場預期初期仍以一般時段為主。",
+  "en": null,
+  "img": "c.jpg",
+  "tag": "重點2",
+  "title": "每日 23 小時",
+  "sub": "中央社",
+  "kw": []
+ },
+ {
+  "id": 4,
+  "say": "但夜間新聞將即時影響股價。",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "重點3",
+  "title": "但夜間新聞將即時",
+  "sub": "中央社",
+  "kw": []
+ },
+ {
+  "id": 5,
+  "say": "你選A還是B？",
+  "en": "A or B?",
+  "img": null,
+  "tag": "你覺得",
+  "title": "美股導入23/5",
+  "sub": "二選一",
+  "poll": [
+   "看好",
+   "不看好"
+  ]
+ },
+ {
+  "id": 6,
+  "say": "追蹤 Taiwan INFO，每天帶你看懂台灣。",
+  "en": "Follow Taiwan INFO to understand Taiwan every day.",
+  "img": null,
+  "tag": "",
+  "title": "",
+  "sub": ""
+ }
+]
