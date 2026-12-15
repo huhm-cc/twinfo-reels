@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.16",
+ "category": "新聞",
+ "series": "今日焦點 #15",
+ "topic": "美司法部證實輝達及黃仁勳無犯罪證據，配合出口法規調查（自由時報）",
+ "cover_title": "美司法部證實輝達及黃仁勳",
+ "cover_sub": null,
+ "publish_at": "2026-12-16 08:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Coolcaesar／Wikimedia Commons（CC BY-SA 4.0）",
+  "b.jpg": "圖片：Anders Eidesvik／Wikimedia Commons（CC BY 4.0）",
+  "c.jpg": "圖片：Federalreserve／Wikimedia Commons（Public domain）"
+ },
+ "img_query": [
+  "輝達",
+  "黃仁勳",
+  "美司法部",
+  "出口法規",
+  "布蘭希",
+  "司法部",
+  "Taiwan"
+ ],
+ "news_id": "20261207-1d9b0533",
+ "news_url": "https://twinfo.huhm.cc/articles/20261207-1d9b0533",
+ "auto": true,
+ "max_chars": 120,
+ "site_link": "/articles/20261207-1d9b0533"
+}
