@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261215_2000",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": null,
  "timing": {
   "tts_s": 19.7,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b2112983fb11eceb573b6af",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-15T20:02:20+08:00",
  "date": "2026-12-15",
@@ -27,18 +27,18 @@
  "lang": "zh",
  "topic": "陸委會籲加速修法，規範立委赴中須經內政部審查（中央社、自由時報）",
  "series": "今日焦點 #13",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/Dg9_FpXKawS/",
+ "yt_url": "https://www.youtube.com/watch?v=0lVbSQAaqk4",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/articles/20261207-fe3d10f3?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-15T18:14:08+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49516244457",
+ "updated_at": "2026-12-15T20:35:40+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49541258323",
  "site": {
   "ok": true,
   "auth": "oidc",
-  "at": "2026-12-15T18:14:08+08:00"
+  "at": "2026-12-15T20:35:40+08:00"
  },
- "ig_status": "pending",
- "yt_status": "pending",
- "published_at": "2026-12-15T20:02:20+08:00"
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-15T20:04:58+08:00"
 }
