@@ -1,0 +1,41 @@
+{
+ "job": "jobs/20261216_1220",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": null,
+ "timing": {
+  "tts_s": 47.6,
+  "render_s": 50.4,
+  "publish_s": 2.8,
+  "total_s": 108.5
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 18.83,
+  "warnings": []
+ },
+ "post_id": "6b21f86eed099f7ff93a8f8f",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-16T12:22:54+08:00",
+ "date": "2026-12-16",
+ "slot": "12:20",
+ "category": "新聞",
+ "lang": "zh",
+ "topic": "兩黨候選人關注13處投開票所票數一致狀況（中央社）",
+ "series": "今日焦點 #16",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/articles/20261207-b073656b?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-16T10:33:21+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49702184243",
+ "site": {
+  "ok": true,
+  "auth": "oidc",
+  "at": "2026-12-16T10:33:21+08:00"
+ }
+}
