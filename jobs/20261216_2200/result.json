@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261216_2200",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": null,
  "timing": {
   "tts_s": 305.8,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b22814759d553d8f8b0f0a0",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-16T21:56:46+08:00",
  "date": "2026-12-16",
@@ -27,15 +27,18 @@
  "lang": "zh",
  "topic": "火星隕石中首次發現石榴石，揭示紅色行星古老地質謎團（科技新報）",
  "series": "台灣科技 #2",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/DhAw8jNOoOG/",
+ "yt_url": "https://www.youtube.com/watch?v=3NzLlZVo9zw",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/articles/20261207-1b1e1341?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-16T20:17:14+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49793428209",
+ "updated_at": "2026-12-16T23:40:38+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49835742918",
  "site": {
   "ok": true,
   "auth": "oidc",
-  "at": "2026-12-16T20:17:14+08:00"
- }
+  "at": "2026-12-16T23:40:38+08:00"
+ },
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-16T21:58:59+08:00"
 }
