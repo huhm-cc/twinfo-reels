@@ -1,0 +1,41 @@
+{
+ "job": "jobs/20261217_0800",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": null,
+ "timing": {
+  "tts_s": 10.5,
+  "render_s": 44.4,
+  "publish_s": 3.4,
+  "total_s": 61.9
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 19.27,
+  "warnings": []
+ },
+ "post_id": "6b230ccd50bac2cc7a156f11",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-17T08:00:01+08:00",
+ "date": "2026-12-17",
+ "slot": "08:00",
+ "category": "新聞",
+ "lang": "zh",
+ "topic": "輝達股價受醜聞衝擊，黃仁勳身家縮水逾1000億美元（自由時報、中央社）",
+ "series": "今日焦點 #18",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/articles/20261217-f557744b?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-17T06:12:32+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49917624280",
+ "site": {
+  "ok": true,
+  "auth": "oidc",
+  "at": "2026-12-17T06:12:32+08:00"
+ }
+}

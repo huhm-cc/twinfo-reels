@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.17",
+ "category": "新聞",
+ "series": "今日焦點 #18",
+ "topic": "輝達股價受醜聞衝擊，黃仁勳身家縮水逾1000億美元（自由時報、中央社）",
+ "cover_title": "輝達股價受醜聞衝擊",
+ "cover_sub": null,
+ "publish_at": "2026-12-17 08:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Coolcaesar／Wikimedia Commons（CC BY-SA 4.0）",
+  "b.jpg": "圖片：Anders Eidesvik／Wikimedia Commons（CC BY 4.0）",
+  "c.jpg": "圖片：Redboston／Wikimedia Commons（CC0）"
+ },
+ "img_query": [
+  "輝達",
+  "黃仁勳",
+  "股價下跌",
+  "富比世",
+  "婚外情醜聞",
+  "股價",
+  "Taiwan"
+ ],
+ "news_id": "20261217-f557744b",
+ "news_url": "https://twinfo.huhm.cc/articles/20261217-f557744b",
+ "auto": true,
+ "max_chars": 120,
+ "site_link": "/articles/20261217-f557744b"
+}
