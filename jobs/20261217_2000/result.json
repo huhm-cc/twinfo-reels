@@ -1,0 +1,41 @@
+{
+ "job": "jobs/20261217_2000",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": null,
+ "timing": {
+  "tts_s": 38.1,
+  "render_s": 45.9,
+  "publish_s": 3.0,
+  "total_s": 90.6
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 19.23,
+  "warnings": []
+ },
+ "post_id": "6b23b5a4c853cb32feb1c927",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-17T19:59:04+08:00",
+ "date": "2026-12-17",
+ "slot": "20:00",
+ "category": "新聞",
+ "lang": "zh",
+ "topic": "宏都拉斯國會通過友台小組，逾八成議員支持深化雙邊交流（自由時報、中央社）",
+ "series": "今日焦點 #19",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/articles/20261217-b73e56cd?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-17T18:12:54+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/50028486340",
+ "site": {
+  "ok": true,
+  "auth": "oidc",
+  "at": "2026-12-17T18:12:54+08:00"
+ }
+}
