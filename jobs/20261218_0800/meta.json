@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.18",
+ "category": "新聞",
+ "series": "今日焦點 #21",
+ "topic": "歐洲央行升息，英國央行維持利率，歐股市同步上揚（自由時報、中央社）",
+ "cover_title": "歐洲央行升息",
+ "cover_sub": null,
+ "publish_at": "2026-12-18 08:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：acediscovery／Wikimedia Commons（CC BY 4.0）",
+  "b.jpg": "圖片：US-gov／Wikimedia Commons（Public domain）",
+  "c.jpg": "圖片：Diliff／Wikimedia Commons（CC BY-SA 3.0）"
+ },
+ "img_query": [
+  "歐洲央行",
+  "英國央行",
+  "利率決策",
+  "歐股市",
+  "FTSE 100",
+  "歐洲",
+  "Taiwan"
+ ],
+ "news_id": "20261218-726a5524",
+ "news_url": "https://twinfo.huhm.cc/articles/20261218-726a5524",
+ "auto": true,
+ "max_chars": 120,
+ "site_link": "/articles/20261218-726a5524"
+}
