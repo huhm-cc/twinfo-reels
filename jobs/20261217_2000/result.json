@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261217_2000",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": null,
  "timing": {
   "tts_s": 38.1,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b23b5a4c853cb32feb1c927",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-17T19:59:04+08:00",
  "date": "2026-12-17",
@@ -27,18 +27,18 @@
  "lang": "zh",
  "topic": "宏都拉斯國會通過友台小組，逾八成議員支持深化雙邊交流（自由時報、中央社）",
  "series": "今日焦點 #19",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/DhDIRpBJwG7/",
+ "yt_url": "https://www.youtube.com/watch?v=GV4cuntr3sc",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/articles/20261217-b73e56cd?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-17T19:18:01+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/50040382259",
+ "updated_at": "2026-12-18T01:59:24+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/50120371373",
  "site": {
   "ok": true,
   "auth": "oidc",
-  "at": "2026-12-17T19:18:01+08:00"
+  "at": "2026-12-18T01:59:24+08:00"
  },
- "ig_status": "pending",
- "yt_status": "pending",
- "published_at": "2026-12-17T19:59:04+08:00"
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-17T20:01:18+08:00"
 }
