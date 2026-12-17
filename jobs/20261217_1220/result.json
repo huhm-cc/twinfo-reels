@@ -1,0 +1,41 @@
+{
+ "job": "jobs/20261217_1220",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": null,
+ "timing": {
+  "tts_s": 9.1,
+  "render_s": 41.1,
+  "publish_s": 3.6,
+  "total_s": 59.1
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 18.37,
+  "warnings": []
+ },
+ "post_id": "6b2349b7e756f1cb2ec2adea",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-17T12:16:51+08:00",
+ "date": "2026-12-17",
+ "slot": "12:20",
+ "category": "科技",
+ "lang": "zh",
+ "topic": "科技股領漲支撐美股反彈，股指皆收紅（自由時報）",
+ "series": "台灣科技 #3",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/articles/20261217-bdb23e02?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-17T10:32:26+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49959910178",
+ "site": {
+  "ok": true,
+  "auth": "oidc",
+  "at": "2026-12-17T10:32:26+08:00"
+ }
+}
