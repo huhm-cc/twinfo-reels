@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261217_0800",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": null,
  "timing": {
   "tts_s": 10.5,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b230ccd50bac2cc7a156f11",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-17T08:00:01+08:00",
  "date": "2026-12-17",
@@ -27,18 +27,18 @@
  "lang": "zh",
  "topic": "輝達股價受醜聞衝擊，黃仁勳身家縮水逾1000億美元（自由時報、中央社）",
  "series": "今日焦點 #18",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/DhB2AuEPQXU/",
+ "yt_url": "https://www.youtube.com/watch?v=rFqPoGIhsxQ",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/articles/20261217-f557744b?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-17T07:00:05+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49926734305",
+ "updated_at": "2026-12-17T14:19:52+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/49990995544",
  "site": {
   "ok": true,
   "auth": "oidc",
-  "at": "2026-12-17T07:00:05+08:00"
+  "at": "2026-12-17T14:19:52+08:00"
  },
- "ig_status": "pending",
- "yt_status": "pending",
- "published_at": "2026-12-17T08:00:01+08:00"
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-17T08:02:31+08:00"
 }
