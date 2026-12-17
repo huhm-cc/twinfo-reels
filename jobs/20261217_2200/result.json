@@ -1,0 +1,41 @@
+{
+ "job": "jobs/20261217_2200",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": null,
+ "timing": {
+  "tts_s": 145.6,
+  "render_s": 45.7,
+  "publish_s": 2.5,
+  "total_s": 196.3
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 20.17,
+  "warnings": []
+ },
+ "post_id": "6b23d232ffa0198a047a7cbc",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-17T22:01:42+08:00",
+ "date": "2026-12-17",
+ "slot": "22:00",
+ "category": "新聞",
+ "lang": "zh",
+ "topic": "海委會規劃海洋發展基金，設立白海豚保育專戶供科研與棲地改善（自由時報、中央社）",
+ "series": "今日焦點 #20",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/articles/20261217-2d39ae4e?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-17T20:14:44+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/50049696809",
+ "site": {
+  "ok": true,
+  "auth": "oidc",
+  "at": "2026-12-17T20:14:44+08:00"
+ }
+}
