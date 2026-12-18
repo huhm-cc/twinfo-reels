@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.18",
+ "category": "新聞",
+ "series": "今日焦點 #24",
+ "topic": "第三批F-16 Block 70戰機抵達台東基地，展現空防強化進展（公視新聞、中央社）",
+ "cover_title": "第三批F-16 ",
+ "cover_sub": null,
+ "publish_at": "2026-12-18 22:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：SMSGT JOHN P. ROHRER, USAF／Wikimedia Commons（Public domain）",
+  "b.jpg": "圖片：玄史生／Wikimedia Commons（CC BY-SA 3.0）",
+  "c.jpg": "圖片：​總統府／Wikimedia Commons（CC BY 2.0）"
+ },
+ "img_query": [
+  "F-16V",
+  "台東志航基地",
+  "空防強化",
+  "鳳翔專案",
+  "戰機採購",
+  "戰機",
+  "Taiwan"
+ ],
+ "news_id": "20261218-3d472661",
+ "news_url": "https://twinfo.huhm.cc/articles/20261218-3d472661",
+ "auto": true,
+ "max_chars": 120,
+ "site_link": "/articles/20261218-3d472661"
+}

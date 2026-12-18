@@ -1,0 +1,67 @@
+[
+ {
+  "id": 1,
+  "say": "第三批F-16 Block，70戰機抵達台東基地，展現空防強化進展！",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "今日焦點",
+  "title": "第三批F-16",
+  "sub": "公視新聞、中央社",
+  "hook": "空防強化",
+  "kw": [
+   "空防強化"
+  ]
+ },
+ {
+  "id": 2,
+  "say": "台灣向美採購的第三批F-16，Block 70戰機共3。",
+  "en": null,
+  "img": "b.jpg",
+  "tag": "重點1",
+  "title": "台灣向美採購的",
+  "sub": "公視新聞、中央社",
+  "kw": []
+ },
+ {
+  "id": 3,
+  "say": "架於 2026 年 12 月，18 日上午飛抵台東志航，基地。",
+  "en": null,
+  "img": "c.jpg",
+  "tag": "重點2",
+  "title": "架於 2026",
+  "sub": "公視新聞、中央社",
+  "kw": []
+ },
+ {
+  "id": 4,
+  "say": "空軍司令部表示剩餘3架。",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "重點3",
+  "title": "空軍司令部表示",
+  "sub": "公視新聞、中央社",
+  "kw": []
+ },
+ {
+  "id": 5,
+  "say": "你選A還是B？",
+  "en": "A or B?",
+  "img": null,
+  "tag": "你覺得",
+  "title": "第三批F-16",
+  "sub": "二選一",
+  "poll": [
+   "看好",
+   "不看好"
+  ]
+ },
+ {
+  "id": 6,
+  "say": "追蹤 Taiwan INFO，每天帶你看懂台灣。",
+  "en": "Follow Taiwan INFO to understand Taiwan every day.",
+  "img": null,
+  "tag": "",
+  "title": "",
+  "sub": ""
+ }
+]
