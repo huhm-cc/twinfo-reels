@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261218_2000",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": null,
  "timing": {
   "tts_s": 31.0,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b250725ee1aa911f850f853",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-18T20:03:10+08:00",
  "date": "2026-12-18",
@@ -27,18 +27,18 @@
  "lang": "zh",
  "topic": "Anthropic 釋出數百項 AI 生物學猜想，啟動 1 億美元驗證計畫（中央社、科技新報、iThome）",
  "series": "今日焦點 #23",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/DhFtj6bJMsr/",
+ "yt_url": "https://www.youtube.com/watch?v=96s1NMQJ3L0",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/articles/20261218-9f3f431e?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-18T18:50:40+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/50279767512",
+ "updated_at": "2026-12-19T01:47:33+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/50353209024",
  "site": {
   "ok": true,
   "auth": "oidc",
-  "at": "2026-12-18T18:50:40+08:00"
+  "at": "2026-12-19T01:47:33+08:00"
  },
- "ig_status": "pending",
- "yt_status": "pending",
- "published_at": "2026-12-18T20:03:10+08:00"
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-18T20:06:19+08:00"
 }
