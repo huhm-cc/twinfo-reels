@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.19",
+ "category": "新聞",
+ "series": "今日焦點 #25",
+ "topic": "俄羅斯千島群島發生規模7.2地震，氣象署監測海嘯威脅（自由時報、中央社）",
+ "cover_title": "俄羅斯千島群島發生規模",
+ "cover_sub": null,
+ "publish_at": "2026-12-19 08:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：최광모／Wikimedia Commons（CC BY-SA 4.0）",
+  "b.jpg": "圖片：佚名／Wikimedia Commons（Public domain）",
+  "c.jpg": "圖片：U.S. Navy photo by Photographer's Mate 2／Wikimedia Commons（Public domain）"
+ },
+ "img_query": [
+  "地震",
+  "海嘯",
+  "俄羅斯",
+  "千島群島",
+  "中央氣象署",
+  "千島",
+  "Taiwan"
+ ],
+ "news_id": "20261219-cee37dc7",
+ "news_url": "https://twinfo.huhm.cc/articles/20261219-cee37dc7",
+ "auto": true,
+ "max_chars": 120,
+ "site_link": "/articles/20261219-cee37dc7"
+}
