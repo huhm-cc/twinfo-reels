@@ -1,0 +1,41 @@
+{
+ "job": "jobs/20261218_1220",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": null,
+ "timing": {
+  "tts_s": 20.0,
+  "render_s": 46.5,
+  "publish_s": 3.1,
+  "total_s": 73.2
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 15.87,
+  "warnings": []
+ },
+ "post_id": "6b249b5c757105447d296cf8",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-18T12:22:54+08:00",
+ "date": "2026-12-18",
+ "slot": "12:20",
+ "category": "新聞",
+ "lang": "zh",
+ "topic": "美股延續反彈，科技股受AI概念提振（自由時報、中央社）",
+ "series": "今日焦點 #22",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/articles/20261218-01690a22?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-18T10:33:02+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/50209983397",
+ "site": {
+  "ok": true,
+  "auth": "oidc",
+  "at": "2026-12-18T10:33:02+08:00"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.18",
+ "category": "新聞",
+ "series": "今日焦點 #22",
+ "topic": "美股延續反彈，科技股受AI概念提振（自由時報、中央社）",
+ "cover_title": "美股延續反彈",
+ "cover_sub": null,
+ "publish_at": "2026-12-18 12:20",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Feeiduhjudy／Wikimedia Commons（CC BY-SA 4.0）",
+  "b.jpg": "圖片：HaeB／Wikimedia Commons（CC BY-SA 4.0）",
+  "c.jpg": "圖片：Coolcaesar／Wikimedia Commons（CC BY-SA 4.0）"
+ },
+ "img_query": [
+  "美股",
+  "AI",
+  "輝達",
+  "道瓊指數",
+  "科技股",
+  "概念",
+  "Taiwan"
+ ],
+ "news_id": "20261218-01690a22",
+ "news_url": "https://twinfo.huhm.cc/articles/20261218-01690a22",
+ "auto": true,
+ "max_chars": 120,
+ "site_link": "/articles/20261218-01690a22"
+}

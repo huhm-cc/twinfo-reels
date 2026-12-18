@@ -1,0 +1,43 @@
+{
+ "id": "20261218-01690a22",
+ "slug": "us-stocks-rally-ai-sector-surge",
+ "category": "news",
+ "category_name": {
+  "zh": "新聞",
+  "en": "news"
+ },
+ "title": {
+  "zh": "美股延續反彈 科技股受AI概念提振"
+ },
+ "summary": {
+  "zh": "2026 年 12 月 17 日，華爾街股市延續反彈，道瓊工業指數上漲逾千點，投資人樂觀認為 AI 概念股賣壓已減輕。"
+ },
+ "article": {
+  "zh": "2026 年 12 月 17 日，華爾街股市延續反彈走勢，多項主要指數皆呈現大幅上漲。投資人樂觀預期人工智慧（AI）概念股的賣壓已告一段落，其中輝達（Nvidia）股價飆漲近 12%。\n\n道瓊工業指數勁揚 1057.37 點，漲幅達 2.21%，最終收報 48973.79 點。標普 500 指數亦大漲 222.52 點，漲幅為 3.19%，收於 7196.60 點。\n\n那斯達克綜合指數上揚 971.68 點，漲幅高達 4.14%，收盤價為 24420.18 點。此外，費城半導體指數也強勁上漲 810.10 點，漲幅為 8.65%，收於 10180.03 點。\n\n整體而言，美股市場在 2026 年 12 月 17 日展現強勁的買氣，主要受到人工智慧產業的積極發展所推動，市場情緒持續樂觀。"
+ },
+ "tags": [
+  "美股",
+  "AI",
+  "輝達",
+  "道瓊指數",
+  "科技股",
+  "華爾街"
+ ],
+ "sources": [
+  {
+   "name": "自由時報",
+   "title": "美股延續反彈走勢 道瓊漲逾千點、那指收高4.1%",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5676385",
+   "published_at": "2026-12-18T05:45:04+08:00"
+  },
+  {
+   "name": "中央社",
+   "title": "美股延續反彈走勢 道瓊漲逾千點、那指收高4.1%",
+   "url": "https://www.cna.com.tw/news/afe/202612180011.aspx",
+   "published_at": "2026-12-18T05:36:12+08:00"
+  }
+ ],
+ "published_at": "2026-12-18T10:13:16+08:00",
+ "url": "https://twinfo.huhm.cc/articles/20261218-01690a22",
+ "attribution": "Taiwan INFO 台灣資訊 (https://twinfo.huhm.cc). Rewritten summary of the original reports listed in sources."
+}
