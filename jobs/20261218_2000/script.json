@@ -1,0 +1,61 @@
+[
+ {
+  "id": 1,
+  "say": "Anthropic 釋出，數百項 AI 生物學猜想，啟動 1 億美元驗證計畫！",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "今日焦點",
+  "title": "Anthropi",
+  "sub": "中央社、科技新報",
+  "hook": "Anth",
+  "kw": [
+   "Anth"
+  ]
+ },
+ {
+  "id": 2,
+  "say": "AI 新創公司，Anthropic 透過其，Claude 模型分析公開。",
+  "en": null,
+  "img": "b.jpg",
+  "tag": "重點1",
+  "title": "Anthropi",
+  "sub": "中央社、科技新報",
+  "kw": [
+   "Anthropic"
+  ]
+ },
+ {
+  "id": 3,
+  "say": "基因體資料，提出數百項生物學猜想，Claude。",
+  "en": null,
+  "img": "c.jpg",
+  "tag": "重點2",
+  "title": "基因體資料",
+  "sub": "中央社、科技新報",
+  "kw": [
+   "基因體資料"
+  ]
+ },
+ {
+  "id": 4,
+  "say": "你選A還是B？",
+  "en": "A or B?",
+  "img": null,
+  "tag": "你覺得",
+  "title": "Anthropi",
+  "sub": "二選一",
+  "poll": [
+   "看好",
+   "不看好"
+  ]
+ },
+ {
+  "id": 5,
+  "say": "追蹤 Taiwan INFO，每天帶你看懂台灣。",
+  "en": "Follow Taiwan INFO to understand Taiwan every day.",
+  "img": null,
+  "tag": "",
+  "title": "",
+  "sub": ""
+ }
+]

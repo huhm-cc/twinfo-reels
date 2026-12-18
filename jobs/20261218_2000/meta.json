@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.18",
+ "category": "新聞",
+ "series": "今日焦點 #23",
+ "topic": "Anthropic 釋出數百項 AI 生物學猜想，啟動 1 億美元驗證計畫（中央社、科技新報、iThome）",
+ "cover_title": "Anthropic 釋出",
+ "cover_sub": null,
+ "publish_at": "2026-12-18 20:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：TechCrunch／Wikimedia Commons（CC BY 2.0）",
+  "b.jpg": "圖片：HaeB／Wikimedia Commons（CC BY-SA 4.0）",
+  "c.jpg": "圖片：Microsoft Copilot／Wikimedia Commons（Public domain）"
+ },
+ "img_query": [
+  "Anthropic",
+  "AI生物學",
+  "Claude Conjectures",
+  "研究補助",
+  "基因體資料",
+  "生物",
+  "Taiwan"
+ ],
+ "news_id": "20261218-9f3f431e",
+ "news_url": "https://twinfo.huhm.cc/articles/20261218-9f3f431e",
+ "auto": true,
+ "max_chars": 120,
+ "site_link": "/articles/20261218-9f3f431e"
+}

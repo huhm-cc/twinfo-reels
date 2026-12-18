@@ -1,0 +1,48 @@
+{
+ "id": "20261218-9f3f431e",
+ "slug": "anthropic-ai-biology-conjectures-grant",
+ "category": "news",
+ "category_name": {
+  "zh": "新聞",
+  "en": "news"
+ },
+ "title": {
+  "zh": "Anthropic 釋出數百項 AI 生物學猜想 啟動 1 億美元驗證計畫"
+ },
+ "summary": {
+  "zh": "AI 新創公司 Anthropic 透過其 Claude 模型分析公開基因體資料，提出數百項生物學猜想「Claude Conjectures」，並提供最高 1 億美元補助，邀請全球科學家進行實驗驗證。"
+ },
+ "article": {
+  "zh": "AI 新創公司 Anthropic 於 2026 年 12 月 17 日公布「Claude Conjectures」目錄，此目錄彙整了數百項由旗下 Claude AI 模型分析公開基因體及蛋白質結構資料所產生的生物學猜想。\n\nAnthropic 分子生物學團隊在過去兩個月內，運用數千個 Claude 代理人分析資料，累積了數萬個候選發現。這些猜想的範疇廣泛，涵蓋了細菌、病毒、真菌、植物及動物等生命類型，部分內容挑戰既有生物學知識，例如遺傳密碼可能以八個字母而非傳統的三個讀取。\n\n公司已在自家濕式實驗室測試部分猜想，目前有四項獲得初步實驗證據支持，涉及新型 DNA 切割酵素與動物蛋白質的「自我剪接」現象等，相關技術論文已同步發表。\n\n全球學術及非營利機構研究人員可申請研究補助，每項獲選計畫提供 12 萬美元現金及 10 萬美元 Claude 使用額度，若於六個月內公開進展可申請追加經費，Anthropic 承諾不干涉研究方法與成果權益。"
+ },
+ "tags": [
+  "Anthropic",
+  "AI生物學",
+  "Claude Conjectures",
+  "研究補助",
+  "基因體資料"
+ ],
+ "sources": [
+  {
+   "name": "中央社",
+   "title": "Anthropic提出AI生物學假說 砸1億美元邀科學家驗證",
+   "url": "https://www.cna.com.tw/news/ait/202612180153.aspx",
+   "published_at": "2026-12-18T14:20:25+08:00"
+  },
+  {
+   "name": "科技新報",
+   "title": "Anthropic 公開 Claude 代理提出的數百項生物學「猜想」，撥 1 億美元請科學家驗證",
+   "url": "https://technews.tw/2026/12/18/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+   "published_at": "2026-12-18T11:20:44+08:00"
+  },
+  {
+   "name": "iThome",
+   "title": "Anthropic公開數百項AI生物學猜想，提供最高1億美元研究補助",
+   "url": "https://www.ithome.com.tw/news/181458",
+   "published_at": "2026-12-18T09:12:06+08:00"
+  }
+ ],
+ "published_at": "2026-12-18T16:18:56+08:00",
+ "url": "https://twinfo.huhm.cc/articles/20261218-9f3f431e",
+ "attribution": "Taiwan INFO 台灣資訊 (https://twinfo.huhm.cc). Rewritten summary of the original reports listed in sources."
+}
