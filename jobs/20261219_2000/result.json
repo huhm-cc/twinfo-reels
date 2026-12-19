@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261219_2000",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": null,
  "timing": {
   "tts_s": 8.0,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b26587f9fadd34825046a33",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-19T19:57:50+08:00",
  "date": "2026-12-19",
@@ -27,18 +27,18 @@
  "lang": "zh",
  "topic": "科技巨擘AI新投資消息推動歐洲股市同步上揚（自由時報、中央社）",
  "series": "今日焦點 #27",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/DhIRoPCJJgo/",
+ "yt_url": "https://www.youtube.com/watch?v=aqZFktn8-fs",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/articles/20261219-61aaa590?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-19T18:22:08+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/50475739338",
+ "updated_at": "2026-12-20T01:13:48+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/50515845362",
  "site": {
   "ok": true,
   "auth": "oidc",
-  "at": "2026-12-19T18:22:08+08:00"
+  "at": "2026-12-20T01:13:48+08:00"
  },
- "ig_status": "pending",
- "yt_status": "pending",
- "published_at": "2026-12-19T19:57:50+08:00"
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-19T19:59:13+08:00"
 }

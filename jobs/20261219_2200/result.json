@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261219_2200",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": null,
  "timing": {
   "tts_s": 249.4,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b26759035d4f0ad6809334a",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-19T21:57:13+08:00",
  "date": "2026-12-19",
@@ -27,15 +27,18 @@
  "lang": "zh",
  "topic": "民眾黨預計三月敲定2028總統人選，黃國昌強調未與國民黨串通（自由時報、中央社）",
  "series": "今日焦點 #28",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/DhIfQcno2c4/",
+ "yt_url": "https://www.youtube.com/watch?v=7Ep8y2cWDP4",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/articles/20261218-34237cbe?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-19T20:16:18+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/50485705787",
+ "updated_at": "2026-12-20T01:13:48+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/50515845362",
  "site": {
   "ok": true,
   "auth": "oidc",
-  "at": "2026-12-19T20:16:18+08:00"
- }
+  "at": "2026-12-20T01:13:48+08:00"
+ },
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-19T21:58:17+08:00"
 }
