@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.19",
+ "category": "新聞",
+ "series": "今日焦點 #27",
+ "topic": "科技巨擘AI新投資消息推動歐洲股市同步上揚（自由時報、中央社）",
+ "cover_title": "科技巨擘AI新投資消息",
+ "cover_sub": null,
+ "publish_at": "2026-12-19 20:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Renerpho／Wikimedia Commons（CC BY-SA 4.0）",
+  "b.jpg": "圖片：Lawrencekhoo／Wikimedia Commons（Public domain）",
+  "c.jpg": "圖片：Catboy69／Wikimedia Commons（CC0）"
+ },
+ "img_query": [
+  "人工智慧",
+  "科技股",
+  "歐洲股市",
+  "AI投資",
+  "全球股市",
+  "科技",
+  "Taiwan"
+ ],
+ "news_id": "20261219-61aaa590",
+ "news_url": "https://twinfo.huhm.cc/articles/20261219-61aaa590",
+ "auto": true,
+ "max_chars": 120,
+ "site_link": "/articles/20261219-61aaa590"
+}

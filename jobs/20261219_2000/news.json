@@ -1,0 +1,42 @@
+{
+ "id": "20261219-61aaa590",
+ "slug": "tech-giants-ai-boost-european-stocks-markets",
+ "category": "news",
+ "category_name": {
+  "zh": "新聞",
+  "en": "news"
+ },
+ "title": {
+  "zh": "科技巨擘AI新投資消息推動歐洲股市同步上揚"
+ },
+ "summary": {
+  "zh": "三星電子、輝達、蘋果及 Anthropic 等科技大廠宣布對人工智慧領域的新投資消息，使歐洲股市隨全球市場回穩上漲，倫敦 FTSE 100 指數等皆呈現增長。"
+ },
+ "article": {
+  "zh": "三星電子、輝達、蘋果及 Anthropic 等科技大廠傳出對人工智慧（AI）領域的新投資消息，此消息激勵華爾街在數日震盪後強勁反彈，使歐洲股市在 2026 年 12 月 19 日隨全球市場走揚。\n\n倫敦的 FTSE 100 指數上漲 88.59 點，漲幅為 0.84%，收盤價為 10684.84 點。\n\n此外，法蘭克福的 DAX 指數上漲 289.37 點，漲幅達 1.15%，收在 25464.88 點。\n\n巴黎的 CAC 40 指數也上漲 79.86 點，漲幅為 0.99%，最終收於 8154.31 點，顯示全球股市同步呈現回暖趨勢。"
+ },
+ "tags": [
+  "人工智慧",
+  "科技股",
+  "歐洲股市",
+  "AI投資",
+  "全球股市"
+ ],
+ "sources": [
+  {
+   "name": "自由時報",
+   "title": "科技大廠AI投資消息激勵 歐股隨全球股市回彈",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5677453",
+   "published_at": "2026-12-19T01:45:07+08:00"
+  },
+  {
+   "name": "中央社",
+   "title": "科技大廠AI投資消息激勵 歐股隨全球股市回彈",
+   "url": "https://www.cna.com.tw/news/afe/202612190003.aspx",
+   "published_at": "2026-12-19T01:32:43+08:00"
+  }
+ ],
+ "published_at": "2026-12-19T03:43:22+08:00",
+ "url": "https://twinfo.huhm.cc/articles/20261219-61aaa590",
+ "attribution": "Taiwan INFO 台灣資訊 (https://twinfo.huhm.cc). Rewritten summary of the original reports listed in sources."
+}

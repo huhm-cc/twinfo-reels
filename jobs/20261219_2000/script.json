@@ -1,0 +1,71 @@
+[
+ {
+  "id": 1,
+  "say": "科技巨擘AI新投資消息，推動歐洲股市同步上揚！",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "今日焦點",
+  "title": "科技巨擘AI新",
+  "sub": "自由時報、中央社",
+  "hook": "歐洲股市",
+  "kw": [
+   "歐洲股市"
+  ]
+ },
+ {
+  "id": 2,
+  "say": "三星電子，輝達，蘋果及 Anthropic，等科技大廠宣布對人工智慧。",
+  "en": null,
+  "img": "b.jpg",
+  "tag": "重點1",
+  "title": "人工智慧",
+  "sub": "自由時報、中央社",
+  "kw": [
+   "人工智慧"
+  ]
+ },
+ {
+  "id": 3,
+  "say": "領域的新投資消息，使歐洲股市隨全球市場回穩上漲。",
+  "en": null,
+  "img": "c.jpg",
+  "tag": "重點2",
+  "title": "歐洲股市",
+  "sub": "自由時報、中央社",
+  "kw": [
+   "歐洲股市"
+  ]
+ },
+ {
+  "id": 4,
+  "say": "倫敦 FTSE 100 指數，等皆呈現增長。",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "重點3",
+  "title": "倫敦 FTSE",
+  "sub": "自由時報、中央社",
+  "kw": []
+ },
+ {
+  "id": 5,
+  "say": "你選A還是B？",
+  "en": "A or B?",
+  "img": null,
+  "tag": "你覺得",
+  "title": "科技巨擘AI新",
+  "sub": "二選一",
+  "poll": [
+   "看好",
+   "不看好"
+  ]
+ },
+ {
+  "id": 6,
+  "say": "追蹤 Taiwan INFO，每天帶你看懂台灣。",
+  "en": "Follow Taiwan INFO to understand Taiwan every day.",
+  "img": null,
+  "tag": "",
+  "title": "",
+  "sub": ""
+ }
+]
