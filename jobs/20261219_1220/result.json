@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261219_1220",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": null,
  "timing": {
   "tts_s": 10.9,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b25ecc724061cf2394bbe89",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-19T12:23:17+08:00",
  "date": "2026-12-19",
@@ -27,15 +27,18 @@
  "lang": "zh",
  "topic": "蘇澳宜陽軍艦火警張姓上士殉職，賴清德要求查明工安問題（自由時報、中央社）",
  "series": "今日焦點 #26",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/DhHdmloS0Yy/",
+ "yt_url": "https://www.youtube.com/watch?v=pDqQFPCLLZs",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/articles/20261219-bdf68561?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-19T10:32:41+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/50432053698",
+ "updated_at": "2026-12-19T13:33:57+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/50449494153",
  "site": {
   "ok": true,
   "auth": "oidc",
-  "at": "2026-12-19T10:32:41+08:00"
- }
+  "at": "2026-12-19T13:33:57+08:00"
+ },
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-19T12:24:41+08:00"
 }
