@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.19",
+ "category": "新聞",
+ "series": "今日焦點 #26",
+ "topic": "蘇澳宜陽軍艦火警張姓上士殉職，賴清德要求查明工安問題（自由時報、中央社）",
+ "cover_title": "蘇澳宜陽軍艦火警張姓上士",
+ "cover_sub": null,
+ "publish_at": "2026-12-19 12:20",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：玄 史生／Wikimedia Commons（CC0）",
+  "b.jpg": "圖片：Michael Barnett／Wikimedia Commons（CC BY-SA 2.5）",
+  "c.jpg": "圖片：Laura Knight／Wikimedia Commons（Public domain）"
+ },
+ "img_query": [
+  "宜陽軍艦",
+  "火警",
+  "張姓上士",
+  "賴清德",
+  "工安",
+  "蘇澳",
+  "Taiwan"
+ ],
+ "news_id": "20261219-bdf68561",
+ "news_url": "https://twinfo.huhm.cc/articles/20261219-bdf68561",
+ "auto": true,
+ "max_chars": 120,
+ "site_link": "/articles/20261219-bdf68561"
+}
