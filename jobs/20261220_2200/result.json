@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261220_2200",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": null,
  "timing": {
   "tts_s": 109.5,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b27c6957742e20c95b5b094",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-20T21:57:12+08:00",
  "date": "2026-12-20",
@@ -27,15 +27,18 @@
  "lang": "zh",
  "topic": "市場憂慮人工智慧發展，歐洲主要股市收跌（自由時報、中央社）",
  "series": "今日焦點 #32",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/DhLEDjdhXxZ/",
+ "yt_url": "https://www.youtube.com/watch?v=sZv_77Ykc9U",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/articles/20261217-6ed6f22f?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-20T20:14:16+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/50623344879",
+ "updated_at": "2026-12-21T01:27:35+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/50656702060",
  "site": {
   "ok": true,
   "auth": "oidc",
-  "at": "2026-12-20T20:14:16+08:00"
- }
+  "at": "2026-12-21T01:27:35+08:00"
+ },
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-20T21:58:20+08:00"
 }
