@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.20",
+ "category": "新聞",
+ "series": "今日焦點 #30",
+ "topic": "中東油輪遇襲加劇供應疑慮，國際原油價格持續上漲 4%（自由時報、中央社）",
+ "cover_title": "中東油輪遇襲加劇供應疑慮",
+ "cover_sub": null,
+ "publish_at": "2026-12-20 12:20",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Jashuah／Wikimedia Commons（CC BY-SA 3.0）",
+  "b.jpg": "圖片：Jacques Descloitres, MODIS Land Rapid Re／Wikimedia Commons（Public domain）",
+  "c.jpg": "圖片：GaiaMente (name of signature of the post／Wikimedia Commons（CC BY-SA 4.0）"
+ },
+ "img_query": [
+  "原油價格",
+  "中東",
+  "油輪遇襲",
+  "國際油價",
+  "布倫特原油",
+  "油輪",
+  "Taiwan"
+ ],
+ "news_id": "20261218-5967cd8f",
+ "news_url": "https://twinfo.huhm.cc/articles/20261218-5967cd8f",
+ "auto": true,
+ "max_chars": 120,
+ "site_link": "/articles/20261218-5967cd8f"
+}
