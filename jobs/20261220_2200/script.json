@@ -1,0 +1,70 @@
+[
+ {
+  "id": 1,
+  "say": "市場憂慮人工智慧發展，歐洲主要股市收跌！",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "今日焦點",
+  "title": "市場憂慮人工智慧",
+  "sub": "自由時報、中央社",
+  "hook": "市場憂慮",
+  "kw": [
+   "市場憂慮"
+  ]
+ },
+ {
+  "id": 2,
+  "say": "倫敦FTSE 100，法蘭克福DAX及巴黎CAC。",
+  "en": null,
+  "img": "b.jpg",
+  "tag": "重點1",
+  "title": "FTSE 100",
+  "sub": "自由時報、中央社",
+  "kw": [
+   "FTSE 100",
+   "DAX"
+  ]
+ },
+ {
+  "id": 3,
+  "say": "40等歐洲主要股市在，2026 年 12 月，16 日收跌。",
+  "en": null,
+  "img": "c.jpg",
+  "tag": "重點2",
+  "title": "40等歐洲主要",
+  "sub": "自由時報、中央社",
+  "kw": []
+ },
+ {
+  "id": 4,
+  "say": "原因在於市場對人工智慧，發展前景持續質疑以及全球。",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "重點3",
+  "title": "原因在於市場對",
+  "sub": "自由時報、中央社",
+  "kw": []
+ },
+ {
+  "id": 5,
+  "say": "你選A還是B？",
+  "en": "A or B?",
+  "img": null,
+  "tag": "你覺得",
+  "title": "市場憂慮人工智慧",
+  "sub": "二選一",
+  "poll": [
+   "看好",
+   "不看好"
+  ]
+ },
+ {
+  "id": 6,
+  "say": "追蹤 Taiwan INFO，每天帶你看懂台灣。",
+  "en": "Follow Taiwan INFO to understand Taiwan every day.",
+  "img": null,
+  "tag": "",
+  "title": "",
+  "sub": ""
+ }
+]

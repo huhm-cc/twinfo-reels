@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.20",
+ "category": "新聞",
+ "series": "今日焦點 #32",
+ "topic": "市場憂慮人工智慧發展，歐洲主要股市收跌（自由時報、中央社）",
+ "cover_title": "市場憂慮人工智慧發展",
+ "cover_sub": null,
+ "publish_at": "2026-12-20 22:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Renerpho／Wikimedia Commons（CC BY-SA 4.0）",
+  "b.jpg": "圖片：佚名／Wikimedia Commons（Public domain）",
+  "c.jpg": "圖片：ChatGPT／Wikimedia Commons（Public domain）"
+ },
+ "img_query": [
+  "歐洲股市",
+  "AI前景",
+  "利率走升",
+  "FTSE 100",
+  "DAX",
+  "市場",
+  "Taiwan"
+ ],
+ "news_id": "20261217-6ed6f22f",
+ "news_url": "https://twinfo.huhm.cc/articles/20261217-6ed6f22f",
+ "auto": true,
+ "max_chars": 120,
+ "site_link": "/articles/20261217-6ed6f22f"
+}
