@@ -1,0 +1,57 @@
+[
+ {
+  "id": 1,
+  "say": "哪一口臺灣新竹縣峨眉鄉的，古井在峨眉開庄就已存在，今位於峨眉國小？",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "台灣冷知識",
+  "title": "哪一口臺灣新竹縣",
+  "sub": "維基百科",
+  "hook": "哪一口",
+  "kw": [
+   "哪一口"
+  ]
+ },
+ {
+  "id": 2,
+  "say": "峨眉莊老古井，是位於臺灣新竹縣峨眉，鄉峨眉國小校園的水井。",
+  "en": null,
+  "img": "b.jpg",
+  "tag": "重點1",
+  "title": "峨眉莊老古井",
+  "sub": "維基百科",
+  "kw": []
+ },
+ {
+  "id": 3,
+  "say": "早期為峨眉莊重要水源。",
+  "en": null,
+  "img": "c.jpg",
+  "tag": "重點2",
+  "title": "早期為峨眉莊重要",
+  "sub": "維基百科",
+  "kw": []
+ },
+ {
+  "id": 4,
+  "say": "你原本知道嗎？",
+  "en": "Did you know?",
+  "img": null,
+  "tag": "你覺得",
+  "title": "哪一口臺灣新竹縣",
+  "sub": "二選一",
+  "poll": [
+   "知道",
+   "不知道"
+  ]
+ },
+ {
+  "id": 5,
+  "say": "追蹤 Taiwan INFO，每天帶你看懂台灣。",
+  "en": "Follow Taiwan INFO to understand Taiwan every day.",
+  "img": null,
+  "tag": "",
+  "title": "",
+  "sub": ""
+ }
+]

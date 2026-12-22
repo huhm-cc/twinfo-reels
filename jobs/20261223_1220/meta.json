@@ -1,0 +1,30 @@
+{
+ "date": "2026.12.23",
+ "category": "冷知識",
+ "series": "台灣冷知識 #13",
+ "topic": "哪一口臺灣新竹縣峨眉鄉的古井在峨眉開庄就已存在，今位於峨眉國小？（維基百科（CC BY-SA 4.0））",
+ "cover_title": "哪一口臺灣新竹縣峨眉鄉的",
+ "cover_sub": null,
+ "publish_at": "2026-12-23 12:20",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Outlookxp／Wikimedia Commons（CC BY 4.0）",
+  "b.jpg": "圖片：Liuxingy／Wikimedia Commons（CC BY-SA 4.0）",
+  "c.jpg": "圖片：N509FZ／Wikimedia Commons（CC BY-SA 4.0）"
+ },
+ "img_query": [
+  "峨眉庄老古井",
+  "新竹",
+  "峨眉",
+  "古井",
+  "開庄",
+  "Taiwan"
+ ],
+ "img_files": [
+  "File:峨眉庄老古井.jpg"
+ ],
+ "news_id": "wiki:峨眉庄老古井",
+ "news_url": "https://zh.wikipedia.org/wiki/%E5%B3%A8%E7%9C%89%E5%BA%84%E8%80%81%E5%8F%A4%E4%BA%95",
+ "auto": true,
+ "max_chars": 120
+}
