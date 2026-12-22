@@ -1,0 +1,26 @@
+{
+ "date": "2026.12.23",
+ "category": "新聞",
+ "series": "今日焦點 #33",
+ "topic": "星艦上節太空船順利著陸 SpaceX首次完整回收火箭（中央社）",
+ "cover_title": "星艦上節太空船順利著陸 ",
+ "cover_sub": null,
+ "publish_at": "2026-12-23 08:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Steve Jurvetson／Wikimedia Commons（CC BY 2.0）",
+  "b.jpg": "圖片：Luc Viatour／Wikimedia Commons（CC BY-SA 3.0）",
+  "c.jpg": "圖片：中新网／Wikimedia Commons（CC BY 4.0）"
+ },
+ "img_query": [
+  "星艦",
+  "太空船",
+  "火箭",
+  "Taiwan"
+ ],
+ "img_files": [],
+ "news_id": "cna:47f8ba671f58",
+ "news_url": "https://www.cna.com.tw/news/aopl/202612230008.aspx",
+ "auto": true,
+ "max_chars": 120
+}
