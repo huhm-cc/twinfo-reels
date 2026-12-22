@@ -17,7 +17,8 @@ TPE = dt.timezone(dt.timedelta(hours=8))
 API = os.environ.get("TWINFO_API", "https://twinfo.huhm.cc/api/v1")
 SLOTS = ["0800", "1220", "2000", "2200"]
 CTA = "追蹤 Taiwan INFO，每天帶你看懂台灣。"
-SERIES = {"tech": ("科技", "台灣科技", "🔬"), "news": ("新聞", "今日焦點", "📰")}
+SERIES = {"tech": ("科技", "台灣科技", "🔬"), "news": ("新聞", "今日焦點", "📰"), "trivia": ("冷知識", "台灣冷知識", "💡")}
+TRIVIA_SLOTS = {"1220", "2200"}   # 這兩個時段優先做冷知識（表現最好），其他時段做新聞
 SEG = 14            # 字幕每個逗號段最多字數
 ASCII = re.compile(r"[A-Za-z0-9.\-+%/&'’]")
 
@@ -204,7 +205,9 @@ def img_query(title, tags):
 
 
 def build(item, slot, max_chars, series_next):
-    cat_key = "tech" if str(item.get("category", "")).lower().startswith("tech") else "news"
+    c = str(item.get("category", "")).lower()
+    cat_key = "trivia" if c == "trivia" else "tech" if c.startswith("tech") else "news"
+    trivia = cat_key == "trivia"
     category, sname, emoji = SERIES[cat_key]
     series = f"{sname} #{series_next.get(sname, 1)}"
     title = clean(zh(item.get("title")))
@@ -212,9 +215,11 @@ def build(item, slot, max_chars, series_next):
     tags = [str(t).strip().lstrip("#") for t in (item.get("tags") or []) if str(t).strip()][:5]
     srcs = item.get("sources") or []
     src_names = "、".join(dict.fromkeys(s.get("name") for s in srcs if s.get("name"))) or "Taiwan INFO 新聞整理"
+    if trivia:
+        src_names = "維基百科（CC BY-SA 4.0）"
 
     # 旁白：標題 → 摘要句子（不夠再從內文補）→ CTA
-    hook_say = to_say(title + "！")
+    hook_say = to_say(title if trivia else title + "！")
     body = []
     budget = max_chars - nchar(hook_say) - nchar(CTA) - 8
     for s in sentences(summary) + sentences(article):
@@ -256,8 +261,8 @@ def build(item, slot, max_chars, series_next):
         head = kw[0] if kw else short(sv, 8)
         script.append({"id": i + 2, "say": sv, "en": None, "img": imgs[(i + 1) % 3], "tag": f"重點{i + 1}",
                        "title": short(head, 8), "sub": short(src_names, 8), "kw": kw})
-    script.append({"id": len(script) + 1, "say": "你選A還是B？", "en": "A or B?",
-                   "img": None, "tag": "你覺得", "title": short(title, 8).strip(), "sub": "二選一", "poll": ["看好", "不看好"]})
+    script.append({"id": len(script) + 1, "say": "你原本知道嗎？" if trivia else "你選A還是B？", "en": "Did you know?" if trivia else "A or B?",
+                   "img": None, "tag": "你覺得", "title": short(title, 8).strip(), "sub": "二選一", "poll": ["知道", "不知道"] if trivia else ["看好", "不看好"]})
     script.append({"id": len(script) + 1, "say": CTA, "en": "Follow Taiwan INFO to understand Taiwan every day.",
                    "img": None, "tag": "", "title": "", "sub": ""})
 
@@ -265,7 +270,7 @@ def build(item, slot, max_chars, series_next):
     meta = {"date": slot.strftime("%Y.%m.%d"), "category": category, "series": series, "topic": topic[:200],
             "cover_title": short(title, 12), "cover_sub": short(en(item.get("title")), 40) or None,
             "publish_at": slot.strftime("%Y-%m-%d %H:%M"), "out": "reel.mp4", "credits": {},
-            "img_query": img_query(title, tags),
+            "img_query": img_query(title, tags), "img_files": item.get("img_files") or [],
             "news_id": str(item.get("id")), "news_url": item.get("url"), "auto": True, "max_chars": max_chars}
     if item.get("url") and str(item["url"]).startswith("https://twinfo.huhm.cc"):
         meta["site_link"] = urllib.parse.urlparse(item["url"]).path
@@ -273,7 +278,7 @@ def build(item, slot, max_chars, series_next):
     pts = [s.rstrip("。") for s in sentences(summary)][:3] or [s.rstrip("。") for s in sentences(article)][:3]
     hashtags = " ".join("#" + re.sub(r"\s+", "", t) for t in [sname] + tags) + " #taiwan #TaiwanINFO #台灣新聞"
     caption = (f"{emoji} {series}｜{title}\n\n" + "\n".join("📌 " + p for p in pts) +
-               f"\n\n看好還是不看好？留言 A 或 B！👇\n\n資料來源：{src_names}\n🌐 twinfo.huhm.cc\n\n{hashtags}\n")
+               ("\n\n你原本知道嗎？留言 A 知道、B 不知道！👇" if trivia else "\n\n看好還是不看好？留言 A 或 B！👇") + f"\n\n資料來源：{src_names}\n🌐 twinfo.huhm.cc\n\n{hashtags}\n")
 
     art = clean(article)
     if nchar(art) < 200:
@@ -311,14 +316,32 @@ def main():
     elif a.dry_news:
         d = json.load(open(a.dry_news, encoding="utf-8")); item = pick(d.get("data", d), set(), now)
     else:
+        import sources
         used = used_news()
         old = os.path.join(job, "meta.json")
-        if os.path.exists(old):   # 同一時段重跑：不要換新聞
+        if os.path.exists(old):   # 同一時段重跑：不要換題材
             used.discard(str(json.load(open(old, encoding="utf-8")).get("news_id")))
-        d = api("/news", category="all", language="zh", limit=30)
-        item = pick(d.get("data", []), used, now)
+        order = ["trivia", "news"] if slot.strftime("%H%M") in TRIVIA_SLOTS else ["news", "trivia"]
+        item = None
+        for kind in order:
+            pools = [sources.trivia] if kind == "trivia" else [sources.news_api, sources.news_rss]
+            for f in pools:
+                try:
+                    cand = [x for x in f() if str(x.get("id")) not in used and sources.interesting(x)]
+                except Exception as e:
+                    log(f"{f.__name__} 失敗：{e}"); cand = []
+                if kind == "news":
+                    cand = [x for x in cand if zh(x.get("title"))]
+                for x in cand[:5]:
+                    x = sources.enrich(x)
+                    if nchar(zh(x.get("summary")) + zh(x.get("article"))) >= 40:
+                        item = x; break
+                if item:
+                    break
+            if item:
+                break
     if not item:
-        sys.exit("API 沒有可用的新聞（全部都做過了或回傳空白）")
+        sys.exit("所有來源（網站 API、中央社 RSS、維基你知道嗎）都沒有可用的題材")
     log(f"選用新聞 {item.get('id')}｜{zh(item.get('title'))}｜{item.get('published_at')}")
     nxt = plan()["next"]
     old = os.path.join(job, "meta.json")

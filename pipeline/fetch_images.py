@@ -69,9 +69,18 @@ def ensure(job, meta, script):
     notes = []
     names = list(dict.fromkeys(x["img"] for x in script if x.get("img")))
     need = [n for n in names if n not in src and not os.path.exists(os.path.join(job, "img", n))]
-    if need and meta.get("img_query"):
+    if need and (meta.get("img_query") or meta.get("img_files")):
         import find_images
-        found = find_images.find(meta["img_query"], len(need))
+        found = []
+        if meta.get("img_files"):   # 維基條目本身的主圖（只收 Commons 上公開授權的）
+            try:
+                found = find_images.info("https://commons.wikimedia.org/w/api.php", meta["img_files"])
+            except Exception as e:
+                notes.append(f"條目主圖失敗：{e}")
+        if len(found) < len(need) and meta.get("img_query"):
+            more = find_images.find(meta["img_query"], len(need) - len(found) + 1)
+            found += [f for f in more if f[0] not in {u for u, _ in found}]
+        found = found[:len(need)]
         for n, (url, cr) in zip(need, found):
             src[n] = url
             meta.setdefault("credits", {})[n] = cr
