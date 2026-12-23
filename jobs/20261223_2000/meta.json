@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.23",
+ "category": "新聞",
+ "series": "今日焦點 #34",
+ "topic": "韓國大學生為何串連示威？抗議大法院長彈劾案、憂國會濫用權力（中央社）",
+ "cover_title": "韓國大學生為何串連示威？",
+ "cover_sub": null,
+ "publish_at": "2026-12-23 20:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Hf9631／Wikimedia Commons（CC BY-SA 4.0）",
+  "b.jpg": "圖片：Ted Eytan／Wikimedia Commons（CC BY-SA 2.0）",
+  "c.jpg": "圖片：Date20221127／Wikimedia Commons（CC0）"
+ },
+ "img_query": [
+  "韓國大學",
+  "示威",
+  "抗議",
+  "法院",
+  "國會",
+  "權力",
+  "Taiwan"
+ ],
+ "img_files": [],
+ "news_id": "cna:f7accf55a5c8",
+ "news_url": "https://www.cna.com.tw/news/aopl/202612230251.aspx",
+ "auto": true,
+ "max_chars": 120
+}

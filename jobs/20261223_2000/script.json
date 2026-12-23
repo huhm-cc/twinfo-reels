@@ -1,0 +1,57 @@
+[
+ {
+  "id": 1,
+  "say": "韓國大學生為何串連示威，？抗議大法院長彈劾案，憂國會濫用權力！",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "今日焦點",
+  "title": "韓國大學生為何",
+  "sub": "中央社",
+  "hook": "韓國",
+  "kw": [
+   "韓國"
+  ]
+ },
+ {
+  "id": 2,
+  "say": "韓國國會通過憲政史上首次，大法院院長曹喜大彈劾案。",
+  "en": null,
+  "img": "b.jpg",
+  "tag": "重點1",
+  "title": "韓國國會通過憲政",
+  "sub": "中央社",
+  "kw": []
+ },
+ {
+  "id": 3,
+  "say": "引發法律界及大學校園反彈。",
+  "en": null,
+  "img": "c.jpg",
+  "tag": "重點2",
+  "title": "引發法律界及",
+  "sub": "中央社",
+  "kw": []
+ },
+ {
+  "id": 4,
+  "say": "你選A還是B？",
+  "en": "A or B?",
+  "img": null,
+  "tag": "你覺得",
+  "title": "韓國大學生為何",
+  "sub": "二選一",
+  "poll": [
+   "看好",
+   "不看好"
+  ]
+ },
+ {
+  "id": 5,
+  "say": "追蹤 Taiwan INFO，每天帶你看懂台灣。",
+  "en": "Follow Taiwan INFO to understand Taiwan every day.",
+  "img": null,
+  "tag": "",
+  "title": "",
+  "sub": ""
+ }
+]

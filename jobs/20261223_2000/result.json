@@ -1,0 +1,41 @@
+{
+ "job": "jobs/20261223_2000",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": null,
+ "timing": {
+  "tts_s": 194.6,
+  "render_s": 46.1,
+  "publish_s": 3.2,
+  "total_s": 247.2
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 15.4,
+  "warnings": []
+ },
+ "post_id": "6b2b9f49a32bc88a32226b81",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-23T20:00:24+08:00",
+ "date": "2026-12-23",
+ "slot": "20:00",
+ "category": "新聞",
+ "lang": "zh",
+ "topic": "韓國大學生為何串連示威？抗議大法院長彈劾案、憂國會濫用權力（中央社）",
+ "series": "今日焦點 #34",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-23T18:15:40+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51306156314",
+ "site": {
+  "ok": true,
+  "auth": "oidc",
+  "at": "2026-12-23T18:15:40+08:00"
+ }
+}
