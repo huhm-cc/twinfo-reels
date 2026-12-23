@@ -1,12 +1,10 @@
 {
  "job": "jobs/20261223_1220",
- "dry_run": true,
- "status": "dry_run_ok",
- "error": null,
+ "dry_run": false,
+ "status": "failed",
+ "error": "article.json 中文只有 168 字（至少 200）",
  "timing": {
-  "tts_s": 64.4,
-  "render_s": 38.2,
-  "total_s": 106.4
+  "total_s": 0.0
  },
  "zernio_key_set": true,
  "video": {
@@ -24,6 +22,6 @@
    "upserted": 0
   }
  },
- "updated_at": "2026-12-23T07:23:20+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51196409561"
+ "updated_at": "2026-12-23T10:32:45+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51228770443"
 }
