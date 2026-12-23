@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261223_2200",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": null,
  "timing": {
   "tts_s": 75.5,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b2bbaf96523a3f8be5b6d4d",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-23T22:00:29+08:00",
  "date": "2026-12-23",
@@ -27,15 +27,18 @@
  "lang": "zh",
  "topic": "沈伯洋在2026年中華民國地方選舉帶來什麼樣的熱潮？（維基百科（CC BY-SA 4.0））",
  "series": "台灣冷知識 #13",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/DhSzS5hhUV9/",
+ "yt_url": "https://www.youtube.com/watch?v=tvVerDBQbGY",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-23T20:13:47+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51328901047",
+ "updated_at": "2026-12-24T03:13:04+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51415881898",
  "site": {
   "ok": true,
   "auth": "oidc",
-  "at": "2026-12-23T20:13:47+08:00"
- }
+  "at": "2026-12-24T03:13:04+08:00"
+ },
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-23T22:07:09+08:00"
 }

@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261223_2000",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": null,
  "timing": {
   "tts_s": 194.6,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b2b9f49a32bc88a32226b81",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-23T20:00:24+08:00",
  "date": "2026-12-23",
@@ -27,18 +27,18 @@
  "lang": "zh",
  "topic": "韓國大學生為何串連示威？抗議大法院長彈劾案、憂國會濫用權力（中央社）",
  "series": "今日焦點 #34",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/DhSlfOBKokd/",
+ "yt_url": "https://www.youtube.com/watch?v=4kdhjeZqPZo",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-23T19:52:38+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51325455558",
+ "updated_at": "2026-12-24T03:13:04+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51415881898",
  "site": {
   "ok": true,
   "auth": "oidc",
-  "at": "2026-12-23T19:52:38+08:00"
+  "at": "2026-12-24T03:13:04+08:00"
  },
- "ig_status": "pending",
- "yt_status": "uploading",
- "published_at": "2026-12-23T20:00:24+08:00"
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-23T20:06:11+08:00"
 }
