@@ -1,0 +1,57 @@
+[
+ {
+  "id": 1,
+  "say": "美第3季GDP成長率維持，4.3% 創3年來最快增速！",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "今日焦點",
+  "title": "美第3季GDP",
+  "sub": "中央社",
+  "hook": "美第3季",
+  "kw": [
+   "美第3季"
+  ]
+ },
+ {
+  "id": 2,
+  "say": "美國政府今天確認，第3季經濟成長大幅加速，國內生產毛額成長率。",
+  "en": null,
+  "img": "b.jpg",
+  "tag": "重點1",
+  "title": "美國政府今天確認",
+  "sub": "中央社",
+  "kw": []
+ },
+ {
+  "id": 3,
+  "say": "維持在4.3%，但隨著年底將至，經濟成長動能似乎有所放緩。",
+  "en": null,
+  "img": "c.jpg",
+  "tag": "重點2",
+  "title": "維持在4.3%",
+  "sub": "中央社",
+  "kw": []
+ },
+ {
+  "id": 4,
+  "say": "你選A還是B？",
+  "en": "A or B?",
+  "img": null,
+  "tag": "你覺得",
+  "title": "美第3季GDP",
+  "sub": "二選一",
+  "poll": [
+   "看好",
+   "不看好"
+  ]
+ },
+ {
+  "id": 5,
+  "say": "追蹤 Taiwan INFO，每天帶你看懂台灣。",
+  "en": "Follow Taiwan INFO to understand Taiwan every day.",
+  "img": null,
+  "tag": "",
+  "title": "",
+  "sub": ""
+ }
+]
