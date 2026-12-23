@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261223_0800",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": null,
  "timing": {
   "tts_s": 46.7,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b2b070e64b0c56992fc1127",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-23T07:56:09+08:00",
  "date": "2026-12-23",
@@ -27,15 +27,18 @@
  "lang": "zh",
  "topic": "星艦上節太空船順利著陸 SpaceX首次完整回收火箭（中央社）",
  "series": "今日焦點 #33",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/DhRSMvcOv8e/",
+ "yt_url": "https://www.youtube.com/watch?v=PCalkyZFr9U",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-23T07:26:07+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51196450367",
+ "updated_at": "2026-12-23T14:22:53+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51265149009",
  "site": {
   "ok": true,
   "auth": "oidc",
-  "at": "2026-12-23T07:26:07+08:00"
- }
+  "at": "2026-12-23T14:22:53+08:00"
+ },
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-23T07:57:31+08:00"
 }
