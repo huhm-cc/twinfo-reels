@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261224_0800",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": null,
  "timing": {
   "tts_s": 62.5,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b2c4767e0dbcb7c8237901a",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-24T08:03:51+08:00",
  "date": "2026-12-24",
@@ -27,15 +27,18 @@
  "lang": "zh",
  "topic": "美第3季GDP成長率維持4.3% 創3年來最快增速（中央社）",
  "series": "今日焦點 #35",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/DhT392ChEx-/",
+ "yt_url": "https://www.youtube.com/watch?v=HF3_qjTzWiA",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-24T06:12:57+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51450043956",
+ "updated_at": "2026-12-24T14:32:08+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51527378241",
  "site": {
   "ok": true,
   "auth": "oidc",
-  "at": "2026-12-24T06:12:57+08:00"
- }
+  "at": "2026-12-24T14:32:08+08:00"
+ },
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-24T08:06:15+08:00"
 }

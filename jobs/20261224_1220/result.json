@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261224_1220",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": null,
  "timing": {
   "tts_s": 16.1,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b2c8438a175f25e8e63eeb9",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-24T12:19:06+08:00",
  "date": "2026-12-24",
@@ -27,15 +27,18 @@
  "lang": "zh",
  "topic": "2026年澎湖縣政府轄下五鄉一市等鄉市民代表開票結果為何？（維基百科（CC BY-SA 4.0））",
  "series": "台灣冷知識 #14",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/DhUVGenBaYr/",
+ "yt_url": "https://www.youtube.com/watch?v=Ih53Gic61S0",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-24T10:32:27+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51492099078",
+ "updated_at": "2026-12-24T14:32:08+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51527378241",
  "site": {
   "ok": true,
   "auth": "oidc",
-  "at": "2026-12-24T10:32:27+08:00"
- }
+  "at": "2026-12-24T14:32:08+08:00"
+ },
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-24T12:20:28+08:00"
 }
