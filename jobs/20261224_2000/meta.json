@@ -1,0 +1,28 @@
+{
+ "date": "2026.12.24",
+ "category": "新聞",
+ "series": "今日焦點 #36",
+ "topic": "交通部：雙連假高鐵預期湧排隊人潮，台鐵國道客運仍有餘位（中央社）",
+ "cover_title": "交通部",
+ "cover_sub": null,
+ "publish_at": "2026-12-24 20:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Yu tptw／Wikimedia Commons（CC BY-SA 4.0）",
+  "b.jpg": "圖片：MaedaAkihiko／Wikimedia Commons（CC BY-SA 4.0）",
+  "c.jpg": "圖片：Rsa／Wikimedia Commons（CC BY-SA 3.0）"
+ },
+ "img_query": [
+  "交通部",
+  "高鐵",
+  "人潮",
+  "台鐵國",
+  "客運",
+  "Taiwan"
+ ],
+ "img_files": [],
+ "news_id": "cna:ad6d1802aa04",
+ "news_url": "https://www.cna.com.tw/news/aipl/202612240273.aspx",
+ "auto": true,
+ "max_chars": 120
+}

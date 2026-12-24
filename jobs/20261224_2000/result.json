@@ -1,0 +1,41 @@
+{
+ "job": "jobs/20261224_2000",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": null,
+ "timing": {
+  "tts_s": 170.9,
+  "render_s": 41.3,
+  "publish_s": 3.6,
+  "total_s": 219.6
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 20.27,
+  "warnings": []
+ },
+ "post_id": "6b2cf0c86e6a63bc1814f0d1",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-24T19:57:06+08:00",
+ "date": "2026-12-24",
+ "slot": "20:00",
+ "category": "新聞",
+ "lang": "zh",
+ "topic": "交通部：雙連假高鐵預期湧排隊人潮，台鐵國道客運仍有餘位（中央社）",
+ "series": "今日焦點 #36",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-24T18:15:39+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51562789779",
+ "site": {
+  "ok": true,
+  "auth": "oidc",
+  "at": "2026-12-24T18:15:39+08:00"
+ }
+}
