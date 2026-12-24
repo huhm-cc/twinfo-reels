@@ -1,0 +1,11 @@
+{
+ "job": "jobs/20261224_2200",
+ "dry_run": false,
+ "status": "failed",
+ "error": "article.json 中文只有 185 字（至少 200）",
+ "timing": {
+  "total_s": 0.0
+ },
+ "updated_at": "2026-12-24T20:12:33+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51582200105"
+}

@@ -1,0 +1,31 @@
+{
+ "date": "2026.12.24",
+ "category": "冷知識",
+ "series": "台灣冷知識 #15",
+ "topic": "哪座位於台灣台南市佳里區南19線旁甘蔗田的清朝古墓，墓主是一位擅長奔跑的西拉雅族人？（維基百科（CC BY-SA 4.0））",
+ "cover_title": "哪座位於台灣台南市佳里區",
+ "cover_sub": null,
+ "publish_at": "2026-12-24 22:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Outlookxp／Wikimedia Commons（CC BY 4.0）",
+  "b.jpg": "圖片：Peellden／Wikimedia Commons（CC BY-SA 4.0）",
+  "c.jpg": "圖片：mattbuck (category)／Wikimedia Commons（CC BY-SA 3.0）"
+ },
+ "img_query": [
+  "飛番墓",
+  "座位",
+  "台灣",
+  "台南市",
+  "佳里區",
+  "甘蔗田",
+  "Taiwan"
+ ],
+ "img_files": [
+  "File:北頭洋飛番墓墓碑.jpg"
+ ],
+ "news_id": "wiki:飛番墓",
+ "news_url": "https://zh.wikipedia.org/wiki/%E9%A3%9B%E7%95%AA%E5%A2%93",
+ "auto": true,
+ "max_chars": 120
+}
