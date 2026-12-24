@@ -1,0 +1,67 @@
+[
+ {
+  "id": 1,
+  "say": "川普接受NBC訪問，稱數週內決定是否對古巴動武！",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "今日焦點",
+  "title": "川普接受NBC",
+  "sub": "中央社",
+  "hook": "川普接受",
+  "kw": [
+   "川普接受"
+  ]
+ },
+ {
+  "id": 2,
+  "say": "美國總統川普今天表示，他將在未來幾週內決定是否。",
+  "en": null,
+  "img": "b.jpg",
+  "tag": "重點1",
+  "title": "美國總統川普今天",
+  "sub": "中央社",
+  "kw": []
+ },
+ {
+  "id": 3,
+  "say": "對古巴採取軍事行動。",
+  "en": null,
+  "img": "c.jpg",
+  "tag": "重點2",
+  "title": "對古巴採取",
+  "sub": "中央社",
+  "kw": []
+ },
+ {
+  "id": 4,
+  "say": "這番說法顯示，川普預期不會在年底前，對古巴發動軍事干預。",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "重點3",
+  "title": "這番說法顯示",
+  "sub": "中央社",
+  "kw": []
+ },
+ {
+  "id": 5,
+  "say": "你選A還是B？",
+  "en": "A or B?",
+  "img": null,
+  "tag": "你覺得",
+  "title": "川普接受NBC",
+  "sub": "二選一",
+  "poll": [
+   "看好",
+   "不看好"
+  ]
+ },
+ {
+  "id": 6,
+  "say": "追蹤 Taiwan INFO，每天帶你看懂台灣。",
+  "en": "Follow Taiwan INFO to understand Taiwan every day.",
+  "img": null,
+  "tag": "",
+  "title": "",
+  "sub": ""
+ }
+]

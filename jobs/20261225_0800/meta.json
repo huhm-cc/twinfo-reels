@@ -1,0 +1,26 @@
+{
+ "date": "2026.12.25",
+ "category": "新聞",
+ "series": "今日焦點 #37",
+ "topic": "川普接受NBC訪問，稱數週內決定是否對古巴動武（中央社）",
+ "cover_title": "川普接受NBC訪問",
+ "cover_sub": null,
+ "publish_at": "2026-12-25 08:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Daniel Torok／Wikimedia Commons（Public domain）",
+  "b.jpg": "圖片：Daniel Torok／Wikimedia Commons（Public domain）",
+  "c.jpg": "圖片：Central Intelligence Agency／Wikimedia Commons（Public domain）"
+ },
+ "img_query": [
+  "川普",
+  "古巴",
+  "動武",
+  "Taiwan"
+ ],
+ "img_files": [],
+ "news_id": "cna:1309dbd193a5",
+ "news_url": "https://www.cna.com.tw/news/aopl/202612250009.aspx",
+ "auto": true,
+ "max_chars": 120
+}
