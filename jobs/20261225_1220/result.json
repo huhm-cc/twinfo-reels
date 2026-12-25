@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261225_1220",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": "已排程（post_id 6b2dd66b2ef7d1e7e61d66af），但網站同步失敗：網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::5g9zr-1798166124806-f80d8fc9a9c8\n（resync 會再試）",
  "timing": {
   "tts_s": 181.9,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b2dd66b2ef7d1e7e61d66af",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-25T12:23:45+08:00",
  "date": "2026-12-25",
@@ -27,14 +27,17 @@
  "lang": "zh",
  "topic": "漢族曾用台灣墾丁地區的哪塊石符來詛咒排灣族？（維基百科（CC BY-SA 4.0））",
  "series": "台灣冷知識 #15",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/DhW6cy-Mplb/",
+ "yt_url": "https://www.youtube.com/watch?v=Kk8Plckt_f0",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-25T10:35:24+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51709840060",
+ "updated_at": "2026-12-25T14:42:23+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51741479929",
  "site": {
   "ok": false,
-  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::5g9zr-1798166124806-f80d8fc9a9c8\n"
- }
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\npdx1::9nhd8-1798180943641-eadb5bcc71fd\n"
+ },
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-25T12:25:16+08:00"
 }

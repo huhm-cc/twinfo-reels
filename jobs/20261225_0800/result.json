@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261225_0800",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": "已排程（post_id 6b2d9a705e85889e80a79962），但網站同步失敗：網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::4h49l-1798150769695-cdf11d3289f5\n（resync 會再試）",
  "timing": {
   "tts_s": 443.7,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b2d9a705e85889e80a79962",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-25T07:57:28+08:00",
  "date": "2026-12-25",
@@ -27,14 +27,17 @@
  "lang": "zh",
  "topic": "川普接受NBC訪問，稱數週內決定是否對古巴動武（中央社）",
  "series": "今日焦點 #37",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/DhWcBWiRz4h/",
+ "yt_url": "https://www.youtube.com/watch?v=5geBkhBatMA",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-25T06:19:29+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51675995235",
+ "updated_at": "2026-12-25T14:42:23+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51741479929",
  "site": {
   "ok": false,
-  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::4h49l-1798150769695-cdf11d3289f5\n"
- }
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\npdx1::9nhd8-1798180943641-eadb5bcc71fd\n"
+ },
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-25T07:59:30+08:00"
 }
