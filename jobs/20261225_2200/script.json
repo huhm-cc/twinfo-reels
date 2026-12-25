@@ -1,0 +1,59 @@
+[
+ {
+  "id": 1,
+  "say": "哪三口位於台灣高雄市岡山區，的井有被清朝官員以劍，蔗車破壞的風水傳說？",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "台灣冷知識",
+  "title": "哪三口位於台灣",
+  "sub": "維基百科",
+  "hook": "哪三口",
+  "kw": [
+   "哪三口"
+  ]
+ },
+ {
+  "id": 2,
+  "say": "岡山龍目井，是位於臺灣高雄市岡山區華崗，里大埔地區的三口水井。",
+  "en": null,
+  "img": "b.jpg",
+  "tag": "重點1",
+  "title": "岡山龍目井",
+  "sub": "維基百科",
+  "kw": [
+   "岡山龍目井"
+  ]
+ },
+ {
+  "id": 3,
+  "say": "有風水遭破壞的傳說。",
+  "en": null,
+  "img": "c.jpg",
+  "tag": "重點2",
+  "title": "有風水遭破壞的",
+  "sub": "維基百科",
+  "kw": []
+ },
+ {
+  "id": 4,
+  "say": "你原本知道嗎？",
+  "en": "Did you know?",
+  "img": null,
+  "tag": "你覺得",
+  "title": "哪三口位於台灣",
+  "sub": "二選一",
+  "poll": [
+   "知道",
+   "不知道"
+  ]
+ },
+ {
+  "id": 5,
+  "say": "追蹤 Taiwan INFO，每天帶你看懂台灣。",
+  "en": "Follow Taiwan INFO to understand Taiwan every day.",
+  "img": null,
+  "tag": "",
+  "title": "",
+  "sub": ""
+ }
+]

@@ -1,0 +1,31 @@
+{
+ "date": "2026.12.25",
+ "category": "冷知識",
+ "series": "台灣冷知識 #16",
+ "topic": "哪三口位於台灣高雄市岡山區的井有被清朝官員以劍、蔗車破壞的風水傳說？（維基百科（CC BY-SA 4.0））",
+ "cover_title": "哪三口位於台灣高雄市岡",
+ "cover_sub": null,
+ "publish_at": "2026-12-25 22:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Outlookxp／Wikimedia Commons（CC BY 4.0）",
+  "b.jpg": "圖片：Original image: NASA Earth Observatory/T／Wikimedia Commons（Public domain）",
+  "c.jpg": "圖片：毛貓大少爺／Wikimedia Commons（CC BY-SA 2.0）"
+ },
+ "img_query": [
+  "岡山龍目井",
+  "台灣",
+  "高雄市",
+  "岡山區",
+  "官員",
+  "蔗車",
+  "Taiwan"
+ ],
+ "img_files": [
+  "File:岡山區華崗里龍目井.jpg"
+ ],
+ "news_id": "wiki:岡山龍目井",
+ "news_url": "https://zh.wikipedia.org/wiki/%E5%B2%A1%E5%B1%B1%E9%BE%8D%E7%9B%AE%E4%BA%95",
+ "auto": true,
+ "max_chars": 120
+}
