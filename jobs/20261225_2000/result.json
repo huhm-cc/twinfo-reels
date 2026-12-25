@@ -1,0 +1,40 @@
+{
+ "job": "jobs/20261225_2000",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": "已排程（post_id 6b2e43acb87ce7d74f48b82b），但網站同步失敗：網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::rvbf9-1798194094448-2ecc9410ea9a\n（resync 會再試）",
+ "timing": {
+  "tts_s": 49.0,
+  "render_s": 54.1,
+  "publish_s": 4.0,
+  "total_s": 603.7
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 20.3,
+  "warnings": []
+ },
+ "post_id": "6b2e43acb87ce7d74f48b82b",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-25T19:57:30+08:00",
+ "date": "2026-12-25",
+ "slot": "20:00",
+ "category": "新聞",
+ "lang": "zh",
+ "topic": "劉建國就職公布手機號碼讓鄉親找得到，呼籲別亂測試（中央社）",
+ "series": "今日焦點 #38",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-25T18:21:34+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51768347751",
+ "site": {
+  "ok": false,
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::rvbf9-1798194094448-2ecc9410ea9a\n"
+ }
+}

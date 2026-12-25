@@ -1,0 +1,27 @@
+{
+ "date": "2026.12.25",
+ "category": "新聞",
+ "series": "今日焦點 #38",
+ "topic": "劉建國就職公布手機號碼讓鄉親找得到，呼籲別亂測試（中央社）",
+ "cover_title": "劉建國就職公布手機號碼讓",
+ "cover_sub": null,
+ "publish_at": "2026-12-25 20:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Unknown authorUnknown author／Wikimedia Commons（Public domain）",
+  "b.jpg": "圖片：張嘉郡／Wikimedia Commons（CC0）",
+  "c.jpg": "圖片：Wildcursive (由 台灣基進 惠捐釋出版權) (all rights ／Wikimedia Commons（CC BY-SA 4.0）"
+ },
+ "img_query": [
+  "劉建國",
+  "手機",
+  "號碼",
+  "鄉親",
+  "Taiwan"
+ ],
+ "img_files": [],
+ "news_id": "cna:12d2e50a772c",
+ "news_url": "https://www.cna.com.tw/news/aloc/202612250192.aspx",
+ "auto": true,
+ "max_chars": 120
+}
