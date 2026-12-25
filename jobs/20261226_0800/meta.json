@@ -1,0 +1,28 @@
+{
+ "date": "2026.12.26",
+ "category": "新聞",
+ "series": "今日焦點 #39",
+ "topic": "民主剛果首都金夏沙暴雨成災，至少115人死亡、12人失蹤（中央社）",
+ "cover_title": "民主剛果首都金夏沙",
+ "cover_sub": null,
+ "publish_at": "2026-12-26 08:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：trokilinochchi／Wikimedia Commons（CC BY 2.0）",
+  "b.jpg": "圖片：Rama／Wikimedia Commons（CC BY-SA 2.0 fr）",
+  "c.jpg": "圖片：Leon Perskie／Wikimedia Commons（CC BY 2.0）"
+ },
+ "img_query": [
+  "民主",
+  "剛果",
+  "金夏沙",
+  "暴雨",
+  "成災",
+  "Taiwan"
+ ],
+ "img_files": [],
+ "news_id": "cna:e050699b89e8",
+ "news_url": "https://www.cna.com.tw/news/aopl/202612260005.aspx",
+ "auto": true,
+ "max_chars": 120
+}

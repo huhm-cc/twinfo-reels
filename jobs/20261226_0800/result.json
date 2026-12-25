@@ -1,0 +1,40 @@
+{
+ "job": "jobs/20261226_0800",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": "已排程（post_id 6b2eeb6c3e32d9c25fefa6a2），但網站同步失敗：網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\npdx1::7xk85-1798237037923-e8a2b151753a\n（resync 會再試）",
+ "timing": {
+  "tts_s": 266.0,
+  "render_s": 40.8,
+  "publish_s": 2.9,
+  "total_s": 314.1
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 19.43,
+  "warnings": []
+ },
+ "post_id": "6b2eeb6c3e32d9c25fefa6a2",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-26T08:01:28+08:00",
+ "date": "2026-12-26",
+ "slot": "08:00",
+ "category": "新聞",
+ "lang": "zh",
+ "topic": "民主剛果首都金夏沙暴雨成災，至少115人死亡、12人失蹤（中央社）",
+ "series": "今日焦點 #39",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-26T06:17:17+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51855496033",
+ "site": {
+  "ok": false,
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\npdx1::7xk85-1798237037923-e8a2b151753a\n"
+ }
+}
