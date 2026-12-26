@@ -1,0 +1,40 @@
+{
+ "job": "jobs/20261226_2000",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": "已排程（post_id 6b2f93763363cbf75e8a6837），但網站同步失敗：網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\npdx1::4gfnl-1798280057115-de44e526c85a\n（resync 會再試）",
+ "timing": {
+  "tts_s": 105.2,
+  "render_s": 44.4,
+  "publish_s": 4.9,
+  "total_s": 157.9
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 17.2,
+  "warnings": []
+ },
+ "post_id": "6b2f93763363cbf75e8a6837",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-26T20:02:40+08:00",
+ "date": "2026-12-26",
+ "slot": "20:00",
+ "category": "新聞",
+ "lang": "zh",
+ "topic": "攝影師涉猥褻幼童遭押，新北擬訂外聘人員入校規範（中央社）",
+ "series": "今日焦點 #40",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-26T18:14:17+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51932819142",
+ "site": {
+  "ok": false,
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\npdx1::4gfnl-1798280057115-de44e526c85a\n"
+ }
+}

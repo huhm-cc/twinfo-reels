@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.26",
+ "category": "新聞",
+ "series": "今日焦點 #40",
+ "topic": "攝影師涉猥褻幼童遭押，新北擬訂外聘人員入校規範（中央社）",
+ "cover_title": "攝影師涉猥褻幼童遭押",
+ "cover_sub": null,
+ "publish_at": "2026-12-26 20:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Jakob Owens jakobowens1／Wikimedia Commons（CC0）",
+  "b.jpg": "圖片：Hildeenmikey／Wikimedia Commons（Public domain）",
+  "c.jpg": "圖片：unidentified artist／Wikimedia Commons（CC0）"
+ },
+ "img_query": [
+  "攝影",
+  "幼童",
+  "新北",
+  "人員",
+  "入校",
+  "規範",
+  "Taiwan"
+ ],
+ "img_files": [],
+ "news_id": "cna:281d64556a02",
+ "news_url": "https://www.cna.com.tw/news/aloc/202612260122.aspx",
+ "auto": true,
+ "max_chars": 120
+}
