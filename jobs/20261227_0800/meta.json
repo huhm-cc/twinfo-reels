@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.27",
+ "category": "新聞",
+ "series": "今日焦點 #41",
+ "topic": "加拿大羅傑斯通訊爆資安事件，部分用戶個資恐遭存取（中央社）",
+ "cover_title": "加拿大羅傑斯通訊爆資安",
+ "cover_sub": null,
+ "publish_at": "2026-12-27 08:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Gage Skidmore／Wikimedia Commons（CC BY-SA 3.0）",
+  "b.jpg": "圖片：United States Congress／Wikimedia Commons（Public domain）",
+  "c.jpg": "圖片：Wildcursive (由 台灣基進 惠捐釋出版權) (all rights ／Wikimedia Commons（CC BY-SA 4.0）"
+ },
+ "img_query": [
+  "加拿大",
+  "羅傑斯",
+  "通訊",
+  "事件",
+  "部分",
+  "用戶",
+  "Taiwan"
+ ],
+ "img_files": [],
+ "news_id": "cna:d8b95ed44ef6",
+ "news_url": "https://www.cna.com.tw/news/aopl/202612270008.aspx",
+ "auto": true,
+ "max_chars": 120
+}

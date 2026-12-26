@@ -1,0 +1,40 @@
+{
+ "job": "jobs/20261227_0800",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": "已排程（post_id 6b303e08dcd98f7c20077422），但網站同步失敗：網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::lvbnq-1798323721802-fb416e1d12c4\n（resync 會再試）",
+ "timing": {
+  "tts_s": 86.7,
+  "render_s": 49.7,
+  "publish_s": 3.0,
+  "total_s": 631.2
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 16.23,
+  "warnings": []
+ },
+ "post_id": "6b303e08dcd98f7c20077422",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-27T07:58:56+08:00",
+ "date": "2026-12-27",
+ "slot": "08:00",
+ "category": "新聞",
+ "lang": "zh",
+ "topic": "加拿大羅傑斯通訊爆資安事件，部分用戶個資恐遭存取（中央社）",
+ "series": "今日焦點 #41",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-27T06:22:01+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52016154941",
+ "site": {
+  "ok": false,
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::lvbnq-1798323721802-fb416e1d12c4\n"
+ }
+}

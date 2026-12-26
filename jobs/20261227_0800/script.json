@@ -1,0 +1,57 @@
+[
+ {
+  "id": 1,
+  "say": "加拿大羅傑斯通訊爆資安事件，部分用戶個資恐遭存取！",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "今日焦點",
+  "title": "加拿大羅傑斯通訊",
+  "sub": "中央社",
+  "hook": "加拿大",
+  "kw": [
+   "加拿大"
+  ]
+ },
+ {
+  "id": 2,
+  "say": "加拿大電信業巨頭羅傑斯，通訊公司今天表示，公司發現一起資安事件。",
+  "en": null,
+  "img": "b.jpg",
+  "tag": "重點1",
+  "title": "加拿大電信業巨頭",
+  "sub": "中央社",
+  "kw": []
+ },
+ {
+  "id": 3,
+  "say": "部分網路與電視用戶，的個資可能遭到存取。",
+  "en": null,
+  "img": "c.jpg",
+  "tag": "重點2",
+  "title": "部分網路與電視",
+  "sub": "中央社",
+  "kw": []
+ },
+ {
+  "id": 4,
+  "say": "你選A還是B？",
+  "en": "A or B?",
+  "img": null,
+  "tag": "你覺得",
+  "title": "加拿大羅傑斯通訊",
+  "sub": "二選一",
+  "poll": [
+   "看好",
+   "不看好"
+  ]
+ },
+ {
+  "id": 5,
+  "say": "追蹤 Taiwan INFO，每天帶你看懂台灣。",
+  "en": "Follow Taiwan INFO to understand Taiwan every day.",
+  "img": null,
+  "tag": "",
+  "title": "",
+  "sub": ""
+ }
+]
