@@ -1,0 +1,40 @@
+{
+ "job": "jobs/20261226_2200",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": "已排程（post_id 6b2faf50885b47994525ecd1），但網站同步失敗：網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::w7n7b-1798287186401-4ed76a04b2aa\n（resync 會再試）",
+ "timing": {
+  "tts_s": 25.1,
+  "render_s": 55.1,
+  "publish_s": 3.1,
+  "total_s": 88.0
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 20.4,
+  "warnings": []
+ },
+ "post_id": "6b2faf50885b47994525ecd1",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-26T22:02:19+08:00",
+ "date": "2026-12-26",
+ "slot": "22:00",
+ "category": "冷知識",
+ "lang": "zh",
+ "topic": "2026年金門縣縣長選舉舉辦於11月28日，同日揭曉開票結果，中華民國福建省金門縣7位參選人各村里得票結果為何？（維基百科（CC BY-SA 4.0））",
+ "series": "台灣冷知識 #16",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-26T20:13:06+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/51945780280",
+ "site": {
+  "ok": false,
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::w7n7b-1798287186401-4ed76a04b2aa\n"
+ }
+}
