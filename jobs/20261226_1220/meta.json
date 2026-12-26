@@ -1,0 +1,31 @@
+{
+ "date": "2026.12.26",
+ "category": "冷知識",
+ "series": "台灣冷知識 #16",
+ "topic": "哪一座在臺灣雲林縣的公車轉運站2001年停運後，原先要拆除作為派出所、里民聯合活動中心，後列為歷史建築？（維基百科（CC BY-SA 4.0））",
+ "cover_title": "哪一座在臺灣雲林縣的公車",
+ "cover_sub": null,
+ "publish_at": "2026-12-26 12:20",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Outlookxp／Wikimedia Commons（CC BY 4.0）",
+  "b.jpg": "圖片：Solomon203／Wikimedia Commons（CC BY-SA 4.0）",
+  "c.jpg": "圖片：瑞丽江的河水／Wikimedia Commons（CC BY-SA 4.0）"
+ },
+ "img_query": [
+  "原公路局斗南站",
+  "派出所",
+  "里民",
+  "中心",
+  "歷史",
+  "建築",
+  "Taiwan"
+ ],
+ "img_files": [
+  "File:台汽客運斗南轉運站.jpg"
+ ],
+ "news_id": "wiki:原公路局斗南站",
+ "news_url": "https://zh.wikipedia.org/wiki/%E5%8E%9F%E5%85%AC%E8%B7%AF%E5%B1%80%E6%96%97%E5%8D%97%E7%AB%99",
+ "auto": true,
+ "max_chars": 120
+}
