@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261227_1220",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": "已排程（post_id 6b3078dd19c0ebb0f636f572），但網站同步失敗：網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\npdx1::7dqw7-1798338784137-bafd1fb119e0\n（resync 會再試）",
  "timing": {
   "tts_s": 16.1,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b3078dd19c0ebb0f636f572",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-27T12:23:18+08:00",
  "date": "2026-12-27",
@@ -27,14 +27,17 @@
  "lang": "zh",
  "topic": "哪座校園禮堂是中華民國上將胡璉以限於新埔鎮銷售的獎券建立？（維基百科（CC BY-SA 4.0））",
  "series": "台灣冷知識 #17",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/DhcEAG9t3iA/",
+ "yt_url": "https://www.youtube.com/watch?v=x-KvFy_KBk4",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-27T10:33:04+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52044725222",
+ "updated_at": "2026-12-27T14:16:02+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52067624705",
  "site": {
   "ok": false,
-  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\npdx1::7dqw7-1798338784137-bafd1fb119e0\n"
- }
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::9hwv8-1798352162421-7a926a5bd3b2\n"
+ },
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-27T12:24:54+08:00"
 }
