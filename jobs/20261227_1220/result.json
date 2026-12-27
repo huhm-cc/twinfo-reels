@@ -1,0 +1,40 @@
+{
+ "job": "jobs/20261227_1220",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": "已排程（post_id 6b3078dd19c0ebb0f636f572），但網站同步失敗：網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\npdx1::7dqw7-1798338784137-bafd1fb119e0\n（resync 會再試）",
+ "timing": {
+  "tts_s": 16.1,
+  "render_s": 47.1,
+  "publish_s": 3.5,
+  "total_s": 71.0
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 19.8,
+  "warnings": []
+ },
+ "post_id": "6b3078dd19c0ebb0f636f572",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-27T12:23:18+08:00",
+ "date": "2026-12-27",
+ "slot": "12:20",
+ "category": "冷知識",
+ "lang": "zh",
+ "topic": "哪座校園禮堂是中華民國上將胡璉以限於新埔鎮銷售的獎券建立？（維基百科（CC BY-SA 4.0））",
+ "series": "台灣冷知識 #17",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-27T10:33:04+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52044725222",
+ "site": {
+  "ok": false,
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\npdx1::7dqw7-1798338784137-bafd1fb119e0\n"
+ }
+}

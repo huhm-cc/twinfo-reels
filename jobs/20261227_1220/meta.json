@@ -1,0 +1,31 @@
+{
+ "date": "2026.12.27",
+ "category": "冷知識",
+ "series": "台灣冷知識 #17",
+ "topic": "哪座校園禮堂是中華民國上將胡璉以限於新埔鎮銷售的獎券建立？（維基百科（CC BY-SA 4.0））",
+ "cover_title": "哪座校園禮堂是中華民國",
+ "cover_sub": null,
+ "publish_at": "2026-12-27 12:20",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Outlookxp／Wikimedia Commons（CC BY 4.0）",
+  "b.jpg": "圖片：WahTee／Wikimedia Commons（CC BY-SA 3.0）",
+  "c.jpg": "圖片：Littlebtc／Wikimedia Commons（CC BY-SA 3.0）"
+ },
+ "img_query": [
+  "校園",
+  "禮堂",
+  "中華民國",
+  "胡璉",
+  "新埔",
+  "獎券",
+  "Taiwan"
+ ],
+ "img_files": [
+  "File:新埔初級中學大禮堂.jpg"
+ ],
+ "news_id": "wiki:新埔初級中學大禮堂",
+ "news_url": "https://zh.wikipedia.org/wiki/%E6%96%B0%E5%9F%94%E5%88%9D%E7%B4%9A%E4%B8%AD%E5%AD%B8%E5%A4%A7%E7%A6%AE%E5%A0%82",
+ "auto": true,
+ "max_chars": 120
+}
