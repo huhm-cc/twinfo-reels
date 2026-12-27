@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.28",
+ "category": "新聞",
+ "series": "今日焦點 #43",
+ "topic": "川普政府考慮對古巴動武，民主黨議員齊聲反對（中央社）",
+ "cover_title": "川普政府考慮對古巴動武",
+ "cover_sub": null,
+ "publish_at": "2026-12-28 08:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Daniel Torok／Wikimedia Commons（Public domain）",
+  "b.jpg": "圖片：Daniel Torok／Wikimedia Commons（Public domain）",
+  "c.jpg": "圖片：Central Intelligence Agency／Wikimedia Commons（Public domain）"
+ },
+ "img_query": [
+  "川普",
+  "政府",
+  "古巴",
+  "動武",
+  "民主",
+  "黨議員",
+  "Taiwan"
+ ],
+ "img_files": [],
+ "news_id": "cna:064295566dbe",
+ "news_url": "https://www.cna.com.tw/news/aopl/202612280008.aspx",
+ "auto": true,
+ "max_chars": 120
+}
