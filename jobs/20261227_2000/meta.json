@@ -1,0 +1,28 @@
+{
+ "date": "2026.12.27",
+ "category": "新聞",
+ "series": "今日焦點 #42",
+ "topic": "以色列換總理，埃及學者：加薩問題是兩國關係改善關鍵（中央社）",
+ "cover_title": "以色列換總理",
+ "cover_sub": null,
+ "publish_at": "2026-12-27 20:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：WAFA in contract with a local company (A／Wikimedia Commons（CC BY-SA 3.0）",
+  "b.jpg": "圖片：和壹校园传媒学院／Wikimedia Commons（CC BY-SA 4.0）"
+ },
+ "img_query": [
+  "以色列",
+  "總理",
+  "埃及",
+  "學者",
+  "加薩",
+  "問題",
+  "Taiwan"
+ ],
+ "img_files": [],
+ "news_id": "cna:d8509ec385bf",
+ "news_url": "https://www.cna.com.tw/news/aopl/202612270120.aspx",
+ "auto": true,
+ "max_chars": 120
+}
