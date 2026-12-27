@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261227_2200",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": "已排程（post_id 6b31029c8ab52befda780094），但網站同步失敗：網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\nsfo1::q76vt-1798374046153-f60d0a0e1cdd\n（resync 會再試）",
  "timing": {
   "tts_s": 9.2,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b31029c8ab52befda780094",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-27T22:00:47+08:00",
  "date": "2026-12-27",
@@ -27,14 +27,17 @@
  "lang": "zh",
  "topic": "中華民國金門縣哪一洋樓群修築於1947年至1949年間，2004年指定為金門縣歷史建築？（維基百科（CC BY-SA 4.0））",
  "series": "台灣冷知識 #18",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/DhdGQobhA7q/",
+ "yt_url": "https://www.youtube.com/watch?v=4h6HXZq80xY",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-27T20:20:46+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52106494665",
+ "updated_at": "2026-12-28T02:10:47+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52150261436",
  "site": {
   "ok": false,
-  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\nsfo1::q76vt-1798374046153-f60d0a0e1cdd\n"
- }
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::z25f5-1798395047070-0ce34c8dd0f8\n"
+ },
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-27T22:03:56+08:00"
 }
