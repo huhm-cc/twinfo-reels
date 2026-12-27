@@ -1,0 +1,31 @@
+{
+ "date": "2026.12.27",
+ "category": "冷知識",
+ "series": "台灣冷知識 #18",
+ "topic": "中華民國金門縣哪一洋樓群修築於1947年至1949年間，2004年指定為金門縣歷史建築？（維基百科（CC BY-SA 4.0））",
+ "cover_title": "中華民國金門縣哪一洋樓群",
+ "cover_sub": null,
+ "publish_at": "2026-12-27 22:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：jeff~／Wikimedia Commons（CC BY 2.0）",
+  "b.jpg": "圖片：Tess1223／Wikimedia Commons（CC BY-SA 3.0）",
+  "c.jpg": "圖片：Wei-Te Wong／Wikimedia Commons（CC BY-SA 2.0）"
+ },
+ "img_query": [
+  "湖下三間樓仔",
+  "中華民國",
+  "金門縣",
+  "洋樓",
+  "群修築",
+  "歷史",
+  "Taiwan"
+ ],
+ "img_files": [
+  "File:湖下三間樓仔.jpg"
+ ],
+ "news_id": "wiki:湖下三間樓仔",
+ "news_url": "https://zh.wikipedia.org/wiki/%E6%B9%96%E4%B8%8B%E4%B8%89%E9%96%93%E6%A8%93%E4%BB%94",
+ "auto": true,
+ "max_chars": 120
+}
