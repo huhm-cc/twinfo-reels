@@ -31,10 +31,13 @@
  "yt_url": null,
  "links_final": false,
  "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-27T18:13:09+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52092951130",
+ "updated_at": "2026-12-27T19:29:02+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52101688177",
  "site": {
   "ok": false,
-  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\npdx1::5gv89-1798366389055-052e1476d19b\n"
- }
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\npdx1::9k5md-1798370942062-f200a7d6e58f\n"
+ },
+ "ig_status": "pending",
+ "yt_status": "pending",
+ "published_at": "2026-12-27T19:58:56+08:00"
 }
