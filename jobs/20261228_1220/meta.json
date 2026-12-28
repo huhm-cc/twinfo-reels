@@ -1,0 +1,31 @@
+{
+ "date": "2026.12.28",
+ "category": "冷知識",
+ "series": "台灣冷知識 #19",
+ "topic": "哪一座位於臺灣新竹縣湖口鄉波羅村的窯，為以登窯為基礎作八卦窯的改造，長年軍事管制，今列新竹縣歷史建築？（維基百科（CC BY-SA 4.0））",
+ "cover_title": "哪一座位於臺灣新竹縣湖口",
+ "cover_sub": null,
+ "publish_at": "2026-12-28 12:20",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Outlookxp／Wikimedia Commons（CC BY 4.0）",
+  "b.jpg": "圖片：mattbuck (category)／Wikimedia Commons（CC BY-SA 3.0）",
+  "c.jpg": "圖片：eddie hung／Wikimedia Commons（Public domain）"
+ },
+ "img_query": [
+  "座位",
+  "新竹",
+  "湖口",
+  "波羅村",
+  "登窯",
+  "基礎",
+  "Taiwan"
+ ],
+ "img_files": [
+  "File:湖口波羅汶鍾家圓環窯與台鐵EMU800型區間車寶可夢30週年主題列車.jpg"
+ ],
+ "news_id": "wiki:湖口波羅汶鍾家圓環窯",
+ "news_url": "https://zh.wikipedia.org/wiki/%E6%B9%96%E5%8F%A3%E6%B3%A2%E7%BE%85%E6%B1%B6%E9%8D%BE%E5%AE%B6%E5%9C%93%E7%92%B0%E7%AA%AF",
+ "auto": true,
+ "max_chars": 120
+}
