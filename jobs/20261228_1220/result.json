@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261228_1220",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": "已排程（post_id 6b31cc27ea44a18187868dbd），但網站同步失敗：網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::qcz98-1798425640668-bcd57425b411\n（resync 會再試）",
  "timing": {
   "tts_s": 9.4,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b31cc27ea44a18187868dbd",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-28T12:19:44+08:00",
  "date": "2026-12-28",
@@ -27,14 +27,17 @@
  "lang": "zh",
  "topic": "哪一座位於臺灣新竹縣湖口鄉波羅村的窯，為以登窯為基礎作八卦窯的改造，長年軍事管制，今列新竹縣歷史建築？（維基百科（CC BY-SA 4.0））",
  "series": "台灣冷知識 #19",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/DheoY8kIRTS/",
+ "yt_url": "https://www.youtube.com/watch?v=pw1fqVeAlxM",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-28T10:40:40+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52210027053",
+ "updated_at": "2026-12-28T15:10:27+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52245462643",
  "site": {
   "ok": false,
-  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::qcz98-1798425640668-bcd57425b411\n"
- }
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::8hgx9-1798441827431-178ae948c39c\n"
+ },
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-28T12:21:28+08:00"
 }
