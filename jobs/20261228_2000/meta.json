@@ -1,0 +1,29 @@
+{
+ "date": "2026.12.28",
+ "category": "新聞",
+ "series": "今日焦點 #44",
+ "topic": "合作社中午將停止營業，大安高工：避免學生以零食飲料替代正餐（中央社）",
+ "cover_title": "合作社中午將停止營業",
+ "cover_sub": null,
+ "publish_at": "2026-12-28 20:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Chainwit.／Wikimedia Commons（CC BY 4.0）",
+  "b.jpg": "圖片：O01326／Wikimedia Commons（CC BY-SA 3.0）",
+  "c.jpg": "圖片：佚名／Wikimedia Commons（Public domain）"
+ },
+ "img_query": [
+  "營業",
+  "大安",
+  "高工",
+  "學生",
+  "零食",
+  "飲料",
+  "Taiwan"
+ ],
+ "img_files": [],
+ "news_id": "cna:fe8114fdeb17",
+ "news_url": "https://www.cna.com.tw/news/aloc/202612280197.aspx",
+ "auto": true,
+ "max_chars": 120
+}
