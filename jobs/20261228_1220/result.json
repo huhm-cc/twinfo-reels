@@ -31,11 +31,11 @@
  "yt_url": "https://www.youtube.com/watch?v=pw1fqVeAlxM",
  "links_final": true,
  "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-28T15:10:27+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52245462643",
+ "updated_at": "2026-12-28T21:44:31+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52307561579",
  "site": {
   "ok": false,
-  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::8hgx9-1798441827431-178ae948c39c\n"
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::zbdjk-1798465471385-0b38c24b3bd0\n"
  },
  "ig_status": "published",
  "yt_status": "published",
