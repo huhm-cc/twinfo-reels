@@ -1,0 +1,28 @@
+{
+ "date": "2026.12.29",
+ "category": "新聞",
+ "series": "今日焦點 #45",
+ "topic": "中國DRAM大廠長鑫存儲，被美國防部移出黑名單（中央社）",
+ "cover_title": "中國DRAM大廠長鑫存儲",
+ "cover_sub": null,
+ "publish_at": "2026-12-29 08:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：DF7C5200／Wikimedia Commons（CC BY-SA 4.0）",
+  "b.jpg": "圖片：N509FZ／Wikimedia Commons（CC BY 4.0）",
+  "c.jpg": "圖片：Unknown authorUnknown author／Wikimedia Commons（CC BY-SA 3.0 nl）"
+ },
+ "img_query": [
+  "中國",
+  "大廠",
+  "美國",
+  "防部",
+  "黑名",
+  "Taiwan"
+ ],
+ "img_files": [],
+ "news_id": "cna:6dd6b5ea127c",
+ "news_url": "https://www.cna.com.tw/news/aopl/202612290011.aspx",
+ "auto": true,
+ "max_chars": 120
+}
