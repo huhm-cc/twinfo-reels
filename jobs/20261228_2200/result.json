@@ -1,0 +1,40 @@
+{
+ "job": "jobs/20261228_2200",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": "已排程（post_id 6b32529d4f741cab72fa0cda），但網站同步失敗：網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::hfq57-1798460062716-082b6366e736\n（resync 會再試）",
+ "timing": {
+  "tts_s": 112.4,
+  "render_s": 51.6,
+  "publish_s": 2.9,
+  "total_s": 168.9
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 20.07,
+  "warnings": []
+ },
+ "post_id": "6b32529d4f741cab72fa0cda",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-28T21:58:55+08:00",
+ "date": "2026-12-28",
+ "slot": "22:00",
+ "category": "冷知識",
+ "lang": "zh",
+ "topic": "中華民國澎湖縣政府哪一個行政機關，設立於1948年1月，主要業務為澎湖縣的衛生行政，以及監管各鄉市衛生所？（維基百科（CC BY-SA 4.0））",
+ "series": "台灣冷知識 #20",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-28T20:14:22+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52292113340",
+ "site": {
+  "ok": false,
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::hfq57-1798460062716-082b6366e736\n"
+ }
+}

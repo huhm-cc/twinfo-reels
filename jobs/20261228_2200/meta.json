@@ -1,0 +1,31 @@
+{
+ "date": "2026.12.28",
+ "category": "冷知識",
+ "series": "台灣冷知識 #20",
+ "topic": "中華民國澎湖縣政府哪一個行政機關，設立於1948年1月，主要業務為澎湖縣的衛生行政，以及監管各鄉市衛生所？（維基百科（CC BY-SA 4.0））",
+ "cover_title": "中華民國澎湖縣政府哪一個",
+ "cover_sub": null,
+ "publish_at": "2026-12-28 22:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：舟集 Boattoad／Wikimedia Commons（CC BY-SA 4.0）",
+  "b.jpg": "圖片：Wing1990hk／Wikimedia Commons（CC BY-SA 3.0）",
+  "c.jpg": "圖片：Mark Yang／Wikimedia Commons（CC BY-SA 2.0）"
+ },
+ "img_query": [
+  "澎湖縣政府衛生局",
+  "中華民國",
+  "澎湖",
+  "政府",
+  "行政",
+  "機關",
+  "Taiwan"
+ ],
+ "img_files": [
+  "File:Public_Health_Bureau,_Penghu_County_(1).jpg"
+ ],
+ "news_id": "wiki:澎湖縣政府衛生局",
+ "news_url": "https://zh.wikipedia.org/wiki/%E6%BE%8E%E6%B9%96%E7%B8%A3%E6%94%BF%E5%BA%9C%E8%A1%9B%E7%94%9F%E5%B1%80",
+ "auto": true,
+ "max_chars": 120
+}
