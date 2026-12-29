@@ -1,0 +1,27 @@
+{
+ "date": "2026.12.30",
+ "category": "新聞",
+ "series": "今日焦點 #47",
+ "topic": "美軍空襲古巴聯合國召開緊急會議，美大使提解除禁運4要求（中央社）",
+ "cover_title": "美軍空襲古巴聯合國召開",
+ "cover_sub": null,
+ "publish_at": "2026-12-30 08:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Central Intelligence Agency／Wikimedia Commons（Public domain）",
+  "b.jpg": "圖片：Dr. Christian Markus (LNA) Malteser Würz／Wikimedia Commons（CC BY-SA 3.0）"
+ },
+ "img_query": [
+  "美軍空",
+  "古巴",
+  "聯合國",
+  "會議",
+  "大使",
+  "Taiwan"
+ ],
+ "img_files": [],
+ "news_id": "cna:e025d4fd79be",
+ "news_url": "https://www.cna.com.tw/news/aopl/202612300010.aspx",
+ "auto": true,
+ "max_chars": 120
+}
