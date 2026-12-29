@@ -1,0 +1,28 @@
+{
+ "date": "2026.12.29",
+ "category": "新聞",
+ "series": "今日焦點 #46",
+ "topic": "立委補選，民進黨協調小組建議徵召劉方慈、王義川等7人（中央社）",
+ "cover_title": "立委補選",
+ "cover_sub": null,
+ "publish_at": "2026-12-29 20:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Lombroso／Wikimedia Commons（CC BY-SA 4.0）",
+  "b.jpg": "圖片：N509FZ／Wikimedia Commons（CC BY-SA 4.0）"
+ },
+ "img_query": [
+  "民進黨",
+  "小組",
+  "建議",
+  "徵召",
+  "劉方慈",
+  "王義川",
+  "Taiwan"
+ ],
+ "img_files": [],
+ "news_id": "cna:3e78b658b16e",
+ "news_url": "https://www.cna.com.tw/news/aipl/202612290244.aspx",
+ "auto": true,
+ "max_chars": 120
+}
