@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261229_0800",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": "已排程（post_id 6b32dff245226b834e4ae6ec），但網站同步失敗：網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::6k97z-1798496244008-211af71920a4\n（resync 會再試）",
  "timing": {
   "tts_s": 290.7,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b32dff245226b834e4ae6ec",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-29T07:59:06+08:00",
  "date": "2026-12-29",
@@ -27,17 +27,17 @@
  "lang": "zh",
  "topic": "中國DRAM大廠長鑫存儲，被美國防部移出黑名單（中央社）",
  "series": "今日焦點 #45",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/DhgvUXpyFKV/",
+ "yt_url": "https://www.youtube.com/watch?v=93FW7yMuMs4",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-29T06:50:55+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52402640418",
+ "updated_at": "2026-12-29T08:36:04+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52418144393",
  "site": {
   "ok": false,
-  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\npdx1::rrpvt-1798498255961-9d19a9b50e37\n"
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::tzml5-1798504564190-07f26243ec16\n"
  },
- "ig_status": "pending",
- "yt_status": "pending",
- "published_at": "2026-12-29T07:59:06+08:00"
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-29T08:00:22+08:00"
 }
