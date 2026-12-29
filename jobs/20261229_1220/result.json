@@ -1,0 +1,40 @@
+{
+ "job": "jobs/20261229_1220",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": "已排程（post_id 6b331bbdded250d8bb23ba9c），但網站同步失敗：網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\nsfo1::qjxdk-1798511550867-d9a1b053a955\n（resync 會再試）",
+ "timing": {
+  "tts_s": 11.4,
+  "render_s": 44.2,
+  "publish_s": 4.2,
+  "total_s": 61.7
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 19.23,
+  "warnings": []
+ },
+ "post_id": "6b331bbdded250d8bb23ba9c",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-29T12:16:44+08:00",
+ "date": "2026-12-29",
+ "slot": "12:20",
+ "category": "冷知識",
+ "lang": "zh",
+ "topic": "哪一隻大象曾是新竹市立動物園飼養的第一隻大象，卻因照護條件受限及民眾不當餵食，最終失足跌入壕溝傷重身亡，成為動物園推動生命教育與轉型的重要契機？（維基百科（CC BY-SA 4.0））",
+ "series": "台灣冷知識 #21",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-29T10:32:30+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52433645694",
+ "site": {
+  "ok": false,
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\nsfo1::qjxdk-1798511550867-d9a1b053a955\n"
+ }
+}

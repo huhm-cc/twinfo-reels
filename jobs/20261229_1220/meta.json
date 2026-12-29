@@ -1,0 +1,30 @@
+{
+ "date": "2026.12.29",
+ "category": "冷知識",
+ "series": "台灣冷知識 #21",
+ "topic": "哪一隻大象曾是新竹市立動物園飼養的第一隻大象，卻因照護條件受限及民眾不當餵食，最終失足跌入壕溝傷重身亡，成為動物園推動生命教育與轉型的重要契機？（維基百科（CC BY-SA 4.0））",
+ "cover_title": "哪一隻大象曾是新竹市立",
+ "cover_sub": null,
+ "publish_at": "2026-12-29 12:20",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Mrmarkertw／Wikimedia Commons（CC0）",
+  "b.jpg": "圖片：Vincent Diamante／Wikimedia Commons（CC BY-SA 2.0）"
+ },
+ "img_query": [
+  "綾子 (大象)",
+  "大象",
+  "新竹市",
+  "物園",
+  "條件",
+  "民眾",
+  "Taiwan"
+ ],
+ "img_files": [
+  "File:新竹市立動物園綾子標本01.jpg"
+ ],
+ "news_id": "wiki:綾子 (大象)",
+ "news_url": "https://zh.wikipedia.org/wiki/%E7%B6%BE%E5%AD%90%20%28%E5%A4%A7%E8%B1%A1%29",
+ "auto": true,
+ "max_chars": 120
+}
