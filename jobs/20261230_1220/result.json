@@ -1,0 +1,40 @@
+{
+ "job": "jobs/20261230_1220",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": "已排程（post_id 6b346d5d2f87aa060b26dcf2），但網站同步失敗：網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\nsfo1::8ljdq-1798597982598-1a347b03a7bf\n（resync 會再試）",
+ "timing": {
+  "tts_s": 25.1,
+  "render_s": 55.6,
+  "publish_s": 2.5,
+  "total_s": 85.4
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 19.1,
+  "warnings": []
+ },
+ "post_id": "6b346d5d2f87aa060b26dcf2",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-30T12:20:27+08:00",
+ "date": "2026-12-30",
+ "slot": "12:20",
+ "category": "冷知識",
+ "lang": "zh",
+ "topic": "臺北市哪一座已停業的醫院曾使用特別設計的天窗，將其二樓的自然光經由方錐形管道導到一樓手術室？（維基百科（CC BY-SA 4.0））",
+ "series": "台灣冷知識 #23",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-30T10:33:02+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52663411976",
+ "site": {
+  "ok": false,
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\nsfo1::8ljdq-1798597982598-1a347b03a7bf\n"
+ }
+}

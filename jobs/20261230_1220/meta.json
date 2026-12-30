@@ -1,0 +1,31 @@
+{
+ "date": "2026.12.30",
+ "category": "冷知識",
+ "series": "台灣冷知識 #23",
+ "topic": "臺北市哪一座已停業的醫院曾使用特別設計的天窗，將其二樓的自然光經由方錐形管道導到一樓手術室？（維基百科（CC BY-SA 4.0））",
+ "cover_title": "臺北市哪一座已停業的醫院",
+ "cover_sub": null,
+ "publish_at": "2026-12-30 12:20",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Allervous／Wikimedia Commons（CC BY-SA 3.0）",
+  "b.jpg": "圖片：Outlookxp／Wikimedia Commons（CC BY-SA 4.0）",
+  "c.jpg": "圖片：Tksteven／Wikimedia Commons（CC BY-SA 2.5）"
+ },
+ "img_query": [
+  "兩江醫院",
+  "醫院",
+  "天窗",
+  "方錐形",
+  "管道",
+  "手術室",
+  "Taiwan"
+ ],
+ "img_files": [
+  "File:兩江醫院.jpg"
+ ],
+ "news_id": "wiki:兩江醫院",
+ "news_url": "https://zh.wikipedia.org/wiki/%E5%85%A9%E6%B1%9F%E9%86%AB%E9%99%A2",
+ "auto": true,
+ "max_chars": 120
+}
