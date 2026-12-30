@@ -1,0 +1,26 @@
+{
+ "date": "2026.12.30",
+ "category": "新聞",
+ "series": "今日焦點 #48",
+ "topic": "立委補選，劉方慈稱可立即上工、蘇治芬允一年後交棒（中央社）",
+ "cover_title": "立委補選",
+ "cover_sub": null,
+ "publish_at": "2026-12-30 20:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Unknown authorUnknown author／Wikimedia Commons（Public domain）",
+  "b.jpg": "圖片：總統府／Wikimedia Commons（CC BY 2.0）",
+  "c.jpg": "圖片：Wildcursive (由 台灣基進 惠捐釋出版權) (all rights ／Wikimedia Commons（CC BY-SA 4.0）"
+ },
+ "img_query": [
+  "劉方慈",
+  "蘇治芬",
+  "交棒",
+  "Taiwan"
+ ],
+ "img_files": [],
+ "news_id": "cna:84d269481e44",
+ "news_url": "https://www.cna.com.tw/news/aipl/202612300248.aspx",
+ "auto": true,
+ "max_chars": 120
+}
