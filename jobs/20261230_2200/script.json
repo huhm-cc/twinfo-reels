@@ -1,0 +1,59 @@
+[
+ {
+  "id": 1,
+  "say": "哪座在臺灣嘉義市西區草地，里的小廟建於道光七年，為當地的信仰中心？",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "台灣冷知識",
+  "title": "哪座在臺灣嘉義市",
+  "sub": "維基百科",
+  "hook": "哪座在",
+  "kw": [
+   "哪座在"
+  ]
+ },
+ {
+  "id": 2,
+  "say": "草地尾新興古廟，是位於臺灣嘉義市東區，芳草里的土地公廟。",
+  "en": null,
+  "img": "b.jpg",
+  "tag": "重點1",
+  "title": "草地尾新興古廟",
+  "sub": "維基百科",
+  "kw": [
+   "草地尾新興古廟"
+  ]
+ },
+ {
+  "id": 3,
+  "say": "為當地的信仰中心。",
+  "en": null,
+  "img": "c.jpg",
+  "tag": "重點2",
+  "title": "為當地的信仰中心",
+  "sub": "維基百科",
+  "kw": []
+ },
+ {
+  "id": 4,
+  "say": "你原本知道嗎？",
+  "en": "Did you know?",
+  "img": null,
+  "tag": "你覺得",
+  "title": "哪座在臺灣嘉義市",
+  "sub": "二選一",
+  "poll": [
+   "知道",
+   "不知道"
+  ]
+ },
+ {
+  "id": 5,
+  "say": "追蹤 Taiwan INFO，每天帶你看懂台灣。",
+  "en": "Follow Taiwan INFO to understand Taiwan every day.",
+  "img": null,
+  "tag": "",
+  "title": "",
+  "sub": ""
+ }
+]

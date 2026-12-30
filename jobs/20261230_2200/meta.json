@@ -1,0 +1,31 @@
+{
+ "date": "2026.12.30",
+ "category": "冷知識",
+ "series": "台灣冷知識 #24",
+ "topic": "哪座在臺灣嘉義市西區草地里的小廟建於道光七年，為當地的信仰中心？（維基百科（CC BY-SA 4.0））",
+ "cover_title": "哪座在臺灣嘉義市西區草地",
+ "cover_sub": null,
+ "publish_at": "2026-12-30 22:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Outlookxp／Wikimedia Commons（CC BY 4.0）",
+  "b.jpg": "圖片：lienyuan lee／Wikimedia Commons（CC BY 3.0）",
+  "c.jpg": "圖片：Neil Tilbrook／Wikimedia Commons（CC BY 2.0）"
+ },
+ "img_query": [
+  "草地尾新興古廟",
+  "草地",
+  "小廟",
+  "道光",
+  "信仰",
+  "中心",
+  "Taiwan"
+ ],
+ "img_files": [
+  "File:嘉邑草地尾新興古廟.jpg"
+ ],
+ "news_id": "wiki:草地尾新興古廟",
+ "news_url": "https://zh.wikipedia.org/wiki/%E8%8D%89%E5%9C%B0%E5%B0%BE%E6%96%B0%E8%88%88%E5%8F%A4%E5%BB%9F",
+ "auto": true,
+ "max_chars": 120
+}
