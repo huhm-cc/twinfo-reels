@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261230_2000",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": "已排程（post_id 6b34dab62747f92da42074eb），但網站同步失敗：網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::q527t-1798625977106-f66c6b1adf05\n（resync 會再試）",
  "timing": {
   "tts_s": 423.6,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b34dab62747f92da42074eb",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-30T20:02:43+08:00",
  "date": "2026-12-30",
@@ -27,14 +27,17 @@
  "lang": "zh",
  "topic": "立委補選，劉方慈稱可立即上工、蘇治芬允一年後交棒（中央社）",
  "series": "今日焦點 #48",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/DhknFccAR1H/",
+ "yt_url": "https://www.youtube.com/watch?v=f0K4NyTLfH0",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-30T18:19:37+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52728117655",
+ "updated_at": "2026-12-30T20:21:22+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52748818519",
  "site": {
   "ok": false,
-  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::q527t-1798625977106-f66c6b1adf05\n"
- }
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::xkplc-1798633282463-890d8641193a\n"
+ },
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-30T20:05:27+08:00"
 }
