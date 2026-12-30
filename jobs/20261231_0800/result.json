@@ -1,0 +1,40 @@
+{
+ "job": "jobs/20261231_0800",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": "已排程（post_id 6b3581d63aee62dc73810535），但網站同步失敗：網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::x82cl-1798668759964-1b0f1064ad85\n（resync 會再試）",
+ "timing": {
+  "tts_s": 11.3,
+  "render_s": 48.5,
+  "publish_s": 2.8,
+  "total_s": 64.2
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 15.0,
+  "warnings": []
+ },
+ "post_id": "6b3581d63aee62dc73810535",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-31T07:57:26+08:00",
+ "date": "2026-12-31",
+ "slot": "08:00",
+ "category": "新聞",
+ "lang": "zh",
+ "topic": "烏克蘭戰俘遭囚逾2年獲釋，鏡頭前向家鄉女友求婚（中央社）",
+ "series": "今日焦點 #49",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-31T06:12:39+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52850336758",
+ "site": {
+  "ok": false,
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::x82cl-1798668759964-1b0f1064ad85\n"
+ }
+}

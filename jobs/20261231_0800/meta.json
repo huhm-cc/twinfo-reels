@@ -1,0 +1,28 @@
+{
+ "date": "2026.12.31",
+ "category": "新聞",
+ "series": "今日焦點 #49",
+ "topic": "烏克蘭戰俘遭囚逾2年獲釋，鏡頭前向家鄉女友求婚（中央社）",
+ "cover_title": "烏克蘭戰俘遭囚逾2年獲釋",
+ "cover_sub": null,
+ "publish_at": "2026-12-31 08:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Montage created by Hoben7599／Wikimedia Commons（CC BY-SA 3.0）",
+  "b.jpg": "圖片：Sergei Prokudin-Gorskii／Wikimedia Commons（Public domain）",
+  "c.jpg": "圖片：André Karwath aka Aka／Wikimedia Commons（CC BY-SA 2.5）"
+ },
+ "img_query": [
+  "烏克蘭",
+  "戰俘",
+  "鏡頭",
+  "家鄉",
+  "女友",
+  "Taiwan"
+ ],
+ "img_files": [],
+ "news_id": "cna:e9bef8bd0319",
+ "news_url": "https://www.cna.com.tw/news/aopl/202612310011.aspx",
+ "auto": true,
+ "max_chars": 120
+}

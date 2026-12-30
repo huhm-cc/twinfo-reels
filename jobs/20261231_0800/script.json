@@ -1,0 +1,57 @@
+[
+ {
+  "id": 1,
+  "say": "烏克蘭戰俘遭囚逾2年獲釋，鏡頭前向家鄉女友求婚！",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "今日焦點",
+  "title": "烏克蘭戰俘遭囚逾",
+  "sub": "中央社",
+  "hook": "烏克蘭",
+  "kw": [
+   "烏克蘭"
+  ]
+ },
+ {
+  "id": 2,
+  "say": "烏克蘭士兵祖布里奇克在俄羅斯，遭到囚禁逾2年後獲釋。",
+  "en": null,
+  "img": "b.jpg",
+  "tag": "重點1",
+  "title": "烏克蘭士兵祖",
+  "sub": "中央社",
+  "kw": []
+ },
+ {
+  "id": 3,
+  "say": "返回烏克蘭的第一個念頭，就是向女友求婚。",
+  "en": null,
+  "img": "c.jpg",
+  "tag": "重點2",
+  "title": "返回烏克蘭的",
+  "sub": "中央社",
+  "kw": []
+ },
+ {
+  "id": 4,
+  "say": "你選A還是B？",
+  "en": "A or B?",
+  "img": null,
+  "tag": "你覺得",
+  "title": "烏克蘭戰俘遭囚逾",
+  "sub": "二選一",
+  "poll": [
+   "看好",
+   "不看好"
+  ]
+ },
+ {
+  "id": 5,
+  "say": "追蹤 Taiwan INFO，每天帶你看懂台灣。",
+  "en": "Follow Taiwan INFO to understand Taiwan every day.",
+  "img": null,
+  "tag": "",
+  "title": "",
+  "sub": ""
+ }
+]
