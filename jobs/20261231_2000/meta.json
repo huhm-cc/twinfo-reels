@@ -1,0 +1,27 @@
+{
+ "date": "2026.12.31",
+ "category": "新聞",
+ "series": "今日焦點 #50",
+ "topic": "視察跨年晚會整備，蔣萬安：高規格維安機動應變（中央社）",
+ "cover_title": "視察跨年晚會整備",
+ "cover_sub": null,
+ "publish_at": "2026-12-31 20:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：US gov／Wikimedia Commons（Public domain）",
+  "b.jpg": "圖片：Jovian. AD 363-364. AV Solidus (21mm, 4.／Wikimedia Commons（CC BY-SA 2.5）",
+  "c.jpg": "圖片：庭刊／Wikimedia Commons（CC BY 4.0）"
+ },
+ "img_query": [
+  "蔣萬安",
+  "規格",
+  "維安",
+  "機動",
+  "Taiwan"
+ ],
+ "img_files": [],
+ "news_id": "cna:777991506985",
+ "news_url": "https://www.cna.com.tw/news/aloc/202612310253.aspx",
+ "auto": true,
+ "max_chars": 120
+}
