@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261231_2200",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": "已排程（post_id 6b3646bc76f5af15d5c2c1cd），但網站同步失敗：網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::m5clq-1798719166264-2d85fabf600f\n（resync 會再試）",
  "timing": {
   "tts_s": 42.4,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b3646bc76f5af15d5c2c1cd",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-31T22:00:01+08:00",
  "date": "2026-12-31",
@@ -27,17 +27,17 @@
  "lang": "zh",
  "topic": "臺灣女子音樂團體W!nky是自哪一個選秀節目出道？（維基百科（CC BY-SA 4.0））",
  "series": "台灣冷知識 #25",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/DhnZY2kzIrg/",
+ "yt_url": "https://www.youtube.com/watch?v=dOkYnQHMbY8",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-31T20:45:36+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52967013429",
+ "updated_at": "2027-01-01T04:03:33+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/53030023454",
  "site": {
   "ok": false,
-  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::jfq2v-1798721136570-838ec27c34b2\n"
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::g5tgf-1798747413244-a2cd1f53adc0\n"
  },
- "ig_status": "pending",
- "yt_status": "pending",
- "published_at": "2026-12-31T22:00:01+08:00"
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-31T22:03:55+08:00"
 }
