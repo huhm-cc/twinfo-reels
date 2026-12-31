@@ -31,11 +31,11 @@
  "yt_url": "https://www.youtube.com/watch?v=lfMgWn1AHqs",
  "links_final": false,
  "site_link": "https://twinfo.huhm.cc/articles/20261209-9a0f0757?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-31T05:59:27+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52848420184",
+ "updated_at": "2026-12-31T15:01:04+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52919979961",
  "site": {
   "ok": false,
-  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\nsfo1::9g2mf-1798667966996-a644748fe8a7\n"
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\npdx1::gqqzd-1798700464172-1b21e183d0b6\n"
  },
  "ig_status": "failed",
  "yt_status": "published",
