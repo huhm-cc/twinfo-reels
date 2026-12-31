@@ -1,7 +1,7 @@
 {
  "job": "jobs/20261231_2000",
  "dry_run": false,
- "status": "scheduled",
+ "status": "published",
  "error": "已排程（post_id 6b362ab97e8250b403b15de8），但網站同步失敗：網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\npdx1::jhq4d-1798711995324-04814ef2038e\n（resync 會再試）",
  "timing": {
   "tts_s": 20.0,
@@ -18,7 +18,7 @@
   "warnings": []
  },
  "post_id": "6b362ab97e8250b403b15de8",
- "zernio_status": "scheduled",
+ "zernio_status": "published",
  "publish_now": false,
  "scheduled_for": "2026-12-31T19:56:06+08:00",
  "date": "2026-12-31",
@@ -27,14 +27,17 @@
  "lang": "zh",
  "topic": "視察跨年晚會整備，蔣萬安：高規格維安機動應變（中央社）",
  "series": "今日焦點 #50",
- "ig_url": null,
- "yt_url": null,
- "links_final": false,
+ "ig_url": "https://www.instagram.com/reel/DhnK8frhAHq/",
+ "yt_url": "https://www.youtube.com/watch?v=KFeFNVWk95w",
+ "links_final": true,
  "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2026-12-31T18:13:15+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52945664361",
+ "updated_at": "2026-12-31T20:45:36+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52967013429",
  "site": {
   "ok": false,
-  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\npdx1::jhq4d-1798711995324-04814ef2038e\n"
- }
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::jfq2v-1798721136570-838ec27c34b2\n"
+ },
+ "ig_status": "published",
+ "yt_status": "published",
+ "published_at": "2026-12-31T19:57:11+08:00"
 }
