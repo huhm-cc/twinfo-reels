@@ -1,0 +1,57 @@
+[
+ {
+  "id": 1,
+  "say": "法國身分證處理網站遭駭下線，駭客稱竊餘億筆資料！",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "今日焦點",
+  "title": "法國身分證處理",
+  "sub": "中央社",
+  "hook": "法國",
+  "kw": [
+   "法國"
+  ]
+ },
+ {
+  "id": 2,
+  "say": "法國內政部表示，負責處理身分證，護照及駕照的國家安全。",
+  "en": null,
+  "img": "b.jpg",
+  "tag": "重點1",
+  "title": "法國內政部表示",
+  "sub": "中央社",
+  "kw": []
+ },
+ {
+  "id": 3,
+  "say": "憑證局網站今天遭駭，資料被竊，網站已暫停運作。",
+  "en": null,
+  "img": "c.jpg",
+  "tag": "重點2",
+  "title": "憑證局網站今天",
+  "sub": "中央社",
+  "kw": []
+ },
+ {
+  "id": 4,
+  "say": "你選A還是B？",
+  "en": "A or B?",
+  "img": null,
+  "tag": "你覺得",
+  "title": "法國身分證處理",
+  "sub": "二選一",
+  "poll": [
+   "看好",
+   "不看好"
+  ]
+ },
+ {
+  "id": 5,
+  "say": "追蹤 Taiwan INFO，每天帶你看懂台灣。",
+  "en": "Follow Taiwan INFO to understand Taiwan every day.",
+  "img": null,
+  "tag": "",
+  "title": "",
+  "sub": ""
+ }
+]

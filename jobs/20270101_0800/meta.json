@@ -1,0 +1,29 @@
+{
+ "date": "2027.01.01",
+ "category": "新聞",
+ "series": "今日焦點 #51",
+ "topic": "法國身分證處理網站遭駭下線，駭客稱竊餘億筆資料（中央社）",
+ "cover_title": "法國身分證處理網站遭駭",
+ "cover_sub": null,
+ "publish_at": "2027-01-01 08:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Unidentified painter／Wikimedia Commons（Public domain）",
+  "b.jpg": "圖片：中华人民共和国公安部 / The Ministry of Public Secu／Wikimedia Commons（Public domain）",
+  "c.jpg": "圖片：中国新闻网／Wikimedia Commons（CC BY 3.0）"
+ },
+ "img_query": [
+  "法國",
+  "身分",
+  "證處",
+  "理網",
+  "駭客",
+  "資料",
+  "Taiwan"
+ ],
+ "img_files": [],
+ "news_id": "cna:31f61c912008",
+ "news_url": "https://www.cna.com.tw/news/aopl/202701010015.aspx",
+ "auto": true,
+ "max_chars": 120
+}
