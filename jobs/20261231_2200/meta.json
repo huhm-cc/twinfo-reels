@@ -1,0 +1,28 @@
+{
+ "date": "2026.12.31",
+ "category": "冷知識",
+ "series": "台灣冷知識 #25",
+ "topic": "臺灣女子音樂團體W!nky是自哪一個選秀節目出道？（維基百科（CC BY-SA 4.0））",
+ "cover_title": "臺灣女子音樂團體W!",
+ "cover_sub": null,
+ "publish_at": "2026-12-31 22:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：티비텐／Wikimedia Commons（CC BY 3.0）",
+  "b.jpg": "圖片：Julian Lim／Wikimedia Commons（CC BY 2.0）"
+ },
+ "img_query": [
+  "女子音乐组合",
+  "女子",
+  "音樂團",
+  "節目",
+  "Taiwan"
+ ],
+ "img_files": [
+  "File:2023_MMA_IVE.jpg"
+ ],
+ "news_id": "wiki:女子音乐组合",
+ "news_url": "https://zh.wikipedia.org/wiki/%E5%A5%B3%E5%AD%90%E9%9F%B3%E4%B9%90%E7%BB%84%E5%90%88",
+ "auto": true,
+ "max_chars": 120
+}

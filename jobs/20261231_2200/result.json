@@ -1,0 +1,40 @@
+{
+ "job": "jobs/20261231_2200",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": "已排程（post_id 6b3646bc76f5af15d5c2c1cd），但網站同步失敗：網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::m5clq-1798719166264-2d85fabf600f\n（resync 會再試）",
+ "timing": {
+  "tts_s": 42.4,
+  "render_s": 31.6,
+  "publish_s": 3.5,
+  "total_s": 78.9
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 15.0,
+  "warnings": []
+ },
+ "post_id": "6b3646bc76f5af15d5c2c1cd",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2026-12-31T22:00:01+08:00",
+ "date": "2026-12-31",
+ "slot": "22:00",
+ "category": "冷知識",
+ "lang": "zh",
+ "topic": "臺灣女子音樂團體W!nky是自哪一個選秀節目出道？（維基百科（CC BY-SA 4.0））",
+ "series": "台灣冷知識 #25",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2026-12-31T20:12:46+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/52962191512",
+ "site": {
+  "ok": false,
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\ncle1::m5clq-1798719166264-2d85fabf600f\n"
+ }
+}
