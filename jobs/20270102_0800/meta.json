@@ -1,0 +1,27 @@
+{
+ "date": "2027.01.02",
+ "category": "新聞",
+ "series": "今日焦點 #53",
+ "topic": "紐約曼哈頓東村發生卡車爆炸事件，至少3人受傷送醫（中央社）",
+ "cover_title": "紐約曼哈頓東村發生卡車",
+ "cover_sub": null,
+ "publish_at": "2027-01-02 08:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Massimo Catarinella／Wikimedia Commons（CC BY 3.0）",
+  "b.jpg": "圖片：subherwal from London, United Kingdom／Wikimedia Commons（CC BY 2.0）",
+  "c.jpg": "圖片：Wildcursive (由 台灣基進 惠捐釋出版權) (all rights ／Wikimedia Commons（CC BY-SA 4.0）"
+ },
+ "img_query": [
+  "紐約曼哈頓",
+  "東村",
+  "卡車",
+  "爆炸事件",
+  "Taiwan"
+ ],
+ "img_files": [],
+ "news_id": "cna:a462faa7b17e",
+ "news_url": "https://www.cna.com.tw/news/aopl/202701020005.aspx",
+ "auto": true,
+ "max_chars": 120
+}

@@ -1,0 +1,57 @@
+[
+ {
+  "id": 1,
+  "say": "紐約曼哈頓東村發生，卡車爆炸事件，至少3人受傷送醫！",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "今日焦點",
+  "title": "紐約曼哈頓東村",
+  "sub": "中央社",
+  "hook": "紐約",
+  "kw": [
+   "紐約"
+  ]
+ },
+ {
+  "id": 2,
+  "say": "美國紐約市曼哈頓東村，今天發生卡車爆炸事件，造成至少3人受傷送醫。",
+  "en": null,
+  "img": "b.jpg",
+  "tag": "重點1",
+  "title": "美國紐約市曼哈頓",
+  "sub": "中央社",
+  "kw": []
+ },
+ {
+  "id": 3,
+  "say": "爆炸威力震碎附近建築物窗戶，街道散落大量碎片。",
+  "en": null,
+  "img": "c.jpg",
+  "tag": "重點2",
+  "title": "爆炸威力震碎附近",
+  "sub": "中央社",
+  "kw": []
+ },
+ {
+  "id": 4,
+  "say": "你選A還是B？",
+  "en": "A or B?",
+  "img": null,
+  "tag": "你覺得",
+  "title": "紐約曼哈頓東村",
+  "sub": "二選一",
+  "poll": [
+   "看好",
+   "不看好"
+  ]
+ },
+ {
+  "id": 5,
+  "say": "追蹤 Taiwan INFO，每天帶你看懂台灣。",
+  "en": "Follow Taiwan INFO to understand Taiwan every day.",
+  "img": null,
+  "tag": "",
+  "title": "",
+  "sub": ""
+ }
+]
