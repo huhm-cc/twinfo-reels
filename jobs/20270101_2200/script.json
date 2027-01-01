@@ -1,0 +1,59 @@
+[
+ {
+  "id": 1,
+  "say": "哪座在臺灣彰化縣埔心鄉的，三合院是一位黃姓武舉人的故居？",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "台灣冷知識",
+  "title": "哪座在臺灣彰化縣",
+  "sub": "維基百科",
+  "hook": "哪座在",
+  "kw": [
+   "哪座在"
+  ]
+ },
+ {
+  "id": 2,
+  "say": "黃耀南故居，是位於臺灣彰化縣埔心，鄉埔心村的三合院。",
+  "en": null,
+  "img": "b.jpg",
+  "tag": "重點1",
+  "title": "黃耀南故居",
+  "sub": "維基百科",
+  "kw": [
+   "黃耀南故居"
+  ]
+ },
+ {
+  "id": 3,
+  "say": "以為武舉黃耀南住所知名。",
+  "en": null,
+  "img": "c.jpg",
+  "tag": "重點2",
+  "title": "以為武舉黃耀南",
+  "sub": "維基百科",
+  "kw": []
+ },
+ {
+  "id": 4,
+  "say": "你原本知道嗎？",
+  "en": "Did you know?",
+  "img": null,
+  "tag": "你覺得",
+  "title": "哪座在臺灣彰化縣",
+  "sub": "二選一",
+  "poll": [
+   "知道",
+   "不知道"
+  ]
+ },
+ {
+  "id": 5,
+  "say": "追蹤 Taiwan INFO，每天帶你看懂台灣。",
+  "en": "Follow Taiwan INFO to understand Taiwan every day.",
+  "img": null,
+  "tag": "",
+  "title": "",
+  "sub": ""
+ }
+]

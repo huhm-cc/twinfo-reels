@@ -1,0 +1,31 @@
+{
+ "date": "2027.01.01",
+ "category": "冷知識",
+ "series": "台灣冷知識 #27",
+ "topic": "哪座在臺灣彰化縣埔心鄉的三合院是一位黃姓武舉人的故居？（維基百科（CC BY-SA 4.0））",
+ "cover_title": "哪座在臺灣彰化縣埔心鄉的",
+ "cover_sub": null,
+ "publish_at": "2027-01-01 22:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Outlookxp／Wikimedia Commons（CC BY 4.0）",
+  "b.jpg": "圖片：Outlookxp／Wikimedia Commons（CC BY 4.0）",
+  "c.jpg": "圖片：Foxy1219／Wikimedia Commons（CC BY-SA 4.0）"
+ },
+ "img_query": [
+  "黃耀南故居",
+  "埔心",
+  "三合院",
+  "黃姓武",
+  "舉人",
+  "故居",
+  "Taiwan"
+ ],
+ "img_files": [
+  "File:黃耀南故居禾埕.jpg"
+ ],
+ "news_id": "wiki:黃耀南故居",
+ "news_url": "https://zh.wikipedia.org/wiki/%E9%BB%83%E8%80%80%E5%8D%97%E6%95%85%E5%B1%85",
+ "auto": true,
+ "max_chars": 120
+}
