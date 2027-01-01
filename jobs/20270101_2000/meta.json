@@ -1,0 +1,25 @@
+{
+ "date": "2027.01.01",
+ "category": "新聞",
+ "series": "今日焦點 #52",
+ "topic": "永和氣爆消防員完成顱骨復原手術持續復健（中央社）",
+ "cover_title": "永和氣爆消防員完成顱骨",
+ "cover_sub": null,
+ "publish_at": "2027-01-01 20:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Chong Fat／Wikimedia Commons（Public domain）",
+  "b.jpg": "圖片：Wildcursive (由 台灣基進 惠捐釋出版權) (all rights ／Wikimedia Commons（CC BY-SA 4.0）",
+  "c.jpg": "圖片：Cjackh／Wikimedia Commons（CC BY-SA 4.0）"
+ },
+ "img_query": [
+  "永和",
+  "消防",
+  "Taiwan"
+ ],
+ "img_files": [],
+ "news_id": "cna:43c16f37b4c6",
+ "news_url": "https://www.cna.com.tw/news/aloc/202701010187.aspx",
+ "auto": true,
+ "max_chars": 120
+}
