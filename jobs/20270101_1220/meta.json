@@ -1,0 +1,31 @@
+{
+ "date": "2027.01.01",
+ "category": "冷知識",
+ "series": "台灣冷知識 #26",
+ "topic": "臺灣銀行券、朝鮮銀行券、滿洲國圓都屬於哪個經濟圈的貨幣？（維基百科（CC BY-SA 4.0））",
+ "cover_title": "臺灣銀行券、朝鮮銀行券、",
+ "cover_sub": null,
+ "publish_at": "2027-01-01 12:20",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：佚名／Wikimedia Commons（Public domain）",
+  "b.jpg": "圖片：Lula Oficial／Wikimedia Commons（CC BY-SA 4.0）",
+  "c.jpg": "圖片：pang yu liu／Wikimedia Commons（CC BY-SA 2.0）"
+ },
+ "img_query": [
+  "日圓經濟圈",
+  "朝鮮",
+  "銀行券",
+  "滿洲",
+  "國圓",
+  "經濟圈",
+  "Taiwan"
+ ],
+ "img_files": [
+  "File:HakkoIchiu10sen.jpg"
+ ],
+ "news_id": "wiki:日圓經濟圈",
+ "news_url": "https://zh.wikipedia.org/wiki/%E6%97%A5%E5%9C%93%E7%B6%93%E6%BF%9F%E5%9C%88",
+ "auto": true,
+ "max_chars": 120
+}
