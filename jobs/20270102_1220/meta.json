@@ -1,0 +1,31 @@
+{
+ "date": "2027.01.02",
+ "category": "冷知識",
+ "series": "台灣冷知識 #27",
+ "topic": "哪座道光二十六年建於臺灣彰化縣秀水鄉馬興村的三落大厝，列國定古蹟？（維基百科（CC BY-SA 4.0））",
+ "cover_title": "哪座道光二十六年建於臺灣",
+ "cover_sub": null,
+ "publish_at": "2027-01-02 12:20",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Outlookxp／Wikimedia Commons（CC BY 4.0）",
+  "b.jpg": "圖片：Pbdragonwang／Wikimedia Commons（CC BY-SA 4.0）",
+  "c.jpg": "圖片：Annonymous Qing Dynasty Court Painter／Wikimedia Commons（Public domain）"
+ },
+ "img_query": [
+  "馬興陳宅",
+  "道光",
+  "秀水",
+  "馬興村",
+  "三落",
+  "大厝",
+  "Taiwan"
+ ],
+ "img_files": [
+  "File:秀水鄉馬興陳宅.jpg"
+ ],
+ "news_id": "wiki:馬興陳宅",
+ "news_url": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E8%88%88%E9%99%B3%E5%AE%85",
+ "auto": true,
+ "max_chars": 120
+}
