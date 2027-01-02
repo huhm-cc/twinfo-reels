@@ -1,0 +1,40 @@
+{
+ "job": "jobs/20270102_2200",
+ "dry_run": false,
+ "status": "scheduled",
+ "error": "已排程（post_id 6b38ea9bac91d84c3270c022），但網站同步失敗：網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\npdx1::qkpr2-1798892189192-56068f4d5965\n（resync 會再試）",
+ "timing": {
+  "tts_s": 233.9,
+  "render_s": 32.6,
+  "publish_s": 2.5,
+  "total_s": 272.1
+ },
+ "zernio_key_set": true,
+ "video": {
+  "file": "reel.mp4",
+  "width": 1080,
+  "height": 1920,
+  "duration": 15.3,
+  "warnings": []
+ },
+ "post_id": "6b38ea9bac91d84c3270c022",
+ "zernio_status": "scheduled",
+ "publish_now": false,
+ "scheduled_for": "2027-01-02T22:03:34+08:00",
+ "date": "2027-01-02",
+ "slot": "22:00",
+ "category": "冷知識",
+ "lang": "zh",
+ "topic": "哪位美國學者研究了臺灣特有的藍腹鷴，並因此促成臺灣首個自然保留區成立？（維基百科（CC BY-SA 4.0））",
+ "series": "台灣冷知識 #28",
+ "ig_url": null,
+ "yt_url": null,
+ "links_final": false,
+ "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
+ "updated_at": "2027-01-02T20:16:29+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/53295472364",
+ "site": {
+  "ok": false,
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\npdx1::qkpr2-1798892189192-56068f4d5965\n"
+ }
+}

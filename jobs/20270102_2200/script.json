@@ -1,0 +1,49 @@
+[
+ {
+  "id": 1,
+  "say": "哪位美國學者研究了，臺灣特有的藍腹鷴，並因此促成臺灣首個，自然保留區成立？",
+  "en": null,
+  "img": "a.jpg",
+  "tag": "台灣冷知識",
+  "title": "哪位美國學者研究",
+  "sub": "維基百科",
+  "hook": "哪位美國",
+  "kw": [
+   "哪位美國"
+  ]
+ },
+ {
+  "id": 2,
+  "say": "謝孝同，美國文學家與鳥類學家，亦曾任亞洲基金會的，駐臺灣與蒙古代表。",
+  "en": null,
+  "img": "b.jpg",
+  "tag": "重點1",
+  "title": "謝孝同",
+  "sub": "維基百科",
+  "kw": [
+   "謝孝同"
+  ]
+ },
+ {
+  "id": 3,
+  "say": "你原本知道嗎？",
+  "en": "Did you know?",
+  "img": null,
+  "tag": "你覺得",
+  "title": "哪位美國學者研究",
+  "sub": "二選一",
+  "poll": [
+   "知道",
+   "不知道"
+  ]
+ },
+ {
+  "id": 4,
+  "say": "追蹤 Taiwan INFO，每天帶你看懂台灣。",
+  "en": "Follow Taiwan INFO to understand Taiwan every day.",
+  "img": null,
+  "tag": "",
+  "title": "",
+  "sub": ""
+ }
+]

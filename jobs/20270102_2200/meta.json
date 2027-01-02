@@ -1,0 +1,25 @@
+{
+ "date": "2027.01.02",
+ "category": "冷知識",
+ "series": "台灣冷知識 #28",
+ "topic": "哪位美國學者研究了臺灣特有的藍腹鷴，並因此促成臺灣首個自然保留區成立？（維基百科（CC BY-SA 4.0））",
+ "cover_title": "哪位美國學者研究了臺灣",
+ "cover_sub": null,
+ "publish_at": "2027-01-02 22:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：佚名／Wikimedia Commons（Public domain）",
+  "b.jpg": "圖片：和壹校园传媒学院／Wikimedia Commons（CC BY-SA 4.0）"
+ },
+ "img_query": [
+  "謝孝同",
+  "美國",
+  "學者",
+  "Taiwan"
+ ],
+ "img_files": [],
+ "news_id": "wiki:謝孝同",
+ "news_url": "https://zh.wikipedia.org/wiki/%E8%AC%9D%E5%AD%9D%E5%90%8C",
+ "auto": true,
+ "max_chars": 120
+}
