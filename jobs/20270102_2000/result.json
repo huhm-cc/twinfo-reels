@@ -28,13 +28,16 @@
  "topic": "中東情勢緊張，外交部指示駐外館處啟動護僑應變機制（中央社）",
  "series": "今日焦點 #54",
  "ig_url": null,
- "yt_url": null,
+ "yt_url": "https://www.youtube.com/watch?v=0fsV7x725ls",
  "links_final": false,
  "site_link": "https://twinfo.huhm.cc/news?utm_source=youtube&utm_medium=shorts",
- "updated_at": "2027-01-02T18:15:07+08:00",
- "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/53282851044",
+ "updated_at": "2027-01-02T19:48:18+08:00",
+ "run_url": "https://github.com/huhm-cc/twinfo-reels/actions/runs/53293044790",
  "site": {
   "ok": false,
-  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::9hn4m-1798884907775-0d7304306449\n"
- }
+  "error": "網站同步失敗（oidc，HTTP 402）：Payment required\n\nDEPLOYMENT_DISABLED\n\niad1::mf8p4-1798890498602-69465a4e5ab4\n"
+ },
+ "ig_status": "pending",
+ "yt_status": "published",
+ "published_at": "2027-01-02T19:56:58+08:00"
 }
