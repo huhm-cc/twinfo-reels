@@ -1,0 +1,29 @@
+{
+ "date": "2027.01.02",
+ "category": "新聞",
+ "series": "今日焦點 #54",
+ "topic": "中東情勢緊張，外交部指示駐外館處啟動護僑應變機制（中央社）",
+ "cover_title": "中東情勢緊張",
+ "cover_sub": null,
+ "publish_at": "2027-01-02 20:00",
+ "out": "reel.mp4",
+ "credits": {
+  "a.jpg": "圖片：Max12Max／Wikimedia Commons（CC BY-SA 4.0）",
+  "b.jpg": "圖片：Pendergal／Wikimedia Commons（CC BY-SA 4.0）",
+  "c.jpg": "圖片：Wildcursive (由 台灣基進 惠捐釋出版權) (all rights ／Wikimedia Commons（CC BY-SA 4.0）"
+ },
+ "img_query": [
+  "中東",
+  "情勢",
+  "外交部",
+  "外館",
+  "動護僑",
+  "機制",
+  "Taiwan"
+ ],
+ "img_files": [],
+ "news_id": "cna:023cb61818dc",
+ "news_url": "https://www.cna.com.tw/news/aipl/202701020162.aspx",
+ "auto": true,
+ "max_chars": 120
+}
